@@ -1,0 +1,89 @@
+{
+  "default_penalty_km": 40000.0,
+  "demand_source": "seaborne crude imports from supplyroutes.api load_trade_matrix(2024, 'crude')",
+  "figure": "docs/img/reserve_hubs.png",
+  "n_customers": 36,
+  "n_hubs_candidates": 67,
+  "product": "crude",
+  "route_rules": "api.route_for_product(product='crude', exporter=hub country, importer=customer country)",
+  "scenario_weight": 0.1111111111111111,
+  "scenario_weight_note": "equal weights; not probabilities",
+  "scenarios": {
+    "bosporus_dardanelles": [
+      "bosporus",
+      "dardanelles"
+    ],
+    "danish": [
+      "danish_straits"
+    ],
+    "hormuz": [
+      "hormuz"
+    ],
+    "hormuz_suez_bab": [
+      "bab_el_mandeb",
+      "hormuz",
+      "suez"
+    ],
+    "malacca": [
+      "malacca"
+    ],
+    "malacca_sunda_lombok": [
+      "lombok",
+      "malacca",
+      "sunda"
+    ],
+    "none": [],
+    "panama": [
+      "panama"
+    ],
+    "suez_bab": [
+      "bab_el_mandeb",
+      "suez"
+    ]
+  },
+  "synthetic": {
+    "heuristics": {
+      "genetic": {
+        "cost": 9970293.270561589,
+        "evaluations": 898,
+        "time_s": 0.01603991700540064
+      },
+      "greedy": {
+        "cost": 9991297.0965484,
+        "evaluations": 297,
+        "time_s": 0.0005288749962346628
+      },
+      "greedy_swap": {
+        "cost": 9617929.19609867,
+        "evaluations": 1461,
+        "time_s": 0.002799582995066885
+      },
+      "tabu": {
+        "cost": 9617929.19609867,
+        "evaluations": 2911,
+        "time_s": 0.005977541994070634
+      }
+    },
+    "milp_cost": 9629514.52185913,
+    "milp_dual_bound": 9543999.77558622,
+    "milp_gap": 0.008880483650425874,
+    "milp_status": 1,
+    "n_customers": 60,
+    "n_hubs": 100,
+    "n_scenarios": 9,
+    "objective": "median_average",
+    "p": 3,
+    "seed": 202612,
+    "time_limit_s": 4.0,
+    "wall_s": 4.132361584001046
+  },
+  "timings_s": {
+    "exact_grid": 6.929204166001,
+    "heuristics": 5.725416458997643,
+    "penalty_sensitivity": 4.65467516699573,
+    "total_example": 21.754156541996053
+  },
+  "total_demand_mt_per_yr": 1962.404259500223,
+  "unreachable_pairs": 973,
+  "year": 2024
+}

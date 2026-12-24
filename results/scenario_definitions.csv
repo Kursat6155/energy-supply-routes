@@ -1,0 +1,10 @@
+scenario,closed_chokepoints,description,full_closure_no_bypass,bypass_case_mbd_crude
+hormuz,hormuz,"Strait of Hormuz closed: full closure, no bypass (all Gulf loading ports isolated)",yes,0
+malacca_open,malacca,"Strait of Malacca closed: full closure, no bypass; Sunda and Lombok open (crude still avoids Sunda by rule)",yes,0
+malacca_all_closed,lombok;malacca;sunda,"Strait of Malacca, Sunda and Lombok closed: full closure, no bypass",yes,0
+suez_bab,bab_el_mandeb;suez,"Suez Canal and SUMED pipeline, Bab el-Mandeb closed: full closure, no bypass",yes,0
+hormuz_bab,bab_el_mandeb;hormuz,"Strait of Hormuz and Bab el-Mandeb closed: full closure, no bypass (Suez Canal and SUMED pipeline open)",yes,0
+turkish_straits,bosporus;dardanelles,"Bosporus and Dardanelles (Turkish Straits) closed: full closure, no bypass",yes,0
+danish_straits,danish_straits,"Danish Straits closed: full closure, no bypass",yes,0
+panama,panama,"Panama Canal closed: full closure, no bypass",yes,0
+hormuz_bypass47,hormuz,Strait of Hormuz closed with a 4.7 mb/d crude pipeline bypass and zero residual Hormuz flow (crude only; LNG has no bypass),no,4.7

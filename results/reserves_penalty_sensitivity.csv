@@ -1,0 +1,11 @@
+penalty_km,objective,p,hubs,cost_mt_km,equivalent_km,unreachable_mt_max_scenario,unreachable_mt_total,time_s
+1000,median_average,1,Yanbu,18094830.005,9220.75,1962.404,3985.792,1.325
+1000,median_worst,2,Bilbao; Ningbo,7398190.107,3769.96,46.750,60.983,2.741
+5000,median_average,1,Yanbu,19866292.953,10123.45,1962.404,3985.792,1.289
+5000,median_worst,2,Bilbao; Ningbo,7398190.107,3769.96,46.750,60.983,3.447
+20000,median_average,1,Singapore,20578707.051,10486.48,46.750,60.983,1.233
+20000,median_worst,2,Le Havre; Ningbo,7675630.205,3911.34,46.750,60.983,1.591
+40000,median_average,1,Singapore,20714225.082,10555.53,46.750,60.983,1.713
+40000,median_worst,2,Le Havre; Ningbo,8610627.411,4387.79,46.750,60.983,1.349
+80000,median_average,1,Singapore,20985261.143,10693.65,46.750,60.983,1.158
+80000,median_worst,2,Le Havre; Ningbo,10480621.821,5340.70,46.750,60.983,1.138

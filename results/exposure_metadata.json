@@ -1,0 +1,38 @@
+{
+  "avoidance_regime": "calibrated",
+  "danish_turkish_m2_note": "M2 for the Danish Straits and Turkish Straits assumes Baltic/Black Sea EU buyers take Russian crude trapped inside the strait; the EU has banned most seaborne Russian crude imports since December 2022, so use M1 for these two scenarios.",
+  "eu_intra_trade": "excluded from EU-27 totals, exposure, lost volume, extra tonne-miles and HHI",
+  "eu_note": "EU-27 excludes intra-EU trade.",
+  "exposure_definitions": {
+    "days_of_cover_4q25": "EIA 4Q25 strategic stocks (million barrels) / lost crude imports (mb/d); EU-27 has no single EIA figure; China includes commercial stocks",
+    "exposed_share": "share of 2024 baseline imports whose baseline modelled route uses at least one chokepoint closed by the scenario",
+    "extra_tonne_miles": "quantity times (scenario route distance - baseline route distance) for the same product/loading/discharge query, converted to tonne-miles",
+    "supplier_hhi": "sum of squared exporter shares (0 to 1)",
+    "volume_lost_mt": "baseline imports minus scenario model imports"
+  },
+  "extra_distance": "extra_tonne_km = sum q_mt * 1e6 * (scenario expected route distance - baseline expected route distance) for the same flow query; extra_distance_pct is relative to baseline tonne-km of the same scenario flows.",
+  "model_labels": {
+    "M1": "Frozen trade (M1)",
+    "M2": "Shared shortage (M2)"
+  },
+  "models": [
+    "M1",
+    "M2"
+  ],
+  "normalisation": "2024 seaborne trade, Mt/yr; overland excluded",
+  "scenario_treatment": "Main closure scenarios are full closure, no bypass, with zero residual flow. One supplementary Hormuz row uses a 4.7 mb/d crude pipeline bypass and zero residual flow.",
+  "stock_countries_loaded": [
+    "ARE",
+    "CHN",
+    "ESP",
+    "FRA",
+    "IND",
+    "IRN",
+    "JPN",
+    "KOR",
+    "OTHER_OECD_EUROPE",
+    "SAU",
+    "USA"
+  ],
+  "usa_note": "USA shares cover seaborne imports only and exclude overland Canadian crude."
+}

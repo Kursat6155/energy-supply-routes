@@ -1,0 +1,194 @@
+exporter,importer,loading_port,share,basis,product
+AGO,*,Soyo,1,assumption,crude
+ALB,*,Arzew,1,assumption,crude
+ARE,*,Jebel Dhanna,0.7,assumption,crude
+ARE,*,Fujairah,0.3,assumption,crude
+ARG,*,Santos,1,assumption,crude
+AUS,*,Dampier,1,assumption,crude
+AZE,*,Ceyhan,1,assumption,crude
+BEL,*,Antwerp,1,assumption,crude
+BGR,*,Novorossiysk,1,assumption,crude
+BHR,*,Ras Tanura,1,assumption,crude
+BLZ,*,Cartagena,1,assumption,crude
+BRA,*,Santos,1,assumption,crude
+BRB,*,Cartagena,1,assumption,crude
+BRN,*,Bintulu,1,assumption,crude
+CAN,*,Vancouver,1,assumption,crude
+CHL,*,Quintero,1,assumption,crude
+CHN,*,Bintulu,1,assumption,crude
+CIV,*,Bonny,1,assumption,crude
+CMR,*,Bonny,1,assumption,crude
+COD,*,Soyo,1,assumption,crude
+COG,*,Soyo,1,assumption,crude
+COL,*,Cartagena,1,assumption,crude
+CUB,*,Cartagena,1,assumption,crude
+CYP,*,Arzew,1,assumption,crude
+DEU,*,Rotterdam,1,assumption,crude
+DNK,*,Rotterdam,1,assumption,crude
+DZA,*,Arzew,1,assumption,crude
+ECU,*,Esmeraldas,1,assumption,crude
+EGY,*,Arzew,1,assumption,crude
+ESP,*,Hound Point,1,assumption,crude
+EST,*,Primorsk,1,assumption,crude
+FIN,*,Primorsk,1,assumption,crude
+FJI,*,Kwinana,1,assumption,crude
+FRA,*,Rotterdam,1,assumption,crude
+GAB,*,Soyo,1,assumption,crude
+GBR,*,Hound Point,1,assumption,crude
+GEO,*,Novorossiysk,1,assumption,crude
+GHA,*,Bonny,1,assumption,crude
+GIB,*,Hound Point,1,assumption,crude
+GNQ,*,Bonny,1,assumption,crude
+GRC,*,Arzew,1,assumption,crude
+GTM,*,Cartagena,1,assumption,crude
+GUY,*,Cartagena,1,assumption,crude
+HRV,*,Arzew,1,assumption,crude
+IDN,*,Bontang,1,assumption,crude
+IND,*,Sohar,1,assumption,crude
+IRL,*,Hound Point,1,assumption,crude
+IRN,*,Kharg Island,1,assumption,crude
+IRQ,*,Basrah,1,assumption,crude
+ISR,*,Arzew,1,assumption,crude
+ITA,*,Arzew,1,assumption,crude
+JPN,*,Bintulu,1,assumption,crude
+KAZ,*,Novorossiysk,1,assumption,crude
+KEN,*,Durban,1,assumption,crude
+KOR,*,Bintulu,1,assumption,crude
+KWT,*,Mina al-Ahmadi,1,assumption,crude
+LBR,*,Bonny,1,assumption,crude
+LBY,*,Es Sider,1,assumption,crude
+LKA,*,Sohar,1,assumption,crude
+LTU,*,Primorsk,1,assumption,crude
+LVA,*,Primorsk,1,assumption,crude
+MEX,*,Cayo Arcas,1,assumption,crude
+MLT,*,Arzew,1,assumption,crude
+MOZ,*,Durban,1,assumption,crude
+MYS,*,Port Dickson,1,assumption,crude
+NAM,*,Durban,1,assumption,crude
+NGA,*,Bonny,1,assumption,crude
+NIC,*,Cartagena,1,assumption,crude
+NLD,*,Rotterdam,1,assumption,crude
+NOR,*,Mongstad,1,assumption,crude
+NZL,*,Kwinana,1,assumption,crude
+OMN,*,Sohar,1,assumption,crude
+PAK,*,Sohar,1,assumption,crude
+PAN,*,Cartagena,1,assumption,crude
+PER,*,Quintero,1,assumption,crude
+PHL,*,Bintulu,1,assumption,crude
+PNG,*,Port Moresby,1,assumption,crude
+POL,*,Primorsk,1,assumption,crude
+QAT,*,Ras Laffan,1,assumption,crude
+RUS,*,Primorsk,0.5,assumption,crude
+RUS,*,Ust-Luga,0.2,assumption,crude
+RUS,*,Novorossiysk,0.3,assumption,crude
+SAU,*,Ras Tanura,0.9,EIA Today in Energy 65504 (June 2025): 5.5 mb/d Saudi crude through Hormuz in 2024,crude
+SAU,*,Yanbu,0.1,EIA Today in Energy 65504 (June 2025): 5.5 mb/d Saudi crude through Hormuz in 2024,crude
+SDN,*,Yanbu,1,assumption,crude
+SEN,*,Bonny,1,assumption,crude
+SGP,*,Port Dickson,1,assumption,crude
+SVN,*,Arzew,1,assumption,crude
+SWE,*,Rotterdam,1,assumption,crude
+TCD,*,Bonny,1,assumption,crude
+THA,*,Bintulu,1,assumption,crude
+TLS,*,Dampier,1,assumption,crude
+TTO,*,Cartagena,1,assumption,crude
+TUN,*,Arzew,1,assumption,crude
+TUR,*,Ceyhan,1,assumption,crude
+TZA,*,Durban,1,assumption,crude
+UKR,*,Novorossiysk,1,assumption,crude
+URY,*,Santos,1,assumption,crude
+USA,*,Houston,0.85,assumption,crude
+USA,*,Los Angeles,0.15,assumption,crude
+VEN,*,Cartagena,1,assumption,crude
+VGB,*,Cartagena,1,assumption,crude
+VNM,*,Bintulu,1,assumption,crude
+YEM,*,Sohar,1,assumption,crude
+ZAF,*,Durban,1,assumption,crude
+ARG,CHL,overland,1,assumption,crude
+CAN,USA,overland,1,assumption,crude
+KAZ,CHN,overland,1,assumption,crude
+KAZ,RUS,overland,1,assumption,crude
+KAZ,UZB,overland,1,assumption,crude
+RUS,AZE,overland,1,assumption,crude
+RUS,BLR,overland,1,assumption,crude
+RUS,CHN,overland,0.55,assumption,crude
+RUS,CHN,Kozmino,0.43,assumption,crude
+RUS,CHN,Primorsk,0.01,assumption,crude
+RUS,CHN,Novorossiysk,0.01,assumption,crude
+RUS,CZE,overland,1,assumption,crude
+RUS,HUN,overland,1,assumption,crude
+RUS,IND,Primorsk,0.45,assumption,crude
+RUS,IND,Novorossiysk,0.5,assumption,crude
+RUS,IND,Murmansk,0.05,assumption,crude
+RUS,SVK,overland,1,assumption,crude
+RUS,UZB,overland,1,assumption,crude
+USA,CAN,overland,1,assumption,crude
+AFG,*,overland,1,assumption,crude
+ARM,*,overland,1,assumption,crude
+AUT,*,overland,1,assumption,crude
+BDI,*,overland,1,assumption,crude
+BFA,*,overland,1,assumption,crude
+BIH,*,overland,1,assumption,crude
+BOL,*,overland,1,assumption,crude
+BTN,*,overland,1,assumption,crude
+BWA,*,overland,1,assumption,crude
+CAF,*,overland,1,assumption,crude
+CHE,*,overland,1,assumption,crude
+CZE,*,overland,1,assumption,crude
+ETH,*,overland,1,assumption,crude
+HUN,*,overland,1,assumption,crude
+KGZ,*,overland,1,assumption,crude
+LAO,*,overland,1,assumption,crude
+LUX,*,overland,1,assumption,crude
+MDA,*,overland,1,assumption,crude
+MKD,*,overland,1,assumption,crude
+MLI,*,overland,1,assumption,crude
+MNE,*,overland,1,assumption,crude
+MNG,*,overland,1,assumption,crude
+MWI,*,overland,1,assumption,crude
+NER,*,overland,1,assumption,crude
+NPL,*,overland,1,assumption,crude
+PRY,*,overland,1,assumption,crude
+RWA,*,overland,1,assumption,crude
+SRB,*,overland,1,assumption,crude
+SSD,*,overland,1,assumption,crude
+SVK,*,overland,1,assumption,crude
+TJK,*,overland,1,assumption,crude
+TKM,*,overland,1,assumption,crude
+UGA,*,overland,1,assumption,crude
+UZB,*,overland,1,assumption,crude
+ZMB,*,overland,1,assumption,crude
+ZWE,*,overland,1,assumption,crude
+AGO,*,Soyo,1,assumption,lng
+ARE,*,Das Island,1,assumption,lng
+AUS,*,Dampier,1,assumption,lng
+BRN,*,Bintulu,1,assumption,lng
+CMR,*,Bonny,1,assumption,lng
+DZA,*,Arzew,1,assumption,lng
+EGY,*,Arzew,1,assumption,lng
+GNQ,*,Bonny,1,assumption,lng
+IDN,*,Bontang,1,assumption,lng
+MOZ,*,Durban,1,assumption,lng
+MYS,*,Bintulu,1,assumption,lng
+NGA,*,Bonny,1,assumption,lng
+NOR,*,Mongstad,1,assumption,lng
+OMN,*,Sohar,1,assumption,lng
+PER,*,Quintero,1,assumption,lng
+PNG,*,Port Moresby,1,assumption,lng
+QAT,*,Ras Laffan,1,assumption,lng
+RUS,*,Sabetta,1,assumption,lng
+TTO,*,Cartagena,1,assumption,lng
+USA,*,Houston,1,assumption,lng
+RUS,BGD,Prigorodnoye,1,assumption,lng
+RUS,CHN,Prigorodnoye,1,assumption,lng
+RUS,IND,Prigorodnoye,1,assumption,lng
+RUS,JPN,Prigorodnoye,1,assumption,lng
+RUS,KOR,Prigorodnoye,1,assumption,lng
+RUS,LKA,Prigorodnoye,1,assumption,lng
+RUS,MYS,Prigorodnoye,1,assumption,lng
+RUS,PAK,Prigorodnoye,1,assumption,lng
+RUS,PHL,Prigorodnoye,1,assumption,lng
+RUS,S19,Prigorodnoye,1,assumption,lng
+RUS,SGP,Prigorodnoye,1,assumption,lng
+RUS,THA,Prigorodnoye,1,assumption,lng
+RUS,VNM,Prigorodnoye,1,assumption,lng

@@ -1,0 +1,85 @@
+{
+  "blank_or_nonpositive_rows": {
+    "2022": {
+      "crude": 53,
+      "lng": 1
+    },
+    "2023": {
+      "crude": 38,
+      "lng": 2
+    },
+    "2024": {
+      "crude": 44,
+      "lng": 5
+    }
+  },
+  "conversions": {
+    "crude_bbl_per_tonne": 7.33,
+    "days_2024": 366,
+    "lng_bcf_per_mt": 48.0
+  },
+  "gulf_unattributed_proxy_port": "Ras Tanura",
+  "incomplete_importers": {
+    "TUR": "Reported crude and LNG imports are far below what a major refining country needs; BACI totals are visibly incomplete. Flagged, not patched."
+  },
+  "lng_allowed_exporters": [
+    "AGO",
+    "ARE",
+    "AUS",
+    "BRN",
+    "CMR",
+    "DZA",
+    "EGY",
+    "GNQ",
+    "IDN",
+    "MOZ",
+    "MYS",
+    "NGA",
+    "NOR",
+    "OMN",
+    "PER",
+    "PNG",
+    "QAT",
+    "RUS",
+    "TTO",
+    "USA"
+  ],
+  "lng_excluded_rows": 1034,
+  "malaysia_own_export_cap_mt": 20.0,
+  "median_unit_value_usd_per_t": {
+    "2022": {
+      "crude": 739.1932266611865,
+      "lng": 979.9232312853239
+    },
+    "2023": {
+      "crude": 609.5330232688694,
+      "lng": 679.2545405217332
+    },
+    "2024": {
+      "crude": 593.0515310764979,
+      "lng": 577.8088106309705
+    }
+  },
+  "replaced_rows_all": 1258,
+  "replaced_rows_listed_over_1mt": 35,
+  "replaced_rows_total": {
+    "2022": {
+      "crude": 351,
+      "lng": 116
+    },
+    "2023": {
+      "crude": 374,
+      "lng": 64
+    },
+    "2024": {
+      "crude": 321,
+      "lng": 32
+    }
+  },
+  "routing_assumptions_rows": 193,
+  "years": [
+    2022,
+    2023,
+    2024
+  ]
+}

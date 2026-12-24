@@ -1,0 +1,118 @@
+year,product,chokepoint,origin_region,destination_region,q_mt,native_value,native_unit
+2022,crude,bab_el_mandeb,Americas,Asia-Pacific,91.69785902369345,1.8414939908045838,mbd
+2022,crude,bab_el_mandeb,Americas,Europe/Mediterranean,1.01972433795,0.020478299718283563,mbd
+2022,crude,bab_el_mandeb,Americas,Gulf,7.126864546358564e-05,1.4312306061591308e-06,mbd
+2022,crude,bab_el_mandeb,Americas,Other,0.226539,0.004549399643835617,mbd
+2022,crude,bab_el_mandeb,Asia-Pacific,Americas,0.18507737846770733,0.00371675940868026,mbd
+2022,crude,bab_el_mandeb,Asia-Pacific,Europe/Mediterranean,3.0439968409685116e-05,6.113012834054573e-07,mbd
+2022,crude,bab_el_mandeb,Asia-Pacific,North Africa,2.0833524232302903e-07,4.1838282910350756e-09,mbd
+2022,crude,bab_el_mandeb,East/Southern Africa,Europe/Mediterranean,4e-09,8.032876712328768e-11,mbd
+2022,crude,bab_el_mandeb,Europe/Mediterranean,Americas,1.62975e-06,3.272895205479452e-08,mbd
+2022,crude,bab_el_mandeb,Europe/Mediterranean,Asia-Pacific,13.240191458004501,0.26589206407444654,mbd
+2022,crude,bab_el_mandeb,Europe/Mediterranean,Gulf,0.05560268411406932,0.0011166237659072003,mbd
+2022,crude,bab_el_mandeb,Gulf,Americas,33.67586595965,0.6762851985869437,mbd
+2022,crude,bab_el_mandeb,Gulf,Asia-Pacific,26.1971233,0.5260956542164384,mbd
+2022,crude,bab_el_mandeb,Gulf,East/Southern Africa,0.22375140000000002,0.004493418526027397,mbd
+2022,crude,bab_el_mandeb,Gulf,Europe/Mediterranean,69.26208130525738,1.3909343999110593,mbd
+2022,crude,bab_el_mandeb,Gulf,Gulf,9.632122891817965e-07,1.9343413916993335e-08,mbd
+2022,crude,bab_el_mandeb,Gulf,North Africa,5.826375883567413,0.11700639788095653,mbd
+2022,crude,bab_el_mandeb,Gulf,Other,1.6445185047,0.033025535998495885,mbd
+2022,crude,bab_el_mandeb,Gulf,Russia/Caspian,0.0022266453136165184,4.471591821591529e-05,mbd
+2022,crude,bab_el_mandeb,North Africa,Americas,0.864201252,0.01735505527989041,mbd
+2022,crude,bab_el_mandeb,North Africa,Asia-Pacific,14.579577744719192,0.292789876352854,mbd
+2022,crude,bab_el_mandeb,North Africa,Gulf,1.5523801149902312,0.031175195185968205,mbd
+2022,crude,bab_el_mandeb,Other,Asia-Pacific,0.300037102,0.006025402623726028,mbd
+2022,crude,bab_el_mandeb,Other,Europe/Mediterranean,1.7089217148790496e-06,3.4318893616612146e-08,mbd
+2022,crude,bab_el_mandeb,Russia/Caspian,Americas,0.272636263875,0.005475133737544521,mbd
+2022,crude,bab_el_mandeb,Russia/Caspian,Asia-Pacific,60.320259607000004,1.21136302169674,mbd
+2022,crude,bab_el_mandeb,Russia/Caspian,Gulf,0.30518034000000005,0.006128690115616438,mbd
+2022,crude,bab_el_mandeb,Russia/Caspian,Other,0.78436,0.01575166794520548,mbd
+2022,crude,suez,Americas,Asia-Pacific,91.69785902369345,1.8414939908045838,mbd
+2022,crude,suez,Americas,Europe/Mediterranean,1.01972433795,0.020478299718283563,mbd
+2022,crude,suez,Americas,Gulf,7.126864546358564e-05,1.4312306061591308e-06,mbd
+2022,crude,suez,Americas,Other,0.226539,0.004549399643835617,mbd
+2022,crude,suez,Asia-Pacific,Americas,0.18507737846770733,0.00371675940868026,mbd
+2022,crude,suez,Asia-Pacific,Europe/Mediterranean,3.0439968409685116e-05,6.113012834054573e-07,mbd
+2022,crude,suez,Asia-Pacific,North Africa,2.0833524232302903e-07,4.1838282910350756e-09,mbd
+2022,crude,suez,East/Southern Africa,Europe/Mediterranean,4e-09,8.032876712328768e-11,mbd
+2022,crude,suez,Europe/Mediterranean,Americas,1.62975e-06,3.272895205479452e-08,mbd
+2022,crude,suez,Europe/Mediterranean,Asia-Pacific,13.240191458004501,0.26589206407444654,mbd
+2022,crude,suez,Europe/Mediterranean,Gulf,0.05560268411406932,0.0011166237659072003,mbd
+2022,crude,suez,Gulf,Americas,35.82507597225,0.7194460462372397,mbd
+2022,crude,suez,Gulf,Europe/Mediterranean,72.664674906515,1.4592659371637122,mbd
+2022,crude,suez,Gulf,Gulf,9.632122891817965e-07,1.9343413916993335e-08,mbd
+2022,crude,suez,Gulf,North Africa,6.137152364867413,0.12324747077939217,mbd
+2022,crude,suez,Gulf,Other,1.797235076,0.03609241947145206,mbd
+2022,crude,suez,Gulf,Russia/Caspian,0.0022266453136165184,4.471591821591529e-05,mbd
+2022,crude,suez,North Africa,Americas,0.864201252,0.01735505527989041,mbd
+2022,crude,suez,North Africa,Asia-Pacific,14.263801544719193,0.28644839814463474,mbd
+2022,crude,suez,North Africa,Europe/Mediterranean,0.5844011779999999,0.011736056533534244,mbd
+2022,crude,suez,North Africa,Gulf,1.5523801149902312,0.031175195185968205,mbd
+2022,crude,suez,Other,Asia-Pacific,0.300037102,0.006025402623726028,mbd
+2022,crude,suez,Other,Europe/Mediterranean,1.7089217148790496e-06,3.4318893616612146e-08,mbd
+2022,crude,suez,Russia/Caspian,Americas,0.272636263875,0.005475133737544521,mbd
+2022,crude,suez,Russia/Caspian,Asia-Pacific,60.320259607000004,1.21136302169674,mbd
+2022,crude,suez,Russia/Caspian,Gulf,0.30518034000000005,0.006128690115616438,mbd
+2022,crude,suez,Russia/Caspian,Other,0.78436,0.01575166794520548,mbd
+2023,crude,bab_el_mandeb,Americas,Asia-Pacific,91.56608831984661,1.8388477462588377,mbd
+2023,crude,bab_el_mandeb,Americas,Europe/Mediterranean,1.545425572965826,0.031035532739286314,mbd
+2023,crude,bab_el_mandeb,Americas,Gulf,1.1866232274649297e-05,2.382999522552859e-07,mbd
+2023,crude,bab_el_mandeb,Americas,Other,0.0840762406,0.0016884351879397261,mbd
+2023,crude,bab_el_mandeb,Asia-Pacific,Americas,0.15183542217682308,0.0030491880672770225,mbd
+2023,crude,bab_el_mandeb,Asia-Pacific,Europe/Mediterranean,0.002584482306130834,5.190206932586032e-05,mbd
+2023,crude,bab_el_mandeb,Asia-Pacific,Russia/Caspian,1.1064207750110978e-05,2.2219354194058484e-07,mbd
+2023,crude,bab_el_mandeb,Europe/Mediterranean,Americas,2.592148316307139e-06,5.20560196124146e-08,mbd
+2023,crude,bab_el_mandeb,Europe/Mediterranean,Asia-Pacific,6.923365624763749,0.13903635624525557,mbd
+2023,crude,bab_el_mandeb,Europe/Mediterranean,Gulf,0.049710720605095855,0.0009983002247543908,mbd
+2023,crude,bab_el_mandeb,Europe/Mediterranean,Other,0.00031131865338868755,6.251960902298849e-06,mbd
+2023,crude,bab_el_mandeb,Gulf,Americas,27.231047161966227,0.5468591114992122,mbd
+2023,crude,bab_el_mandeb,Gulf,Asia-Pacific,27.140718802600002,0.5450451200631726,mbd
+2023,crude,bab_el_mandeb,Gulf,East/Southern Africa,0.1719902,0.003453940180821918,mbd
+2023,crude,bab_el_mandeb,Gulf,Europe/Mediterranean,74.354885801383,1.493209076504486,mbd
+2023,crude,bab_el_mandeb,Gulf,Gulf,1.1377562388348106e-05,2.2848638988107296e-07,mbd
+2023,crude,bab_el_mandeb,Gulf,North Africa,2.6808717275414256,0.05383778017227027,mbd
+2023,crude,bab_el_mandeb,Gulf,Other,1.6250799527000002,0.032635167269290416,mbd
+2023,crude,bab_el_mandeb,Gulf,Russia/Caspian,0.0013499320300100095,2.710959391773526e-05,mbd
+2023,crude,bab_el_mandeb,North Africa,Americas,0.69552439275,0.013967654243445206,mbd
+2023,crude,bab_el_mandeb,North Africa,Asia-Pacific,12.286877474850714,0.246747429837413,mbd
+2023,crude,bab_el_mandeb,North Africa,Gulf,1.7870582383467024,0.03588804626597624,mbd
+2023,crude,bab_el_mandeb,Other,Asia-Pacific,0.327747,0.006581878109589042,mbd
+2023,crude,bab_el_mandeb,Other,Europe/Mediterranean,8.399722974946687e-07,1.6868484768865535e-08,mbd
+2023,crude,bab_el_mandeb,Other,Gulf,0.000122464,2.4593455342465752e-06,mbd
+2023,crude,bab_el_mandeb,Other,Other,7.87488096093308e-08,1.581448697086013e-09,mbd
+2023,crude,bab_el_mandeb,Russia/Caspian,Americas,0.35198000075,0.007068529878075343,mbd
+2023,crude,bab_el_mandeb,Russia/Caspian,Asia-Pacific,102.90344220466505,2.0665266612608075,mbd
+2023,crude,bab_el_mandeb,Russia/Caspian,East/Southern Africa,6.319591971148797e-07,1.2691125794115255e-08,mbd
+2023,crude,bab_el_mandeb,Russia/Caspian,Gulf,0.6676478560000001,0.013407832286246578,mbd
+2023,crude,bab_el_mandeb,Russia/Caspian,Other,1.071165656,0.021511354132821913,mbd
+2023,crude,suez,Americas,Asia-Pacific,91.56608831984661,1.8388477462588377,mbd
+2023,crude,suez,Americas,Europe/Mediterranean,1.545425572965826,0.031035532739286314,mbd
+2023,crude,suez,Americas,Gulf,1.1866232274649297e-05,2.382999522552859e-07,mbd
+2023,crude,suez,Americas,Other,0.0840762406,0.0016884351879397261,mbd
+2023,crude,suez,Asia-Pacific,Americas,0.15183542217682308,0.0030491880672770225,mbd
+2023,crude,suez,Asia-Pacific,Europe/Mediterranean,0.002584482306130834,5.190206932586032e-05,mbd
+2023,crude,suez,Asia-Pacific,Russia/Caspian,1.1064207750110978e-05,2.2219354194058484e-07,mbd
+2023,crude,suez,Europe/Mediterranean,Americas,2.592148316307139e-06,5.20560196124146e-08,mbd
+2023,crude,suez,Europe/Mediterranean,Asia-Pacific,6.923365624763749,0.13903635624525557,mbd
+2023,crude,suez,Europe/Mediterranean,Gulf,0.049710720605095855,0.0009983002247543908,mbd
+2023,crude,suez,Europe/Mediterranean,Other,0.00031131865338868755,6.251960902298849e-06,mbd
+2023,crude,suez,Gulf,Americas,28.79187813156623,0.5782040183681657,mbd
+2023,crude,suez,Gulf,Europe/Mediterranean,77.93311280806319,1.565067717487954,mbd
+2023,crude,suez,Gulf,Gulf,1.1377562388348106e-05,2.2848638988107296e-07,mbd
+2023,crude,suez,Gulf,North Africa,2.7937708511414256,0.056105042024292194,mbd
+2023,crude,suez,Gulf,Other,1.711911704,0.03437893915156165,mbd
+2023,crude,suez,Gulf,Russia/Caspian,0.0013499320300100095,2.710959391773526e-05,mbd
+2023,crude,suez,Gulf,West/Central Africa,1.0698000000000002e-05,2.1483928767123292e-07,mbd
+2023,crude,suez,North Africa,Americas,0.69552439275,0.013967654243445206,mbd
+2023,crude,suez,North Africa,Asia-Pacific,11.129336825850714,0.2235014765300979,mbd
+2023,crude,suez,North Africa,Europe/Mediterranean,0.463048,0.009299018739726026,mbd
+2023,crude,suez,North Africa,Gulf,1.7870574000000001,0.03588802943013698,mbd
+2023,crude,suez,Other,Asia-Pacific,0.327747,0.006581878109589042,mbd
+2023,crude,suez,Other,Europe/Mediterranean,8.399722974946687e-07,1.6868484768865535e-08,mbd
+2023,crude,suez,Other,Gulf,0.000122464,2.4593455342465752e-06,mbd
+2023,crude,suez,Other,Other,7.87488096093308e-08,1.581448697086013e-09,mbd
+2023,crude,suez,Russia/Caspian,Americas,0.35198000075,0.007068529878075343,mbd
+2023,crude,suez,Russia/Caspian,Asia-Pacific,102.90344220466505,2.0665266612608075,mbd
+2023,crude,suez,Russia/Caspian,East/Southern Africa,6.319591971148797e-07,1.2691125794115255e-08,mbd
+2023,crude,suez,Russia/Caspian,Gulf,0.6676478560000001,0.013407832286246578,mbd
+2023,crude,suez,Russia/Caspian,Other,1.071165656,0.021511354132821913,mbd

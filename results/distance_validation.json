@@ -1,0 +1,136 @@
+{
+  "method": "our 1-degree graph Dijkstra with line-of-sight path smoothing vs searoute.searoute (units=km)",
+  "searoute_version": "1.7.1",
+  "n_pairs": 12,
+  "median_abs_error_pct": 1.5054868648640864,
+  "threshold_pct": 3.0,
+  "passes_median_threshold": true,
+  "worst_pair": {
+    "origin": "Novorossiysk",
+    "destination": "Trieste",
+    "abs_error_pct": 9.542109460962996,
+    "relative_error_pct": 9.542109460962996
+  },
+  "pairs": [
+    {
+      "origin": "Ras Tanura",
+      "destination": "Ningbo",
+      "our_distance_km": 10969.144256076594,
+      "searoute_km": 10831.885879947025,
+      "error_km": 137.2583761295682,
+      "abs_error_pct": 1.2671697029570208,
+      "relative_error_pct": 1.2671697029570208,
+      "chokepoints": "hormuz;malacca"
+    },
+    {
+      "origin": "Ras Tanura",
+      "destination": "Rotterdam",
+      "our_distance_km": 12293.977552524444,
+      "searoute_km": 12065.936853149127,
+      "error_km": 228.04069937531676,
+      "abs_error_pct": 1.8899543578814577,
+      "relative_error_pct": 1.8899543578814577,
+      "chokepoints": "bab_el_mandeb;gibraltar;hormuz;suez"
+    },
+    {
+      "origin": "Ras Tanura",
+      "destination": "New York",
+      "our_distance_km": 15389.275662985787,
+      "searoute_km": 15435.967932206333,
+      "error_km": -46.69226922054622,
+      "abs_error_pct": 0.3024900636332968,
+      "relative_error_pct": -0.3024900636332968,
+      "chokepoints": "bab_el_mandeb;gibraltar;hormuz;suez"
+    },
+    {
+      "origin": "Houston",
+      "destination": "Ningbo",
+      "our_distance_km": 18792.077902855322,
+      "searoute_km": 18983.807530915612,
+      "error_km": -191.72962806028954,
+      "abs_error_pct": 1.0099640324948143,
+      "relative_error_pct": -1.0099640324948143,
+      "chokepoints": "panama"
+    },
+    {
+      "origin": "Rotterdam",
+      "destination": "New York",
+      "our_distance_km": 6032.810652408195,
+      "searoute_km": 6123.091352602535,
+      "error_km": -90.28070019434017,
+      "abs_error_pct": 1.4744300712738445,
+      "relative_error_pct": -1.4744300712738445,
+      "chokepoints": ""
+    },
+    {
+      "origin": "Novorossiysk",
+      "destination": "Trieste",
+      "our_distance_km": 3087.647680163956,
+      "searoute_km": 2818.6856135578496,
+      "error_km": 268.9620666061064,
+      "abs_error_pct": 9.542109460962996,
+      "relative_error_pct": 9.542109460962996,
+      "chokepoints": "bosporus;dardanelles"
+    },
+    {
+      "origin": "Primorsk",
+      "destination": "Jamnagar",
+      "our_distance_km": 14194.759384886238,
+      "searoute_km": 14108.527699885068,
+      "error_km": 86.23168500117026,
+      "abs_error_pct": 0.6112025778697853,
+      "relative_error_pct": 0.6112025778697853,
+      "chokepoints": "bab_el_mandeb;danish_straits;gibraltar;suez"
+    },
+    {
+      "origin": "Dampier",
+      "destination": "Tokyo",
+      "our_distance_km": 6969.540890023689,
+      "searoute_km": 7155.691259556126,
+      "error_km": -186.15036953243725,
+      "abs_error_pct": 2.601430983817828,
+      "relative_error_pct": -2.601430983817828,
+      "chokepoints": ""
+    },
+    {
+      "origin": "Ras Laffan",
+      "destination": "Rotterdam",
+      "our_distance_km": 12211.366413136937,
+      "searoute_km": 11891.6543839631,
+      "error_km": 319.71202917383744,
+      "abs_error_pct": 2.688541214290554,
+      "relative_error_pct": 2.688541214290554,
+      "chokepoints": "bab_el_mandeb;gibraltar;hormuz;suez"
+    },
+    {
+      "origin": "Santos",
+      "destination": "Ningbo",
+      "our_distance_km": 20658.586492149607,
+      "searoute_km": 20345.961904750628,
+      "error_km": 312.6245873989792,
+      "abs_error_pct": 1.5365436584543282,
+      "relative_error_pct": 1.5365436584543282,
+      "chokepoints": "cape_good_hope"
+    },
+    {
+      "origin": "Durban",
+      "destination": "Rotterdam",
+      "our_distance_km": 13141.60753769378,
+      "searoute_km": 12991.697702321266,
+      "error_km": 149.90983537251486,
+      "abs_error_pct": 1.1538894977961967,
+      "relative_error_pct": 1.1538894977961967,
+      "chokepoints": "cape_good_hope"
+    },
+    {
+      "origin": "Vancouver",
+      "destination": "Ningbo",
+      "our_distance_km": 9319.188942339673,
+      "searoute_km": 9663.691665840744,
+      "error_km": -344.50272350107116,
+      "abs_error_pct": 3.5649184122753086,
+      "relative_error_pct": -3.5649184122753086,
+      "chokepoints": ""
+    }
+  ]
+}

@@ -1,0 +1,841 @@
+objective,p,heuristic,seed,hubs_idx,cost,optimum,gap_pct,evaluations,iterations,time_s,hubs
+median_normal,1,greedy,,58,17647885.101,17647885.101,0.00000,67,1,0.00015,Singapore
+median_normal,1,greedy_swap,,58,17647885.101,17647885.101,0.00000,133,1,0.00013,Singapore
+median_normal,1,tabu,0,58,17647885.101,17647885.101,0.00000,595,9,0.00183,Singapore
+median_normal,1,tabu,1,58,17647885.101,17647885.101,0.00000,595,9,0.00061,Singapore
+median_normal,1,tabu,2,58,17647885.101,17647885.101,0.00000,595,9,0.00059,Singapore
+median_normal,1,tabu,3,58,17647885.101,17647885.101,0.00000,595,9,0.00058,Singapore
+median_normal,1,tabu,4,58,17647885.101,17647885.101,0.00000,595,9,0.00058,Singapore
+median_normal,1,tabu,5,58,17647885.101,17647885.101,0.00000,595,9,0.00058,Singapore
+median_normal,1,tabu,6,58,17647885.101,17647885.101,0.00000,595,9,0.00058,Singapore
+median_normal,1,tabu,7,58,17647885.101,17647885.101,0.00000,595,9,0.00058,Singapore
+median_normal,1,tabu,8,58,17647885.101,17647885.101,0.00000,595,9,0.00057,Singapore
+median_normal,1,tabu,9,58,17647885.101,17647885.101,0.00000,595,9,0.00058,Singapore
+median_normal,1,tabu,10,58,17647885.101,17647885.101,0.00000,595,9,0.00058,Singapore
+median_normal,1,tabu,11,58,17647885.101,17647885.101,0.00000,595,9,0.00058,Singapore
+median_normal,1,tabu,12,58,17647885.101,17647885.101,0.00000,595,9,0.00062,Singapore
+median_normal,1,tabu,13,58,17647885.101,17647885.101,0.00000,595,9,0.00065,Singapore
+median_normal,1,tabu,14,58,17647885.101,17647885.101,0.00000,595,9,0.00058,Singapore
+median_normal,1,tabu,15,58,17647885.101,17647885.101,0.00000,595,9,0.00058,Singapore
+median_normal,1,tabu,16,58,17647885.101,17647885.101,0.00000,595,9,0.00058,Singapore
+median_normal,1,tabu,17,58,17647885.101,17647885.101,0.00000,595,9,0.00057,Singapore
+median_normal,1,tabu,18,58,17647885.101,17647885.101,0.00000,595,9,0.00058,Singapore
+median_normal,1,tabu,19,58,17647885.101,17647885.101,0.00000,595,9,0.00058,Singapore
+median_normal,1,genetic,0,58,17647885.101,17647885.101,0.00000,478,16,0.00803,Singapore
+median_normal,1,genetic,1,58,17647885.101,17647885.101,0.00000,310,10,0.00446,Singapore
+median_normal,1,genetic,2,58,17647885.101,17647885.101,0.00000,310,10,0.00441,Singapore
+median_normal,1,genetic,3,58,17647885.101,17647885.101,0.00000,310,10,0.00451,Singapore
+median_normal,1,genetic,4,58,17647885.101,17647885.101,0.00000,310,10,0.00444,Singapore
+median_normal,1,genetic,5,58,17647885.101,17647885.101,0.00000,814,28,0.01206,Singapore
+median_normal,1,genetic,6,5,18022936.244,17647885.101,2.12519,394,13,0.00565,Bintulu
+median_normal,1,genetic,7,58,17647885.101,17647885.101,0.00000,310,10,0.00436,Singapore
+median_normal,1,genetic,8,58,17647885.101,17647885.101,0.00000,310,10,0.00447,Singapore
+median_normal,1,genetic,9,58,17647885.101,17647885.101,0.00000,310,10,0.00444,Singapore
+median_normal,1,genetic,10,58,17647885.101,17647885.101,0.00000,534,18,0.00785,Singapore
+median_normal,1,genetic,11,58,17647885.101,17647885.101,0.00000,310,10,0.00436,Singapore
+median_normal,1,genetic,12,58,17647885.101,17647885.101,0.00000,814,28,0.01184,Singapore
+median_normal,1,genetic,13,58,17647885.101,17647885.101,0.00000,394,13,0.00552,Singapore
+median_normal,1,genetic,14,58,17647885.101,17647885.101,0.00000,310,10,0.00449,Singapore
+median_normal,1,genetic,15,58,17647885.101,17647885.101,0.00000,450,15,0.00663,Singapore
+median_normal,1,genetic,16,58,17647885.101,17647885.101,0.00000,310,10,0.00440,Singapore
+median_normal,1,genetic,17,58,17647885.101,17647885.101,0.00000,562,19,0.00826,Singapore
+median_normal,1,genetic,18,58,17647885.101,17647885.101,0.00000,310,10,0.00448,Singapore
+median_normal,1,genetic,19,58,17647885.101,17647885.101,0.00000,310,10,0.00433,Singapore
+median_normal,2,greedy,,35;58,8297212.598,6843104.726,21.24924,133,2,0.00017,Le Havre; Singapore
+median_normal,2,greedy_swap,,35;44,6843104.726,6843104.726,0.00000,393,2,0.00056,Le Havre; Ningbo
+median_normal,2,tabu,0,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00185,Le Havre; Ningbo
+median_normal,2,tabu,1,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00184,Le Havre; Ningbo
+median_normal,2,tabu,2,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00183,Le Havre; Ningbo
+median_normal,2,tabu,3,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00183,Le Havre; Ningbo
+median_normal,2,tabu,4,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00184,Le Havre; Ningbo
+median_normal,2,tabu,5,35;44,6843104.726,6843104.726,0.00000,1171,9,0.00165,Le Havre; Ningbo
+median_normal,2,tabu,6,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00184,Le Havre; Ningbo
+median_normal,2,tabu,7,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00184,Le Havre; Ningbo
+median_normal,2,tabu,8,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00185,Le Havre; Ningbo
+median_normal,2,tabu,9,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00184,Le Havre; Ningbo
+median_normal,2,tabu,10,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00183,Le Havre; Ningbo
+median_normal,2,tabu,11,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00190,Le Havre; Ningbo
+median_normal,2,tabu,12,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00187,Le Havre; Ningbo
+median_normal,2,tabu,13,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00184,Le Havre; Ningbo
+median_normal,2,tabu,14,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00184,Le Havre; Ningbo
+median_normal,2,tabu,15,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00183,Le Havre; Ningbo
+median_normal,2,tabu,16,35;44,6843104.726,6843104.726,0.00000,1171,9,0.00166,Le Havre; Ningbo
+median_normal,2,tabu,17,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00183,Le Havre; Ningbo
+median_normal,2,tabu,18,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00183,Le Havre; Ningbo
+median_normal,2,tabu,19,35;44,6843104.726,6843104.726,0.00000,1301,10,0.00183,Le Havre; Ningbo
+median_normal,2,genetic,0,35;44,6843104.726,6843104.726,0.00000,310,10,0.00485,Le Havre; Ningbo
+median_normal,2,genetic,1,44;55,6893684.806,6843104.726,0.73914,1010,35,0.01604,Ningbo; Rotterdam
+median_normal,2,genetic,2,35;44,6843104.726,6843104.726,0.00000,1010,35,0.01611,Le Havre; Ningbo
+median_normal,2,genetic,3,35;44,6843104.726,6843104.726,0.00000,590,20,0.00927,Le Havre; Ningbo
+median_normal,2,genetic,4,35;44,6843104.726,6843104.726,0.00000,814,28,0.01274,Le Havre; Ningbo
+median_normal,2,genetic,5,29;35,7081769.476,6843104.726,3.48767,422,14,0.00654,Kaohsiung; Le Havre
+median_normal,2,genetic,6,39;44,6898219.376,6843104.726,0.80540,534,18,0.00810,Milford Haven; Ningbo
+median_normal,2,genetic,7,29;35,7081769.476,6843104.726,3.48767,730,25,0.01139,Kaohsiung; Le Havre
+median_normal,2,genetic,8,35;44,6843104.726,6843104.726,0.00000,646,22,0.01007,Le Havre; Ningbo
+median_normal,2,genetic,9,39;44,6898219.376,6843104.726,0.80540,394,13,0.00599,Milford Haven; Ningbo
+median_normal,2,genetic,10,29;35,7081769.476,6843104.726,3.48767,478,16,0.00741,Kaohsiung; Le Havre
+median_normal,2,genetic,11,39;44,6898219.376,6843104.726,0.80540,590,20,0.00914,Milford Haven; Ningbo
+median_normal,2,genetic,12,35;44,6843104.726,6843104.726,0.00000,898,31,0.01409,Le Havre; Ningbo
+median_normal,2,genetic,13,44;55,6893684.806,6843104.726,0.73914,562,19,0.00880,Ningbo; Rotterdam
+median_normal,2,genetic,14,35;44,6843104.726,6843104.726,0.00000,618,21,0.00959,Le Havre; Ningbo
+median_normal,2,genetic,15,35;51,7185358.118,6843104.726,5.00143,590,20,0.00917,Le Havre; Qingdao
+median_normal,2,genetic,16,35;44,6843104.726,6843104.726,0.00000,366,12,0.00551,Le Havre; Ningbo
+median_normal,2,genetic,17,44;55,6893684.806,6843104.726,0.73914,646,22,0.01004,Ningbo; Rotterdam
+median_normal,2,genetic,18,35;44,6843104.726,6843104.726,0.00000,590,20,0.00923,Le Havre; Ningbo
+median_normal,2,genetic,19,0;44,6905594.745,6843104.726,0.91318,646,22,0.01004,Antwerp; Ningbo
+median_normal,3,greedy,,35;44;58,5303564.555,4387599.605,20.87622,198,3,0.00026,Le Havre; Ningbo; Singapore
+median_normal,3,greedy_swap,,27;35;44,4387599.605,4387599.605,0.00000,582,2,0.00093,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,0,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00349,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,1,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00347,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,2,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00348,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,3,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00346,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,4,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00347,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,5,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00346,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,6,27;35;44,4387599.605,4387599.605,0.00000,1921,10,0.00315,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,7,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00343,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,8,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00343,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,9,27;35;44,4387599.605,4387599.605,0.00000,1921,10,0.00315,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,10,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00346,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,11,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00360,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,12,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00347,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,13,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00344,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,14,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00344,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,15,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00343,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,16,27;35;44,4387599.605,4387599.605,0.00000,1921,10,0.00312,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,17,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00343,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,18,27;35;44,4387599.605,4387599.605,0.00000,2113,11,0.00344,Jamnagar; Le Havre; Ningbo
+median_normal,3,tabu,19,27;35;44,4387599.605,4387599.605,0.00000,1921,10,0.00313,Jamnagar; Le Havre; Ningbo
+median_normal,3,genetic,0,27;35;44,4387599.605,4387599.605,0.00000,646,22,0.01088,Jamnagar; Le Havre; Ningbo
+median_normal,3,genetic,1,27;35;44,4387599.605,4387599.605,0.00000,814,28,0.01323,Jamnagar; Le Havre; Ningbo
+median_normal,3,genetic,2,27;35;44,4387599.605,4387599.605,0.00000,506,17,0.00832,Jamnagar; Le Havre; Ningbo
+median_normal,3,genetic,3,28;39;44,4952794.025,4387599.605,12.88163,590,20,0.00949,Jebel Dhanna; Milford Haven; Ningbo
+median_normal,3,genetic,4,27;35;44,4387599.605,4387599.605,0.00000,814,28,0.01348,Jamnagar; Le Havre; Ningbo
+median_normal,3,genetic,5,27;35;44,4387599.605,4387599.605,0.00000,1150,40,0.01892,Jamnagar; Le Havre; Ningbo
+median_normal,3,genetic,6,19;44;55,4798447.412,4387599.605,9.36384,1122,39,0.01835,Fujairah; Ningbo; Rotterdam
+median_normal,3,genetic,7,14;44;55,4928474.402,4387599.605,12.32735,562,19,0.00897,Das Island; Ningbo; Rotterdam
+median_normal,3,genetic,8,27;35;44,4387599.605,4387599.605,0.00000,1150,40,0.01851,Jamnagar; Le Havre; Ningbo
+median_normal,3,genetic,9,19;44;55,4798447.412,4387599.605,9.36384,1038,36,0.01653,Fujairah; Ningbo; Rotterdam
+median_normal,3,genetic,10,27;35;44,4387599.605,4387599.605,0.00000,954,33,0.01553,Jamnagar; Le Havre; Ningbo
+median_normal,3,genetic,11,35;44;59,4720253.810,4387599.605,7.58169,730,25,0.01164,Le Havre; Ningbo; Sohar
+median_normal,3,genetic,12,35;44;59,4720253.810,4387599.605,7.58169,982,34,0.01579,Le Havre; Ningbo; Sohar
+median_normal,3,genetic,13,0;14;44,4940569.860,4387599.605,12.60302,310,10,0.00482,Antwerp; Das Island; Ningbo
+median_normal,3,genetic,14,27;35;44,4387599.605,4387599.605,0.00000,1038,36,0.01711,Jamnagar; Le Havre; Ningbo
+median_normal,3,genetic,15,27;35;51,4602894.653,4387599.605,4.90690,618,21,0.01003,Jamnagar; Le Havre; Qingdao
+median_normal,3,genetic,16,35;44;59,4720253.810,4387599.605,7.58169,702,24,0.01127,Le Havre; Ningbo; Sohar
+median_normal,3,genetic,17,27;35;44,4387599.605,4387599.605,0.00000,674,23,0.01099,Jamnagar; Le Havre; Ningbo
+median_normal,3,genetic,18,27;35;44,4387599.605,4387599.605,0.00000,1150,40,0.01847,Jamnagar; Le Havre; Ningbo
+median_normal,3,genetic,19,19;35;44,4753264.005,4387599.605,8.33404,674,23,0.01096,Fujairah; Le Havre; Ningbo
+median_normal,4,greedy,,27;35;44;58,3864228.610,3637099.581,6.24478,262,4,0.00037,Jamnagar; Le Havre; Ningbo; Singapore
+median_normal,4,greedy_swap,,25;27;35;44,3637099.581,3637099.581,0.00000,766,2,0.00148,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,0,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00556,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,1,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00552,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,2,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00551,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,3,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00549,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,4,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00549,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,5,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00549,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,6,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00549,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,7,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00551,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,8,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00564,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,9,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00551,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,10,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00549,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,11,25;27;35;44,3637099.581,3637099.581,0.00000,3277,13,0.00594,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,12,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00550,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,13,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00550,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,14,25;27;35;44,3637099.581,3637099.581,0.00000,3277,13,0.00596,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,15,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00548,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,16,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00548,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,17,25;27;35;44,3637099.581,3637099.581,0.00000,3025,12,0.00549,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,18,25;27;35;44,3637099.581,3637099.581,0.00000,2773,11,0.00503,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,tabu,19,25;27;35;44,3637099.581,3637099.581,0.00000,2773,11,0.00503,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,genetic,0,18;44;55;59,4103803.003,3637099.581,12.83175,562,19,0.00922,Esmeraldas; Ningbo; Rotterdam; Sohar
+median_normal,4,genetic,1,25;27;44;55,3642092.873,3637099.581,0.13729,478,16,0.00784,Houston; Jamnagar; Ningbo; Rotterdam
+median_normal,4,genetic,2,25;27;44;55,3642092.873,3637099.581,0.13729,814,28,0.01334,Houston; Jamnagar; Ningbo; Rotterdam
+median_normal,4,genetic,3,19;25;44;55,4007245.859,3637099.581,10.17696,674,23,0.01125,Fujairah; Houston; Ningbo; Rotterdam
+median_normal,4,genetic,4,27;43;44;55,3747943.074,3637099.581,3.04758,562,19,0.00919,Jamnagar; New York; Ningbo; Rotterdam
+median_normal,4,genetic,5,4;27;36;44,3835827.675,3637099.581,5.46392,814,28,0.01339,Bilbao; Jamnagar; Los Angeles; Ningbo
+median_normal,4,genetic,6,9;19;35;44,4085371.563,3637099.581,12.32499,534,18,0.00890,Cayo Arcas; Fujairah; Le Havre; Ningbo
+median_normal,4,genetic,7,24;27;51;62,4189057.804,3637099.581,15.17578,562,19,0.00933,Hound Point; Jamnagar; Qingdao; Trieste
+median_normal,4,genetic,8,25;27;44;55,3642092.873,3637099.581,0.13729,1150,40,0.01887,Houston; Jamnagar; Ningbo; Rotterdam
+median_normal,4,genetic,9,27;36;39;44,3766862.813,3637099.581,3.56777,926,32,0.01526,Jamnagar; Los Angeles; Milford Haven; Ningbo
+median_normal,4,genetic,10,2;4;27;44,3844218.995,3637099.581,5.69463,870,30,0.01433,Balboa; Bilbao; Jamnagar; Ningbo
+median_normal,4,genetic,11,25;35;44;59,3969753.785,3637099.581,9.14614,786,27,0.01296,Houston; Le Havre; Ningbo; Sohar
+median_normal,4,genetic,12,25;39;59;63,4364255.047,3637099.581,19.99273,506,17,0.00814,Houston; Milford Haven; Sohar; Ulsan
+median_normal,4,genetic,13,0;2;27;44,3767808.178,3637099.581,3.59376,674,23,0.01110,Antwerp; Balboa; Jamnagar; Ningbo
+median_normal,4,genetic,14,0;9;27;44,3741468.502,3637099.581,2.86956,1150,40,0.01897,Antwerp; Cayo Arcas; Jamnagar; Ningbo
+median_normal,4,genetic,15,27;35;36;44,3707005.242,3637099.581,1.92202,646,22,0.01086,Jamnagar; Le Havre; Los Angeles; Ningbo
+median_normal,4,genetic,16,25;27;35;44,3637099.581,3637099.581,0.00000,590,20,0.00933,Houston; Jamnagar; Le Havre; Ningbo
+median_normal,4,genetic,17,2;35;44;59,4048050.766,3637099.581,11.29887,1066,37,0.01749,Balboa; Le Havre; Ningbo; Sohar
+median_normal,4,genetic,18,27;36;44;55,3747467.834,3637099.581,3.03451,702,24,0.01179,Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,4,genetic,19,44;46;55;59,4194108.700,3637099.581,15.31465,478,16,0.00782,Ningbo; Piraeus; Rotterdam; Sohar
+median_normal,5,greedy,,25;27;35;44;58,3113728.586,2956266.281,5.32639,325,5,0.00049,Houston; Jamnagar; Le Havre; Ningbo; Singapore
+median_normal,5,greedy_swap,,25;27;36;44;55,2956266.281,2956266.281,0.00000,1255,3,0.00258,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,0,25;27;36;44;55,2956266.281,2956266.281,0.00000,4031,13,0.00844,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,1,25;27;36;44;55,2956266.281,2956266.281,0.00000,4031,13,0.00844,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,2,25;27;36;44;55,2956266.281,2956266.281,0.00000,4031,13,0.00864,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,3,25;27;36;44;55,2956266.281,2956266.281,0.00000,4341,14,0.00918,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,4,25;27;36;44;55,2956266.281,2956266.281,0.00000,4031,13,0.00845,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,5,25;27;36;44;55,2956266.281,2956266.281,0.00000,4031,13,0.00841,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,6,25;27;36;44;55,2956266.281,2956266.281,0.00000,4031,13,0.00841,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,7,25;27;36;44;55,2956266.281,2956266.281,0.00000,3721,12,0.00775,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,8,25;27;36;44;55,2956266.281,2956266.281,0.00000,4031,13,0.00840,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,9,25;27;36;44;55,2956266.281,2956266.281,0.00000,3721,12,0.00776,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,10,25;27;36;44;55,2956266.281,2956266.281,0.00000,4341,14,0.00905,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,11,25;27;36;44;55,2956266.281,2956266.281,0.00000,4031,13,0.00840,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,12,25;27;36;44;55,2956266.281,2956266.281,0.00000,4031,13,0.00854,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,13,25;27;36;44;55,2956266.281,2956266.281,0.00000,3721,12,0.00794,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,14,25;27;36;44;55,2956266.281,2956266.281,0.00000,4341,14,0.00915,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,15,25;27;36;44;55,2956266.281,2956266.281,0.00000,4031,13,0.00860,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,16,25;27;36;44;55,2956266.281,2956266.281,0.00000,4031,13,0.00858,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,17,25;27;36;44;55,2956266.281,2956266.281,0.00000,4031,13,0.00860,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,18,25;27;36;44;55,2956266.281,2956266.281,0.00000,4031,13,0.00850,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,tabu,19,25;27;36;44;55,2956266.281,2956266.281,0.00000,4031,13,0.00843,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_normal,5,genetic,0,2;9;35;44;59,3380158.325,2956266.281,14.33876,870,30,0.01539,Balboa; Cayo Arcas; Le Havre; Ningbo; Sohar
+median_normal,5,genetic,1,0;11;27;44;52,3417898.919,2956266.281,15.61539,590,20,0.01029,Antwerp; Constanta; Jamnagar; Ningbo; Quintero
+median_normal,5,genetic,2,8;27;35;36;44,3140324.599,2956266.281,6.22604,702,24,0.01228,Cartagena; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_normal,5,genetic,3,2;35;44;53;62,3642455.781,2956266.281,23.21136,506,17,0.00866,Balboa; Le Havre; Ningbo; Ras Laffan; Trieste
+median_normal,5,genetic,4,2;9;27;44;55,3043213.398,2956266.281,2.94111,926,32,0.01603,Balboa; Cayo Arcas; Jamnagar; Ningbo; Rotterdam
+median_normal,5,genetic,5,2;35;43;51;59,3623199.294,2956266.281,22.55998,730,25,0.01276,Balboa; Le Havre; New York; Qingdao; Sohar
+median_normal,5,genetic,6,0;9;27;38;44,3263670.614,2956266.281,10.39840,702,24,0.01205,Antwerp; Cayo Arcas; Jamnagar; Mersin; Ningbo
+median_normal,5,genetic,7,9;27;44;46;55,3142934.782,2956266.281,6.31433,898,31,0.01590,Cayo Arcas; Jamnagar; Ningbo; Piraeus; Rotterdam
+median_normal,5,genetic,8,25;36;55;59;63,3619590.204,2956266.281,22.43789,1150,40,0.02029,Houston; Los Angeles; Rotterdam; Sohar; Ulsan
+median_normal,5,genetic,9,2;25;27;44;55,2964657.601,2956266.281,0.28385,1150,40,0.01991,Balboa; Houston; Jamnagar; Ningbo; Rotterdam
+median_normal,5,genetic,10,19;25;35;36;51,3522417.622,2956266.281,19.15089,1150,40,0.02021,Fujairah; Houston; Le Havre; Los Angeles; Qingdao
+median_normal,5,genetic,11,25;36;44;55;59,3288409.071,2956266.281,11.23521,1150,40,0.02019,Houston; Los Angeles; Ningbo; Rotterdam; Sohar
+median_normal,5,genetic,12,14;43;46;55;63,3952774.309,2956266.281,33.70833,618,21,0.01053,Das Island; New York; Piraeus; Rotterdam; Ulsan
+median_normal,5,genetic,13,9;18;27;44;55,3059014.456,2956266.281,3.47561,898,31,0.01584,Cayo Arcas; Esmeraldas; Jamnagar; Ningbo; Rotterdam
+median_normal,5,genetic,14,2;11;27;44;55,3282250.870,2956266.281,11.02690,674,23,0.01174,Balboa; Constanta; Jamnagar; Ningbo; Rotterdam
+median_normal,5,genetic,15,0;8;27;36;44,3156297.187,2956266.281,6.76634,506,17,0.00870,Antwerp; Cartagena; Jamnagar; Los Angeles; Ningbo
+median_normal,5,genetic,16,9;18;27;44;55,3059014.456,2956266.281,3.47561,646,22,0.01144,Cayo Arcas; Esmeraldas; Jamnagar; Ningbo; Rotterdam
+median_normal,5,genetic,17,18;25;27;35;44,2980697.596,2956266.281,0.82642,926,32,0.01631,Esmeraldas; Houston; Jamnagar; Le Havre; Ningbo
+median_normal,5,genetic,18,14;25;35;44;62,3538754.706,2956266.281,19.70352,506,17,0.00878,Das Island; Houston; Le Havre; Ningbo; Trieste
+median_normal,5,genetic,19,25;35;44;46;59,3439582.371,2956266.281,16.34887,422,14,0.00724,Houston; Le Havre; Ningbo; Piraeus; Sohar
+median_average,1,greedy,,58,20714225.082,20714225.082,0.00000,67,1,0.00008,Singapore
+median_average,1,greedy_swap,,58,20714225.082,20714225.082,0.00000,133,1,0.00013,Singapore
+median_average,1,tabu,0,58,20714225.082,20714225.082,0.00000,595,9,0.00061,Singapore
+median_average,1,tabu,1,58,20714225.082,20714225.082,0.00000,595,9,0.00060,Singapore
+median_average,1,tabu,2,58,20714225.082,20714225.082,0.00000,595,9,0.00060,Singapore
+median_average,1,tabu,3,58,20714225.082,20714225.082,0.00000,595,9,0.00060,Singapore
+median_average,1,tabu,4,58,20714225.082,20714225.082,0.00000,595,9,0.00059,Singapore
+median_average,1,tabu,5,58,20714225.082,20714225.082,0.00000,595,9,0.00059,Singapore
+median_average,1,tabu,6,58,20714225.082,20714225.082,0.00000,595,9,0.00060,Singapore
+median_average,1,tabu,7,58,20714225.082,20714225.082,0.00000,595,9,0.00059,Singapore
+median_average,1,tabu,8,58,20714225.082,20714225.082,0.00000,595,9,0.00059,Singapore
+median_average,1,tabu,9,58,20714225.082,20714225.082,0.00000,595,9,0.00059,Singapore
+median_average,1,tabu,10,58,20714225.082,20714225.082,0.00000,595,9,0.00059,Singapore
+median_average,1,tabu,11,58,20714225.082,20714225.082,0.00000,595,9,0.00059,Singapore
+median_average,1,tabu,12,58,20714225.082,20714225.082,0.00000,595,9,0.00059,Singapore
+median_average,1,tabu,13,58,20714225.082,20714225.082,0.00000,595,9,0.00060,Singapore
+median_average,1,tabu,14,58,20714225.082,20714225.082,0.00000,595,9,0.00059,Singapore
+median_average,1,tabu,15,58,20714225.082,20714225.082,0.00000,595,9,0.00059,Singapore
+median_average,1,tabu,16,58,20714225.082,20714225.082,0.00000,595,9,0.00059,Singapore
+median_average,1,tabu,17,58,20714225.082,20714225.082,0.00000,595,9,0.00059,Singapore
+median_average,1,tabu,18,58,20714225.082,20714225.082,0.00000,595,9,0.00059,Singapore
+median_average,1,tabu,19,58,20714225.082,20714225.082,0.00000,595,9,0.00059,Singapore
+median_average,1,genetic,0,58,20714225.082,20714225.082,0.00000,478,16,0.00708,Singapore
+median_average,1,genetic,1,58,20714225.082,20714225.082,0.00000,310,10,0.00443,Singapore
+median_average,1,genetic,2,58,20714225.082,20714225.082,0.00000,310,10,0.00440,Singapore
+median_average,1,genetic,3,58,20714225.082,20714225.082,0.00000,310,10,0.00447,Singapore
+median_average,1,genetic,4,58,20714225.082,20714225.082,0.00000,310,10,0.00440,Singapore
+median_average,1,genetic,5,58,20714225.082,20714225.082,0.00000,618,21,0.00904,Singapore
+median_average,1,genetic,6,58,20714225.082,20714225.082,0.00000,450,15,0.00674,Singapore
+median_average,1,genetic,7,58,20714225.082,20714225.082,0.00000,310,10,0.00560,Singapore
+median_average,1,genetic,8,58,20714225.082,20714225.082,0.00000,310,10,0.00480,Singapore
+median_average,1,genetic,9,58,20714225.082,20714225.082,0.00000,310,10,0.00453,Singapore
+median_average,1,genetic,10,5,20913149.146,20714225.082,0.96033,422,14,0.00618,Bintulu
+median_average,1,genetic,11,58,20714225.082,20714225.082,0.00000,310,10,0.00433,Singapore
+median_average,1,genetic,12,58,20714225.082,20714225.082,0.00000,590,20,0.00867,Singapore
+median_average,1,genetic,13,58,20714225.082,20714225.082,0.00000,394,13,0.00568,Singapore
+median_average,1,genetic,14,58,20714225.082,20714225.082,0.00000,310,10,0.00446,Singapore
+median_average,1,genetic,15,58,20714225.082,20714225.082,0.00000,366,12,0.00531,Singapore
+median_average,1,genetic,16,58,20714225.082,20714225.082,0.00000,310,10,0.00433,Singapore
+median_average,1,genetic,17,58,20714225.082,20714225.082,0.00000,338,11,0.00493,Singapore
+median_average,1,genetic,18,58,20714225.082,20714225.082,0.00000,310,10,0.00453,Singapore
+median_average,1,genetic,19,58,20714225.082,20714225.082,0.00000,310,10,0.00435,Singapore
+median_average,2,greedy,,35;58,8902729.985,7219737.541,23.31099,133,2,0.00016,Le Havre; Singapore
+median_average,2,greedy_swap,,35;44,7219737.541,7219737.541,0.00000,393,2,0.00049,Le Havre; Ningbo
+median_average,2,tabu,0,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00186,Le Havre; Ningbo
+median_average,2,tabu,1,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00186,Le Havre; Ningbo
+median_average,2,tabu,2,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00185,Le Havre; Ningbo
+median_average,2,tabu,3,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00185,Le Havre; Ningbo
+median_average,2,tabu,4,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00184,Le Havre; Ningbo
+median_average,2,tabu,5,35;44,7219737.541,7219737.541,0.00000,1171,9,0.00166,Le Havre; Ningbo
+median_average,2,tabu,6,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00185,Le Havre; Ningbo
+median_average,2,tabu,7,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00194,Le Havre; Ningbo
+median_average,2,tabu,8,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00197,Le Havre; Ningbo
+median_average,2,tabu,9,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00189,Le Havre; Ningbo
+median_average,2,tabu,10,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00185,Le Havre; Ningbo
+median_average,2,tabu,11,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00184,Le Havre; Ningbo
+median_average,2,tabu,12,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00185,Le Havre; Ningbo
+median_average,2,tabu,13,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00185,Le Havre; Ningbo
+median_average,2,tabu,14,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00184,Le Havre; Ningbo
+median_average,2,tabu,15,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00184,Le Havre; Ningbo
+median_average,2,tabu,16,35;44,7219737.541,7219737.541,0.00000,1171,9,0.00166,Le Havre; Ningbo
+median_average,2,tabu,17,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00184,Le Havre; Ningbo
+median_average,2,tabu,18,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00185,Le Havre; Ningbo
+median_average,2,tabu,19,35;44,7219737.541,7219737.541,0.00000,1301,10,0.00185,Le Havre; Ningbo
+median_average,2,genetic,0,35;44,7219737.541,7219737.541,0.00000,310,10,0.00478,Le Havre; Ningbo
+median_average,2,genetic,1,39;44,7261435.638,7219737.541,0.57756,982,34,0.01549,Milford Haven; Ningbo
+median_average,2,genetic,2,29;55,7586602.253,7219737.541,5.08141,394,13,0.00600,Kaohsiung; Rotterdam
+median_average,2,genetic,3,35;44,7219737.541,7219737.541,0.00000,590,20,0.00924,Le Havre; Ningbo
+median_average,2,genetic,4,24;29,7856186.661,7219737.541,8.81541,366,12,0.00551,Hound Point; Kaohsiung
+median_average,2,genetic,5,35;44,7219737.541,7219737.541,0.00000,506,17,0.00778,Le Havre; Ningbo
+median_average,2,genetic,6,35;44,7219737.541,7219737.541,0.00000,870,30,0.01333,Le Havre; Ningbo
+median_average,2,genetic,7,29;35,7515750.396,7219737.541,4.10005,730,25,0.01137,Kaohsiung; Le Havre
+median_average,2,genetic,8,35;44,7219737.541,7219737.541,0.00000,758,26,0.01166,Le Havre; Ningbo
+median_average,2,genetic,9,39;44,7261435.638,7219737.541,0.57756,394,13,0.00606,Milford Haven; Ningbo
+median_average,2,genetic,10,29;35,7515750.396,7219737.541,4.10005,478,16,0.00744,Kaohsiung; Le Havre
+median_average,2,genetic,11,35;44,7219737.541,7219737.541,0.00000,646,22,0.01007,Le Havre; Ningbo
+median_average,2,genetic,12,35;44,7219737.541,7219737.541,0.00000,786,27,0.01246,Le Havre; Ningbo
+median_average,2,genetic,13,39;44,7261435.638,7219737.541,0.57756,422,14,0.00656,Milford Haven; Ningbo
+median_average,2,genetic,14,35;44,7219737.541,7219737.541,0.00000,618,21,0.00976,Le Havre; Ningbo
+median_average,2,genetic,15,35;44,7219737.541,7219737.541,0.00000,758,26,0.01191,Le Havre; Ningbo
+median_average,2,genetic,16,35;44,7219737.541,7219737.541,0.00000,422,14,0.00647,Le Havre; Ningbo
+median_average,2,genetic,17,39;44,7261435.638,7219737.541,0.57756,646,22,0.01001,Milford Haven; Ningbo
+median_average,2,genetic,18,35;44,7219737.541,7219737.541,0.00000,366,12,0.00574,Le Havre; Ningbo
+median_average,2,genetic,19,39;44,7261435.638,7219737.541,0.57756,478,16,0.00746,Milford Haven; Ningbo
+median_average,3,greedy,,35;44;58,5909081.921,4638611.975,27.38901,198,3,0.00027,Le Havre; Ningbo; Singapore
+median_average,3,greedy_swap,,27;35;44,4638611.975,4638611.975,0.00000,582,2,0.00082,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,0,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00346,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,1,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00345,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,2,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00345,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,3,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00346,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,4,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00345,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,5,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00345,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,6,27;35;44,4638611.975,4638611.975,0.00000,1921,10,0.00313,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,7,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00343,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,8,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00343,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,9,27;35;44,4638611.975,4638611.975,0.00000,1921,10,0.00315,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,10,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00357,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,11,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00349,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,12,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00345,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,13,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00342,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,14,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00342,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,15,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00343,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,16,27;35;44,4638611.975,4638611.975,0.00000,1921,10,0.00317,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,17,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00350,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,18,27;35;44,4638611.975,4638611.975,0.00000,2113,11,0.00350,Jamnagar; Le Havre; Ningbo
+median_average,3,tabu,19,27;35;44,4638611.975,4638611.975,0.00000,1921,10,0.00322,Jamnagar; Le Havre; Ningbo
+median_average,3,genetic,0,27;39;51,4907440.191,4638611.975,5.79545,870,30,0.01442,Jamnagar; Milford Haven; Qingdao
+median_average,3,genetic,1,27;35;44,4638611.975,4638611.975,0.00000,1150,40,0.01911,Jamnagar; Le Havre; Ningbo
+median_average,3,genetic,2,19;39;44,5061172.574,4638611.975,9.10963,366,12,0.00602,Fujairah; Milford Haven; Ningbo
+median_average,3,genetic,3,19;35;44,5005922.178,4638611.975,7.91854,1038,36,0.01701,Fujairah; Le Havre; Ningbo
+median_average,3,genetic,4,27;35;44,4638611.975,4638611.975,0.00000,814,28,0.01316,Jamnagar; Le Havre; Ningbo
+median_average,3,genetic,5,27;35;44,4638611.975,4638611.975,0.00000,1150,40,0.01870,Jamnagar; Le Havre; Ningbo
+median_average,3,genetic,6,27;35;44,4638611.975,4638611.975,0.00000,562,19,0.00911,Jamnagar; Le Havre; Ningbo
+median_average,3,genetic,7,27;44;55,4686756.398,4638611.975,1.03791,786,27,0.01262,Jamnagar; Ningbo; Rotterdam
+median_average,3,genetic,8,19;24;44,5288647.922,4638611.975,14.01359,422,14,0.00654,Fujairah; Hound Point; Ningbo
+median_average,3,genetic,9,27;35;44,4638611.975,4638611.975,0.00000,1150,40,0.01838,Jamnagar; Le Havre; Ningbo
+median_average,3,genetic,10,27;35;44,4638611.975,4638611.975,0.00000,1150,40,0.01848,Jamnagar; Le Havre; Ningbo
+median_average,3,genetic,11,35;44;59,4973050.935,4638611.975,7.20989,562,19,0.00885,Le Havre; Ningbo; Sohar
+median_average,3,genetic,12,19;51;55,5268490.920,4638611.975,13.57904,450,15,0.00705,Fujairah; Qingdao; Rotterdam
+median_average,3,genetic,13,27;44;55,4686756.398,4638611.975,1.03791,422,14,0.00666,Jamnagar; Ningbo; Rotterdam
+median_average,3,genetic,14,27;35;44,4638611.975,4638611.975,0.00000,814,28,0.01313,Jamnagar; Le Havre; Ningbo
+median_average,3,genetic,15,27;35;44,4638611.975,4638611.975,0.00000,786,27,0.01249,Jamnagar; Le Havre; Ningbo
+median_average,3,genetic,16,19;44;55,5053668.835,4638611.975,8.94787,842,29,0.01355,Fujairah; Ningbo; Rotterdam
+median_average,3,genetic,17,27;35;44,4638611.975,4638611.975,0.00000,1010,35,0.01632,Jamnagar; Le Havre; Ningbo
+median_average,3,genetic,18,0;27;51,4912598.286,4638611.975,5.90664,562,19,0.00892,Antwerp; Jamnagar; Qingdao
+median_average,3,genetic,19,27;35;44,4638611.975,4638611.975,0.00000,478,16,0.00765,Jamnagar; Le Havre; Ningbo
+median_average,4,greedy,,27;35;44;58,4119377.237,3888111.931,5.94801,262,4,0.00037,Jamnagar; Le Havre; Ningbo; Singapore
+median_average,4,greedy_swap,,25;27;35;44,3888111.931,3888111.931,0.00000,766,2,0.00127,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,0,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00565,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,1,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00560,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,2,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00559,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,3,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00559,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,4,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00560,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,5,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00556,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,6,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00555,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,7,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00557,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,8,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00557,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,9,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00556,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,10,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00556,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,11,25;27;35;44,3888111.931,3888111.931,0.00000,3277,13,0.00603,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,12,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00556,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,13,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00556,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,14,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00556,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,15,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00555,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,16,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00555,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,17,25;27;35;44,3888111.931,3888111.931,0.00000,3025,12,0.00555,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,18,25;27;35;44,3888111.931,3888111.931,0.00000,2773,11,0.00509,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,tabu,19,25;27;35;44,3888111.931,3888111.931,0.00000,2773,11,0.00509,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,genetic,0,27;44;55;62,4058814.250,3888111.931,4.39037,562,19,0.00931,Jamnagar; Ningbo; Rotterdam; Trieste
+median_average,4,genetic,1,18;27;44;55,4025122.183,3888111.931,3.52382,618,21,0.01011,Esmeraldas; Jamnagar; Ningbo; Rotterdam
+median_average,4,genetic,2,25;27;51;55,4109922.960,3888111.931,5.70485,814,28,0.01362,Houston; Jamnagar; Qingdao; Rotterdam
+median_average,4,genetic,3,9;19;44;55,4338147.356,3888111.931,11.57465,674,23,0.01114,Cayo Arcas; Fujairah; Ningbo; Rotterdam
+median_average,4,genetic,4,9;27;35;44,3970719.512,3888111.931,2.12462,730,25,0.01200,Cayo Arcas; Jamnagar; Le Havre; Ningbo
+median_average,4,genetic,5,25;27;35;44,3888111.931,3888111.931,0.00000,1150,40,0.01906,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,genetic,6,25;27;35;44,3888111.931,3888111.931,0.00000,898,31,0.01494,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,genetic,7,25;27;44;55,3895554.837,3888111.931,0.19143,982,34,0.01649,Houston; Jamnagar; Ningbo; Rotterdam
+median_average,4,genetic,8,25;27;35;44,3888111.931,3888111.931,0.00000,870,30,0.01442,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,genetic,9,0;25;27;44,3917144.868,3888111.931,0.74671,786,27,0.01310,Antwerp; Houston; Jamnagar; Ningbo
+median_average,4,genetic,10,25;35;44;59,4222550.892,3888111.931,8.60158,1150,40,0.01937,Houston; Le Havre; Ningbo; Sohar
+median_average,4,genetic,11,9;35;44;59,4305158.472,3888111.931,10.72620,590,20,0.00969,Cayo Arcas; Le Havre; Ningbo; Sohar
+median_average,4,genetic,12,0;25;27;63,4202322.969,3888111.931,8.08133,730,25,0.01201,Antwerp; Houston; Jamnagar; Ulsan
+median_average,4,genetic,13,0;25;27;44,3917144.868,3888111.931,0.74671,506,17,0.00829,Antwerp; Houston; Jamnagar; Ningbo
+median_average,4,genetic,14,14;55;58;63,5038622.663,3888111.931,29.59047,478,16,0.00779,Das Island; Rotterdam; Singapore; Ulsan
+median_average,4,genetic,15,27;35;36;44,3958017.611,3888111.931,1.79793,646,22,0.01086,Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,4,genetic,16,25;35;44;59,4222550.892,3888111.931,8.60158,534,18,0.00876,Houston; Le Havre; Ningbo; Sohar
+median_average,4,genetic,17,25;27;35;44,3888111.931,3888111.931,0.00000,1150,40,0.01923,Houston; Jamnagar; Le Havre; Ningbo
+median_average,4,genetic,18,27;44;55;62,4058814.250,3888111.931,4.39037,814,28,0.01373,Jamnagar; Ningbo; Rotterdam; Trieste
+median_average,4,genetic,19,25;27;35;44,3888111.931,3888111.931,0.00000,646,22,0.01083,Houston; Jamnagar; Le Havre; Ningbo
+median_average,5,greedy,,25;27;35;44;58,3368877.193,3207517.568,5.03067,325,5,0.00049,Houston; Jamnagar; Le Havre; Ningbo; Singapore
+median_average,5,greedy_swap,,25;27;35;36;44,3207517.568,3207517.568,0.00000,945,2,0.00175,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,0,25;27;35;36;44,3207517.568,3207517.568,0.00000,4341,14,0.00914,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,1,25;27;35;36;44,3207517.568,3207517.568,0.00000,4031,13,0.00841,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,2,25;27;35;36;44,3207517.568,3207517.568,0.00000,3721,12,0.00778,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,3,25;27;35;36;44,3207517.568,3207517.568,0.00000,4031,13,0.00859,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,4,25;27;35;36;44,3207517.568,3207517.568,0.00000,4341,14,0.00936,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,5,25;27;35;36;44,3207517.568,3207517.568,0.00000,4341,14,0.00921,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,6,25;27;35;36;44,3207517.568,3207517.568,0.00000,4031,13,0.00845,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,7,25;27;35;36;44,3207517.568,3207517.568,0.00000,3721,12,0.00783,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,8,25;27;35;36;44,3207517.568,3207517.568,0.00000,4031,13,0.00842,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,9,25;27;35;36;44,3207517.568,3207517.568,0.00000,4031,13,0.00844,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,10,25;27;35;36;44,3207517.568,3207517.568,0.00000,4031,13,0.00848,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,11,25;27;35;36;44,3207517.568,3207517.568,0.00000,4031,13,0.00860,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,12,25;27;35;36;44,3207517.568,3207517.568,0.00000,4341,14,0.00919,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,13,25;27;35;36;44,3207517.568,3207517.568,0.00000,4031,13,0.00881,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,14,25;27;35;36;44,3207517.568,3207517.568,0.00000,4651,15,0.00986,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,15,25;27;35;36;44,3207517.568,3207517.568,0.00000,3721,12,0.00785,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,16,25;27;35;36;44,3207517.568,3207517.568,0.00000,3721,12,0.00787,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,17,25;27;35;36;44,3207517.568,3207517.568,0.00000,4341,14,0.00913,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,18,25;27;35;36;44,3207517.568,3207517.568,0.00000,3721,12,0.00797,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,tabu,19,25;27;35;36;44,3207517.568,3207517.568,0.00000,4341,14,0.00918,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,genetic,0,2;27;35;44;46,3441106.209,3207517.568,7.28254,590,20,0.01058,Balboa; Jamnagar; Le Havre; Ningbo; Piraeus
+median_average,5,genetic,1,25;27;35;36;44,3207517.568,3207517.568,0.00000,898,31,0.01569,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,genetic,2,25;35;37;44;59,3762547.262,3207517.568,17.30403,506,17,0.00893,Houston; Le Havre; Map Ta Phut; Ningbo; Sohar
+median_average,5,genetic,3,17;19;35;36;44,3841533.069,3207517.568,19.76655,562,19,0.00970,Es Sider; Fujairah; Le Havre; Los Angeles; Ningbo
+median_average,5,genetic,4,2;25;27;44;55,3218119.558,3207517.568,0.33054,982,34,0.01719,Balboa; Houston; Jamnagar; Ningbo; Rotterdam
+median_average,5,genetic,5,2;27;35;51;58,3567612.084,3207517.568,11.22658,982,34,0.01719,Balboa; Jamnagar; Le Havre; Qingdao; Singapore
+median_average,5,genetic,6,9;27;51;55;58,3587485.128,3207517.568,11.84616,786,27,0.01375,Cayo Arcas; Jamnagar; Qingdao; Rotterdam; Singapore
+median_average,5,genetic,7,2;25;27;35;44,3215908.887,3207517.568,0.26161,814,28,0.01449,Balboa; Houston; Jamnagar; Le Havre; Ningbo
+median_average,5,genetic,8,2;8;27;44;55,3394454.892,3207517.568,5.82810,1150,40,0.02003,Balboa; Cartagena; Jamnagar; Ningbo; Rotterdam
+median_average,5,genetic,9,8;18;27;39;44,3525665.328,3207517.568,9.91882,394,13,0.00680,Cartagena; Esmeraldas; Jamnagar; Milford Haven; Ningbo
+median_average,5,genetic,10,27;43;44;52;55,3472735.585,3207517.568,8.26864,870,30,0.01498,Jamnagar; New York; Ningbo; Quintero; Rotterdam
+median_average,5,genetic,11,9;27;44;46;55,3404275.197,3207517.568,6.13427,926,32,0.01622,Cayo Arcas; Jamnagar; Ningbo; Piraeus; Rotterdam
+median_average,5,genetic,12,9;27;35;36;44,3290125.148,3207517.568,2.57544,1038,36,0.01819,Cayo Arcas; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,genetic,13,0;25;27;36;44,3231171.837,3207517.568,0.73746,786,27,0.01381,Antwerp; Houston; Jamnagar; Los Angeles; Ningbo
+median_average,5,genetic,14,2;25;27;35;44,3215908.887,3207517.568,0.26161,786,27,0.01392,Balboa; Houston; Jamnagar; Le Havre; Ningbo
+median_average,5,genetic,15,0;17;27;44;58,3654105.569,3207517.568,13.92317,590,20,0.01013,Antwerp; Es Sider; Jamnagar; Ningbo; Singapore
+median_average,5,genetic,16,9;27;36;44;55,3288284.035,3207517.568,2.51804,870,30,0.01543,Cayo Arcas; Jamnagar; Los Angeles; Ningbo; Rotterdam
+median_average,5,genetic,17,8;27;35;36;51,3590657.988,3207517.568,11.94508,758,26,0.01330,Cartagena; Jamnagar; Le Havre; Los Angeles; Qingdao
+median_average,5,genetic,18,25;27;35;36;44,3207517.568,3207517.568,0.00000,870,30,0.01501,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_average,5,genetic,19,9;27;35;36;44,3290125.148,3207517.568,2.57544,926,32,0.01631,Cayo Arcas; Jamnagar; Le Havre; Los Angeles; Ningbo
+median_worst,1,greedy,,33,27047983.161,27047983.161,0.00000,67,1,0.00007,Kwinana
+median_worst,1,greedy_swap,,33,27047983.161,27047983.161,0.00000,133,1,0.00012,Kwinana
+median_worst,1,tabu,0,33,27047983.161,27047983.161,0.00000,595,9,0.00059,Kwinana
+median_worst,1,tabu,1,33,27047983.161,27047983.161,0.00000,595,9,0.00058,Kwinana
+median_worst,1,tabu,2,33,27047983.161,27047983.161,0.00000,595,9,0.00058,Kwinana
+median_worst,1,tabu,3,33,27047983.161,27047983.161,0.00000,595,9,0.00058,Kwinana
+median_worst,1,tabu,4,33,27047983.161,27047983.161,0.00000,595,9,0.00058,Kwinana
+median_worst,1,tabu,5,33,27047983.161,27047983.161,0.00000,595,9,0.00058,Kwinana
+median_worst,1,tabu,6,33,27047983.161,27047983.161,0.00000,595,9,0.00058,Kwinana
+median_worst,1,tabu,7,33,27047983.161,27047983.161,0.00000,595,9,0.00058,Kwinana
+median_worst,1,tabu,8,33,27047983.161,27047983.161,0.00000,595,9,0.00058,Kwinana
+median_worst,1,tabu,9,33,27047983.161,27047983.161,0.00000,595,9,0.00057,Kwinana
+median_worst,1,tabu,10,33,27047983.161,27047983.161,0.00000,595,9,0.00057,Kwinana
+median_worst,1,tabu,11,33,27047983.161,27047983.161,0.00000,595,9,0.00057,Kwinana
+median_worst,1,tabu,12,33,27047983.161,27047983.161,0.00000,595,9,0.00057,Kwinana
+median_worst,1,tabu,13,33,27047983.161,27047983.161,0.00000,595,9,0.00057,Kwinana
+median_worst,1,tabu,14,33,27047983.161,27047983.161,0.00000,595,9,0.00058,Kwinana
+median_worst,1,tabu,15,33,27047983.161,27047983.161,0.00000,595,9,0.00057,Kwinana
+median_worst,1,tabu,16,33,27047983.161,27047983.161,0.00000,595,9,0.00057,Kwinana
+median_worst,1,tabu,17,33,27047983.161,27047983.161,0.00000,595,9,0.00058,Kwinana
+median_worst,1,tabu,18,33,27047983.161,27047983.161,0.00000,595,9,0.00058,Kwinana
+median_worst,1,tabu,19,33,27047983.161,27047983.161,0.00000,595,9,0.00058,Kwinana
+median_worst,1,genetic,0,33,27047983.161,27047983.161,0.00000,310,10,0.00445,Kwinana
+median_worst,1,genetic,1,33,27047983.161,27047983.161,0.00000,310,10,0.00444,Kwinana
+median_worst,1,genetic,2,33,27047983.161,27047983.161,0.00000,338,11,0.00474,Kwinana
+median_worst,1,genetic,3,33,27047983.161,27047983.161,0.00000,338,11,0.00479,Kwinana
+median_worst,1,genetic,4,48,27146806.697,27047983.161,0.36536,310,10,0.00446,Port Moresby
+median_worst,1,genetic,5,33,27047983.161,27047983.161,0.00000,310,10,0.00453,Kwinana
+median_worst,1,genetic,6,33,27047983.161,27047983.161,0.00000,422,14,0.00611,Kwinana
+median_worst,1,genetic,7,33,27047983.161,27047983.161,0.00000,310,10,0.00444,Kwinana
+median_worst,1,genetic,8,33,27047983.161,27047983.161,0.00000,590,20,0.00852,Kwinana
+median_worst,1,genetic,9,33,27047983.161,27047983.161,0.00000,366,12,0.00522,Kwinana
+median_worst,1,genetic,10,33,27047983.161,27047983.161,0.00000,730,25,0.01084,Kwinana
+median_worst,1,genetic,11,33,27047983.161,27047983.161,0.00000,310,10,0.00440,Kwinana
+median_worst,1,genetic,12,48,27146806.697,27047983.161,0.36536,310,10,0.00443,Port Moresby
+median_worst,1,genetic,13,33,27047983.161,27047983.161,0.00000,310,10,0.00437,Kwinana
+median_worst,1,genetic,14,33,27047983.161,27047983.161,0.00000,310,10,0.00442,Kwinana
+median_worst,1,genetic,15,48,27146806.697,27047983.161,0.36536,310,10,0.00434,Port Moresby
+median_worst,1,genetic,16,29,27911860.652,27047983.161,3.19387,310,10,0.00435,Kaohsiung
+median_worst,1,genetic,17,33,27047983.161,27047983.161,0.00000,450,15,0.00658,Kwinana
+median_worst,1,genetic,18,48,27146806.697,27047983.161,0.36536,310,10,0.00437,Port Moresby
+median_worst,1,genetic,19,48,27146806.697,27047983.161,0.36536,310,10,0.00444,Port Moresby
+median_worst,2,greedy,,33;35,16896405.256,8610627.411,96.22734,133,2,0.00014,Kwinana; Le Havre
+median_worst,2,greedy_swap,,35;44,8610627.411,8610627.411,0.00000,393,2,0.00047,Le Havre; Ningbo
+median_worst,2,tabu,0,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00184,Le Havre; Ningbo
+median_worst,2,tabu,1,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00182,Le Havre; Ningbo
+median_worst,2,tabu,2,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00184,Le Havre; Ningbo
+median_worst,2,tabu,3,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00182,Le Havre; Ningbo
+median_worst,2,tabu,4,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00183,Le Havre; Ningbo
+median_worst,2,tabu,5,35;44,8610627.411,8610627.411,0.00000,1171,9,0.00164,Le Havre; Ningbo
+median_worst,2,tabu,6,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00182,Le Havre; Ningbo
+median_worst,2,tabu,7,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00182,Le Havre; Ningbo
+median_worst,2,tabu,8,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00182,Le Havre; Ningbo
+median_worst,2,tabu,9,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00182,Le Havre; Ningbo
+median_worst,2,tabu,10,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00181,Le Havre; Ningbo
+median_worst,2,tabu,11,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00182,Le Havre; Ningbo
+median_worst,2,tabu,12,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00182,Le Havre; Ningbo
+median_worst,2,tabu,13,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00182,Le Havre; Ningbo
+median_worst,2,tabu,14,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00182,Le Havre; Ningbo
+median_worst,2,tabu,15,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00182,Le Havre; Ningbo
+median_worst,2,tabu,16,35;44,8610627.411,8610627.411,0.00000,1171,9,0.00164,Le Havre; Ningbo
+median_worst,2,tabu,17,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00182,Le Havre; Ningbo
+median_worst,2,tabu,18,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00182,Le Havre; Ningbo
+median_worst,2,tabu,19,35;44,8610627.411,8610627.411,0.00000,1301,10,0.00182,Le Havre; Ningbo
+median_worst,2,genetic,0,35;44,8610627.411,8610627.411,0.00000,310,10,0.00459,Le Havre; Ningbo
+median_worst,2,genetic,1,29;35,8849292.080,8610627.411,2.77175,786,27,0.01210,Kaohsiung; Le Havre
+median_worst,2,genetic,2,35;44,8610627.411,8610627.411,0.00000,394,13,0.00599,Le Havre; Ningbo
+median_worst,2,genetic,3,35;44,8610627.411,8610627.411,0.00000,646,22,0.01005,Le Havre; Ningbo
+median_worst,2,genetic,4,39;44,8639115.714,8610627.411,0.33085,562,19,0.00859,Milford Haven; Ningbo
+median_worst,2,genetic,5,35;44,8610627.411,8610627.411,0.00000,590,20,0.00907,Le Havre; Ningbo
+median_worst,2,genetic,6,35;44,8610627.411,8610627.411,0.00000,646,22,0.00996,Le Havre; Ningbo
+median_worst,2,genetic,7,29;55,8919591.789,8610627.411,3.58817,422,14,0.00647,Kaohsiung; Rotterdam
+median_worst,2,genetic,8,35;44,8610627.411,8610627.411,0.00000,646,22,0.00978,Le Havre; Ningbo
+median_worst,2,genetic,9,39;44,8639115.714,8610627.411,0.33085,394,13,0.00597,Milford Haven; Ningbo
+median_worst,2,genetic,10,39;44,8639115.714,8610627.411,0.33085,926,32,0.01445,Milford Haven; Ningbo
+median_worst,2,genetic,11,4;29,8925980.306,8610627.411,3.66237,394,13,0.00596,Bilbao; Kaohsiung
+median_worst,2,genetic,12,35;44,8610627.411,8610627.411,0.00000,898,31,0.01391,Le Havre; Ningbo
+median_worst,2,genetic,13,35;44,8610627.411,8610627.411,0.00000,590,20,0.00901,Le Havre; Ningbo
+median_worst,2,genetic,14,35;44,8610627.411,8610627.411,0.00000,450,15,0.00700,Le Havre; Ningbo
+median_worst,2,genetic,15,35;44,8610627.411,8610627.411,0.00000,478,16,0.00745,Le Havre; Ningbo
+median_worst,2,genetic,16,35;44,8610627.411,8610627.411,0.00000,422,14,0.00642,Le Havre; Ningbo
+median_worst,2,genetic,17,35;44,8610627.411,8610627.411,0.00000,590,20,0.00915,Le Havre; Ningbo
+median_worst,2,genetic,18,35;44,8610627.411,8610627.411,0.00000,394,13,0.00617,Le Havre; Ningbo
+median_worst,2,genetic,19,39;44,8639115.714,8610627.411,0.33085,338,11,0.00527,Milford Haven; Ningbo
+median_worst,3,greedy,,33;35;44,8143180.025,6155122.219,32.29924,198,3,0.00025,Kwinana; Le Havre; Ningbo
+median_worst,3,greedy_swap,,27;35;44,6155122.219,6155122.219,0.00000,582,2,0.00082,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,0,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00346,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,1,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00345,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,2,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00344,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,3,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00343,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,4,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00343,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,5,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00343,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,6,27;35;44,6155122.219,6155122.219,0.00000,1921,10,0.00312,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,7,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00343,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,8,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00343,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,9,27;35;44,6155122.219,6155122.219,0.00000,1921,10,0.00313,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,10,27;35;44,6155122.219,6155122.219,0.00000,2305,12,0.00377,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,11,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00345,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,12,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00344,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,13,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00343,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,14,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00344,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,15,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00344,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,16,27;35;44,6155122.219,6155122.219,0.00000,1921,10,0.00312,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,17,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00344,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,18,27;35;44,6155122.219,6155122.219,0.00000,2113,11,0.00345,Jamnagar; Le Havre; Ningbo
+median_worst,3,tabu,19,27;35;44,6155122.219,6155122.219,0.00000,1921,10,0.00312,Jamnagar; Le Havre; Ningbo
+median_worst,3,genetic,0,39;51;59,6734794.482,6155122.219,9.41772,450,15,0.00724,Milford Haven; Qingdao; Sohar
+median_worst,3,genetic,1,27;35;51,6370417.312,6155122.219,3.49782,1150,40,0.01862,Jamnagar; Le Havre; Qingdao
+median_worst,3,genetic,2,27;39;44,6185725.051,6155122.219,0.49719,450,15,0.00727,Jamnagar; Milford Haven; Ningbo
+median_worst,3,genetic,3,35;51;59,6703071.524,6155122.219,8.90233,1150,40,0.01867,Le Havre; Qingdao; Sohar
+median_worst,3,genetic,4,27;35;44,6155122.219,6155122.219,0.00000,1010,35,0.01636,Jamnagar; Le Havre; Ningbo
+median_worst,3,genetic,5,27;35;44,6155122.219,6155122.219,0.00000,1150,40,0.01843,Jamnagar; Le Havre; Ningbo
+median_worst,3,genetic,6,27;35;44,6155122.219,6155122.219,0.00000,1010,35,0.01628,Jamnagar; Le Havre; Ningbo
+median_worst,3,genetic,7,27;35;44,6155122.219,6155122.219,0.00000,646,22,0.01035,Jamnagar; Le Havre; Ningbo
+median_worst,3,genetic,8,27;35;44,6155122.219,6155122.219,0.00000,1150,40,0.01841,Jamnagar; Le Havre; Ningbo
+median_worst,3,genetic,9,19;39;44,6552405.445,6155122.219,6.45451,394,13,0.00626,Fujairah; Milford Haven; Ningbo
+median_worst,3,genetic,10,4;27;44,6232395.846,6155122.219,1.25544,646,22,0.01044,Bilbao; Jamnagar; Ningbo
+median_worst,3,genetic,11,29;35;59,6981756.137,6155122.219,13.43002,590,20,0.00921,Kaohsiung; Le Havre; Sohar
+median_worst,3,genetic,12,27;39;44,6185725.051,6155122.219,0.49719,674,23,0.01077,Jamnagar; Milford Haven; Ningbo
+median_worst,3,genetic,13,27;35;44,6155122.219,6155122.219,0.00000,590,20,0.00937,Jamnagar; Le Havre; Ningbo
+median_worst,3,genetic,14,19;39;44,6552405.445,6155122.219,6.45451,646,22,0.01043,Fujairah; Milford Haven; Ningbo
+median_worst,3,genetic,15,27;35;44,6155122.219,6155122.219,0.00000,674,23,0.01077,Jamnagar; Le Havre; Ningbo
+median_worst,3,genetic,16,51;55;59,6770404.839,6155122.219,9.99627,618,21,0.00998,Qingdao; Rotterdam; Sohar
+median_worst,3,genetic,17,19;39;51,6767700.538,6155122.219,9.95233,786,27,0.01239,Fujairah; Milford Haven; Qingdao
+median_worst,3,genetic,18,35;44;59,6487776.431,6155122.219,5.40451,814,28,0.01327,Le Havre; Ningbo; Sohar
+median_worst,3,genetic,19,27;35;44,6155122.219,6155122.219,0.00000,562,19,0.00913,Jamnagar; Le Havre; Ningbo
+median_worst,4,greedy,,27;33;35;44,6040638.294,4756458.270,26.99866,262,4,0.00037,Jamnagar; Kwinana; Le Havre; Ningbo
+median_worst,4,greedy_swap,,20;27;35;44,4756458.270,4756458.270,0.00000,766,2,0.00126,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,0,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00563,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,1,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00561,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,2,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00561,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,3,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00559,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,4,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00557,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,5,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00556,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,6,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00556,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,7,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00559,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,8,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00555,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,9,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00555,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,10,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00556,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,11,20;27;35;44,4756458.270,4756458.270,0.00000,3277,13,0.00600,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,12,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00554,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,13,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00554,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,14,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00553,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,15,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00552,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,16,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00553,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,17,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00552,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,18,20;27;35;44,4756458.270,4756458.270,0.00000,3025,12,0.00553,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,tabu,19,20;27;35;44,4756458.270,4756458.270,0.00000,2773,11,0.00508,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,genetic,0,20;27;39;44,4775132.323,4756458.270,0.39260,618,21,0.01020,Gdansk; Jamnagar; Milford Haven; Ningbo
+median_worst,4,genetic,1,27;31;39;44,4777200.597,4756458.270,0.43609,814,28,0.01350,Jamnagar; Klaipeda; Milford Haven; Ningbo
+median_worst,4,genetic,2,14;26;39;63,6418107.026,4756458.270,34.93458,506,17,0.00845,Das Island; Jakarta; Milford Haven; Ulsan
+median_worst,4,genetic,3,27;31;35;44,4759186.188,4756458.270,0.05735,758,26,0.01271,Jamnagar; Klaipeda; Le Havre; Ningbo
+median_worst,4,genetic,4,27;35;44;50,4813457.207,4756458.270,1.19835,534,18,0.00889,Jamnagar; Le Havre; Ningbo; Primorsk
+median_worst,4,genetic,5,27;31;39;44,4777200.597,4756458.270,0.43609,702,24,0.01185,Jamnagar; Klaipeda; Milford Haven; Ningbo
+median_worst,4,genetic,6,20;27;35;44,4756458.270,4756458.270,0.00000,1122,39,0.01872,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,genetic,7,4;9;27;63,5864089.660,4756458.270,23.28689,618,21,0.01019,Bilbao; Cayo Arcas; Jamnagar; Ulsan
+median_worst,4,genetic,8,27;31;39;44,4777200.597,4756458.270,0.43609,926,32,0.01547,Jamnagar; Klaipeda; Milford Haven; Ningbo
+median_worst,4,genetic,9,27;35;44;64,4813457.207,4756458.270,1.19835,982,34,0.01641,Jamnagar; Le Havre; Ningbo; Ust-Luga
+median_worst,4,genetic,10,20;27;35;44,4756458.270,4756458.270,0.00000,1066,37,0.01774,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,genetic,11,27;31;39;44,4777200.597,4756458.270,0.43609,1150,40,0.01913,Jamnagar; Klaipeda; Milford Haven; Ningbo
+median_worst,4,genetic,12,27;31;35;51,4974481.281,4756458.270,4.58373,786,27,0.01284,Jamnagar; Klaipeda; Le Havre; Qingdao
+median_worst,4,genetic,13,27;31;44;55,4833008.216,4756458.270,1.60939,590,20,0.00968,Jamnagar; Klaipeda; Ningbo; Rotterdam
+median_worst,4,genetic,14,4;27;31;51,5013997.611,4756458.270,5.41452,786,27,0.01290,Bilbao; Jamnagar; Klaipeda; Qingdao
+median_worst,4,genetic,15,4;17;44;64,6421780.497,4756458.270,35.01181,366,12,0.00592,Bilbao; Es Sider; Ningbo; Ust-Luga
+median_worst,4,genetic,16,20;27;35;44,4756458.270,4756458.270,0.00000,926,32,0.01510,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,genetic,17,20;27;35;44,4756458.270,4756458.270,0.00000,1038,36,0.01717,Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,4,genetic,18,20;27;39;44,4775132.323,4756458.270,0.39260,814,28,0.01388,Gdansk; Jamnagar; Milford Haven; Ningbo
+median_worst,4,genetic,19,39;44;50;59,5171268.210,4756458.270,8.72098,534,18,0.00886,Milford Haven; Ningbo; Primorsk; Sohar
+median_worst,5,greedy,,20;27;33;35;44,4641974.345,4005958.217,15.87675,325,5,0.00048,Gdansk; Jamnagar; Kwinana; Le Havre; Ningbo
+median_worst,5,greedy_swap,,20;25;27;35;44,4005958.217,4005958.217,0.00000,945,2,0.00175,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,0,20;25;27;35;44,4005958.217,4005958.217,0.00000,3721,12,0.00800,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,1,20;25;27;35;44,4005958.217,4005958.217,0.00000,4031,13,0.00853,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,2,20;25;27;35;44,4005958.217,4005958.217,0.00000,3721,12,0.00793,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,3,20;25;27;35;44,4005958.217,4005958.217,0.00000,4031,13,0.00851,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,4,20;25;27;35;44,4005958.217,4005958.217,0.00000,4031,13,0.00845,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,5,20;25;27;35;44,4005958.217,4005958.217,0.00000,4031,13,0.00843,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,6,20;25;27;35;44,4005958.217,4005958.217,0.00000,4031,13,0.00841,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,7,20;25;27;35;44,4005958.217,4005958.217,0.00000,3721,12,0.00782,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,8,20;25;27;35;44,4005958.217,4005958.217,0.00000,3721,12,0.00798,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,9,20;25;27;35;44,4005958.217,4005958.217,0.00000,4031,13,0.00861,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,10,20;25;27;35;44,4005958.217,4005958.217,0.00000,4031,13,0.00843,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,11,20;25;27;35;44,4005958.217,4005958.217,0.00000,4031,13,0.00842,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,12,20;25;27;35;44,4005958.217,4005958.217,0.00000,4031,13,0.00842,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,13,20;25;27;35;44,4005958.217,4005958.217,0.00000,4031,13,0.00850,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,14,20;25;27;35;44,4005958.217,4005958.217,0.00000,4031,13,0.00841,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,15,20;25;27;35;44,4005958.217,4005958.217,0.00000,3721,12,0.00776,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,16,20;25;27;35;44,4005958.217,4005958.217,0.00000,4341,14,0.00907,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,17,20;25;27;35;44,4005958.217,4005958.217,0.00000,4341,14,0.00906,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,18,20;25;27;35;44,4005958.217,4005958.217,0.00000,3721,12,0.00780,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,tabu,19,20;25;27;35;44,4005958.217,4005958.217,0.00000,3721,12,0.00788,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,genetic,0,25;27;31;35;63,4294901.293,4005958.217,7.21283,870,30,0.01542,Houston; Jamnagar; Klaipeda; Le Havre; Ulsan
+median_worst,5,genetic,1,2;20;27;35;44,4084255.224,4005958.217,1.95451,1150,40,0.02031,Balboa; Gdansk; Jamnagar; Le Havre; Ningbo
+median_worst,5,genetic,2,31;35;44;45;59,4533245.996,4005958.217,13.16259,562,19,0.00987,Klaipeda; Le Havre; Ningbo; Novorossiysk; Sohar
+median_worst,5,genetic,3,19;20;25;44;55,4404231.610,4005958.217,9.94203,870,30,0.01538,Fujairah; Gdansk; Houston; Ningbo; Rotterdam
+median_worst,5,genetic,4,20;25;27;44;55,4039078.733,4005958.217,0.82678,562,19,0.00967,Gdansk; Houston; Jamnagar; Ningbo; Rotterdam
+median_worst,5,genetic,5,25;27;50;51;55,4300381.797,4005958.217,7.34964,1150,40,0.02034,Houston; Jamnagar; Primorsk; Qingdao; Rotterdam
+median_worst,5,genetic,6,27;36;39;44;50,4159527.894,4005958.217,3.83353,898,31,0.01564,Jamnagar; Los Angeles; Milford Haven; Ningbo; Primorsk
+median_worst,5,genetic,7,31;36;39;44;59,4433008.956,4005958.217,10.66039,786,27,0.01396,Klaipeda; Los Angeles; Milford Haven; Ningbo; Sohar
+median_worst,5,genetic,8,20;25;27;35;44,4005958.217,4005958.217,0.00000,1150,40,0.02009,Gdansk; Houston; Jamnagar; Le Havre; Ningbo
+median_worst,5,genetic,9,9;27;31;35;44,4091293.714,4005958.217,2.13021,1094,38,0.01909,Cayo Arcas; Jamnagar; Klaipeda; Le Havre; Ningbo
+median_worst,5,genetic,10,4;20;27;44;45,4238039.840,4005958.217,5.79341,1150,40,0.02027,Bilbao; Gdansk; Jamnagar; Ningbo; Novorossiysk
+median_worst,5,genetic,11,9;27;35;44;64,4145564.733,4005958.217,3.48497,478,16,0.00816,Cayo Arcas; Jamnagar; Le Havre; Ningbo; Ust-Luga
+median_worst,5,genetic,12,0;19;20;25;44,4418370.993,4005958.217,10.29498,898,31,0.01552,Antwerp; Fujairah; Gdansk; Houston; Ningbo
+median_worst,5,genetic,13,2;20;27;39;44,4105557.663,4005958.217,2.48628,618,21,0.01084,Balboa; Gdansk; Jamnagar; Milford Haven; Ningbo
+median_worst,5,genetic,14,25;27;31;35;44,4008686.135,4005958.217,0.06810,1010,35,0.01793,Houston; Jamnagar; Klaipeda; Le Havre; Ningbo
+median_worst,5,genetic,15,20;27;35;44;45,4197863.866,4005958.217,4.79051,814,28,0.01413,Gdansk; Jamnagar; Le Havre; Ningbo; Novorossiysk
+median_worst,5,genetic,16,27;31;35;43;44,4127252.611,4005958.217,3.02785,1150,40,0.02007,Jamnagar; Klaipeda; Le Havre; New York; Ningbo
+median_worst,5,genetic,17,2;20;27;35;51,4284503.256,4005958.217,6.95327,646,22,0.01129,Balboa; Gdansk; Jamnagar; Le Havre; Qingdao
+median_worst,5,genetic,18,20;25;27;44;55,4039078.733,4005958.217,0.82678,1150,40,0.01970,Gdansk; Houston; Jamnagar; Ningbo; Rotterdam
+median_worst,5,genetic,19,9;35;44;50;59,4478218.945,4005958.217,11.78896,870,30,0.01518,Cayo Arcas; Le Havre; Ningbo; Primorsk; Sohar
+center_normal,1,greedy,,58,1819662.832,1819662.832,0.00000,67,1,0.00006,Singapore
+center_normal,1,greedy_swap,,58,1819662.832,1819662.832,0.00000,133,1,0.00011,Singapore
+center_normal,1,tabu,0,58,1819662.832,1819662.832,0.00000,595,9,0.00058,Singapore
+center_normal,1,tabu,1,58,1819662.832,1819662.832,0.00000,595,9,0.00057,Singapore
+center_normal,1,tabu,2,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,3,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,4,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,5,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,6,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,7,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,8,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,9,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,10,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,11,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,12,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,13,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,14,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,15,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,16,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,17,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,18,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,tabu,19,58,1819662.832,1819662.832,0.00000,595,9,0.00056,Singapore
+center_normal,1,genetic,0,26,1866956.404,1819662.832,2.59903,310,10,0.00439,Jakarta
+center_normal,1,genetic,1,58,1819662.832,1819662.832,0.00000,310,10,0.00434,Singapore
+center_normal,1,genetic,2,58,1819662.832,1819662.832,0.00000,310,10,0.00433,Singapore
+center_normal,1,genetic,3,58,1819662.832,1819662.832,0.00000,310,10,0.00442,Singapore
+center_normal,1,genetic,4,58,1819662.832,1819662.832,0.00000,310,10,0.00440,Singapore
+center_normal,1,genetic,5,26,1866956.404,1819662.832,2.59903,310,10,0.00446,Jakarta
+center_normal,1,genetic,6,58,1819662.832,1819662.832,0.00000,618,21,0.00892,Singapore
+center_normal,1,genetic,7,58,1819662.832,1819662.832,0.00000,310,10,0.00431,Singapore
+center_normal,1,genetic,8,58,1819662.832,1819662.832,0.00000,310,10,0.00430,Singapore
+center_normal,1,genetic,9,58,1819662.832,1819662.832,0.00000,310,10,0.00439,Singapore
+center_normal,1,genetic,10,26,1866956.404,1819662.832,2.59903,310,10,0.00444,Jakarta
+center_normal,1,genetic,11,58,1819662.832,1819662.832,0.00000,310,10,0.00429,Singapore
+center_normal,1,genetic,12,26,1866956.404,1819662.832,2.59903,478,16,0.00682,Jakarta
+center_normal,1,genetic,13,58,1819662.832,1819662.832,0.00000,562,19,0.00818,Singapore
+center_normal,1,genetic,14,58,1819662.832,1819662.832,0.00000,310,10,0.00443,Singapore
+center_normal,1,genetic,15,26,1866956.404,1819662.832,2.59903,310,10,0.00437,Jakarta
+center_normal,1,genetic,16,58,1819662.832,1819662.832,0.00000,310,10,0.00436,Singapore
+center_normal,1,genetic,17,58,1819662.832,1819662.832,0.00000,338,11,0.00482,Singapore
+center_normal,1,genetic,18,58,1819662.832,1819662.832,0.00000,310,10,0.00447,Singapore
+center_normal,1,genetic,19,58,1819662.832,1819662.832,0.00000,310,10,0.00430,Singapore
+center_normal,2,greedy,,0;58,1420455.787,1420455.787,0.00000,133,2,0.00014,Antwerp; Singapore
+center_normal,2,greedy_swap,,0;58,1420455.787,1420455.787,0.00000,263,1,0.00030,Antwerp; Singapore
+center_normal,2,tabu,0,56;58,1420455.787,1420455.787,0.00000,1171,9,0.00164,Sabetta; Singapore
+center_normal,2,tabu,1,34;58,1420455.787,1420455.787,0.00000,1171,9,0.00163,Lagos; Singapore
+center_normal,2,tabu,2,55;58,1420455.787,1420455.787,0.00000,1171,9,0.00163,Rotterdam; Singapore
+center_normal,2,tabu,3,12;58,1420455.787,1420455.787,0.00000,1301,10,0.00180,Damietta; Singapore
+center_normal,2,tabu,4,12;58,1420455.787,1420455.787,0.00000,1301,10,0.00180,Damietta; Singapore
+center_normal,2,tabu,5,12;58,1420455.787,1420455.787,0.00000,1301,10,0.00180,Damietta; Singapore
+center_normal,2,tabu,6,12;58,1420455.787,1420455.787,0.00000,1301,10,0.00179,Damietta; Singapore
+center_normal,2,tabu,7,58;62,1420455.787,1420455.787,0.00000,1171,9,0.00162,Singapore; Trieste
+center_normal,2,tabu,8,21;58,1420455.787,1420455.787,0.00000,1171,9,0.00162,Gothenburg; Singapore
+center_normal,2,tabu,9,0;58,1420455.787,1420455.787,0.00000,1171,9,0.00162,Antwerp; Singapore
+center_normal,2,tabu,10,58;64,1420455.787,1420455.787,0.00000,1171,9,0.00162,Singapore; Ust-Luga
+center_normal,2,tabu,11,8;58,1420455.787,1420455.787,0.00000,1171,9,0.00162,Cartagena; Singapore
+center_normal,2,tabu,12,16;58,1420455.787,1420455.787,0.00000,1171,9,0.00162,Durban; Singapore
+center_normal,2,tabu,13,57;58,1420455.787,1420455.787,0.00000,1171,9,0.00162,Santos; Singapore
+center_normal,2,tabu,14,55;58,1420455.787,1420455.787,0.00000,1171,9,0.00162,Rotterdam; Singapore
+center_normal,2,tabu,15,46;58,1420455.787,1420455.787,0.00000,1171,9,0.00162,Piraeus; Singapore
+center_normal,2,tabu,16,35;58,1420455.787,1420455.787,0.00000,1171,9,0.00162,Le Havre; Singapore
+center_normal,2,tabu,17,56;58,1420455.787,1420455.787,0.00000,1171,9,0.00161,Sabetta; Singapore
+center_normal,2,tabu,18,0;58,1420455.787,1420455.787,0.00000,1171,9,0.00162,Antwerp; Singapore
+center_normal,2,tabu,19,38;58,1420455.787,1420455.787,0.00000,1171,9,0.00162,Mersin; Singapore
+center_normal,2,genetic,0,4;58,1420455.787,1420455.787,0.00000,310,10,0.00463,Bilbao; Singapore
+center_normal,2,genetic,1,20;58,1420455.787,1420455.787,0.00000,310,10,0.00454,Gdansk; Singapore
+center_normal,2,genetic,2,34;58,1420455.787,1420455.787,0.00000,310,10,0.00458,Lagos; Singapore
+center_normal,2,genetic,3,12;15,1492128.425,1420455.787,5.04575,310,10,0.00453,Damietta; Dung Quat
+center_normal,2,genetic,4,12;58,1420455.787,1420455.787,0.00000,506,17,0.00763,Damietta; Singapore
+center_normal,2,genetic,5,12;58,1420455.787,1420455.787,0.00000,310,10,0.00456,Damietta; Singapore
+center_normal,2,genetic,6,31;58,1420455.787,1420455.787,0.00000,310,10,0.00453,Klaipeda; Singapore
+center_normal,2,genetic,7,37;38,1578183.364,1420455.787,11.10401,310,10,0.00457,Map Ta Phut; Mersin
+center_normal,2,genetic,8,1;58,1420455.787,1420455.787,0.00000,310,10,0.00468,Arzew; Singapore
+center_normal,2,genetic,9,58;60,1420455.787,1420455.787,0.00000,310,10,0.00453,Singapore; Soyo
+center_normal,2,genetic,10,7;22,1499314.141,1420455.787,5.55162,310,10,0.00461,Bontang; Haifa
+center_normal,2,genetic,11,38;58,1420455.787,1420455.787,0.00000,422,14,0.00640,Mersin; Singapore
+center_normal,2,genetic,12,11;58,1420455.787,1420455.787,0.00000,310,10,0.00471,Constanta; Singapore
+center_normal,2,genetic,13,5;12,1492128.425,1420455.787,5.04575,422,14,0.00642,Bintulu; Damietta
+center_normal,2,genetic,14,1;58,1420455.787,1420455.787,0.00000,310,10,0.00462,Arzew; Singapore
+center_normal,2,genetic,15,17;58,1420455.787,1420455.787,0.00000,618,21,0.00957,Es Sider; Singapore
+center_normal,2,genetic,16,9;58,1420455.787,1420455.787,0.00000,310,10,0.00477,Cayo Arcas; Singapore
+center_normal,2,genetic,17,22;58,1420455.787,1420455.787,0.00000,618,21,0.00967,Haifa; Singapore
+center_normal,2,genetic,18,12;58,1420455.787,1420455.787,0.00000,310,10,0.00471,Damietta; Singapore
+center_normal,2,genetic,19,22;58,1420455.787,1420455.787,0.00000,394,13,0.00601,Haifa; Singapore
+center_normal,3,greedy,,0;3;58,1094923.061,616662.368,77.55633,198,3,0.00024,Antwerp; Basrah; Singapore
+center_normal,3,greedy_swap,,3;29;39,622459.667,616662.368,0.94011,1158,5,0.00158,Basrah; Kaohsiung; Milford Haven
+center_normal,3,tabu,0,19;29;43,616662.368,616662.368,0.00000,3265,17,0.00516,Fujairah; Kaohsiung; New York
+center_normal,3,tabu,1,19;32;43,616662.368,616662.368,0.00000,3265,17,0.00515,Fujairah; Kozmino; New York
+center_normal,3,tabu,2,19;43;61,616662.368,616662.368,0.00000,3841,20,0.00608,Fujairah; New York; Tokyo
+center_normal,3,tabu,3,19;29;43,616662.368,616662.368,0.00000,3073,16,0.00485,Fujairah; Kaohsiung; New York
+center_normal,3,tabu,4,29;43;59,616662.368,616662.368,0.00000,2305,12,0.00364,Kaohsiung; New York; Sohar
+center_normal,3,tabu,5,19;29;43,616662.368,616662.368,0.00000,1921,10,0.00305,Fujairah; Kaohsiung; New York
+center_normal,3,tabu,6,19;29;43,616662.368,616662.368,0.00000,2689,14,0.00424,Fujairah; Kaohsiung; New York
+center_normal,3,tabu,7,19;43;61,616662.368,616662.368,0.00000,2497,13,0.00394,Fujairah; New York; Tokyo
+center_normal,3,tabu,8,19;29;43,616662.368,616662.368,0.00000,2881,15,0.00453,Fujairah; Kaohsiung; New York
+center_normal,3,tabu,9,19;29;43,616662.368,616662.368,0.00000,3073,16,0.00485,Fujairah; Kaohsiung; New York
+center_normal,3,tabu,10,19;43;63,616662.368,616662.368,0.00000,2497,13,0.00394,Fujairah; New York; Ulsan
+center_normal,3,tabu,11,19;43;61,616662.368,616662.368,0.00000,3841,20,0.00605,Fujairah; New York; Tokyo
+center_normal,3,tabu,12,19;29;43,616662.368,616662.368,0.00000,2689,14,0.00424,Fujairah; Kaohsiung; New York
+center_normal,3,tabu,13,19;43;61,616662.368,616662.368,0.00000,4225,22,0.00664,Fujairah; New York; Tokyo
+center_normal,3,tabu,14,19;43;61,616662.368,616662.368,0.00000,3841,20,0.00604,Fujairah; New York; Tokyo
+center_normal,3,tabu,15,19;29;43,616662.368,616662.368,0.00000,3457,18,0.00543,Fujairah; Kaohsiung; New York
+center_normal,3,tabu,16,19;29;43,616662.368,616662.368,0.00000,3073,16,0.00484,Fujairah; Kaohsiung; New York
+center_normal,3,tabu,17,19;29;43,616662.368,616662.368,0.00000,3073,16,0.00483,Fujairah; Kaohsiung; New York
+center_normal,3,tabu,18,19;29;43,616662.368,616662.368,0.00000,3073,16,0.00493,Fujairah; Kaohsiung; New York
+center_normal,3,tabu,19,19;29;43,616662.368,616662.368,0.00000,3073,16,0.00488,Fujairah; Kaohsiung; New York
+center_normal,3,genetic,0,3;24;61,656654.725,616662.368,6.48529,310,10,0.00482,Basrah; Hound Point; Tokyo
+center_normal,3,genetic,1,19;29;43,616662.368,616662.368,0.00000,674,23,0.01086,Fujairah; Kaohsiung; New York
+center_normal,3,genetic,2,19;32;43,616662.368,616662.368,0.00000,1010,35,0.01642,Fujairah; Kozmino; New York
+center_normal,3,genetic,3,28;41;61,661903.510,616662.368,7.33645,338,11,0.00539,Jebel Dhanna; Mongstad; Tokyo
+center_normal,3,genetic,4,32;39;53,622459.667,616662.368,0.94011,478,16,0.00745,Kozmino; Milford Haven; Ras Laffan
+center_normal,3,genetic,5,3;4;51,642735.684,616662.368,4.22813,562,19,0.00908,Basrah; Bilbao; Qingdao
+center_normal,3,genetic,6,3;29;39,622459.667,616662.368,0.94011,422,14,0.00673,Basrah; Kaohsiung; Milford Haven
+center_normal,3,genetic,7,28;29;39,622459.667,616662.368,0.94011,310,10,0.00491,Jebel Dhanna; Kaohsiung; Milford Haven
+center_normal,3,genetic,8,19;29;43,616662.368,616662.368,0.00000,422,14,0.00643,Fujairah; Kaohsiung; New York
+center_normal,3,genetic,9,4;29;30,642735.684,616662.368,4.22813,310,10,0.00477,Bilbao; Kaohsiung; Kharg Island
+center_normal,3,genetic,10,4;15;54,655658.016,616662.368,6.32366,310,10,0.00484,Bilbao; Dung Quat; Ras Tanura
+center_normal,3,genetic,11,32;39;54,622459.667,616662.368,0.94011,590,20,0.00934,Kozmino; Milford Haven; Ras Tanura
+center_normal,3,genetic,12,43;59;61,616662.368,616662.368,0.00000,394,13,0.00618,New York; Sohar; Tokyo
+center_normal,3,genetic,13,14;39;44,622459.667,616662.368,0.94011,394,13,0.00621,Das Island; Milford Haven; Ningbo
+center_normal,3,genetic,14,4;44;53,642735.684,616662.368,4.22813,534,18,0.00852,Bilbao; Ningbo; Ras Laffan
+center_normal,3,genetic,15,28;35;61,653994.180,616662.368,6.05385,366,12,0.00575,Jebel Dhanna; Le Havre; Tokyo
+center_normal,3,genetic,16,4;27;32,642735.684,616662.368,4.22813,618,21,0.01000,Bilbao; Jamnagar; Kozmino
+center_normal,3,genetic,17,39;40;63,622459.667,616662.368,0.94011,338,11,0.00541,Milford Haven; Mina al-Ahmadi; Ulsan
+center_normal,3,genetic,18,14;43;63,644732.853,616662.368,4.55200,394,13,0.00616,Das Island; New York; Ulsan
+center_normal,3,genetic,19,35;40;61,653994.180,616662.368,6.05385,310,10,0.00492,Le Havre; Mina al-Ahmadi; Tokyo
+center_normal,4,greedy,,0;3;15;58,674024.261,347562.281,93.92906,262,4,0.00037,Antwerp; Basrah; Dung Quat; Singapore
+center_normal,4,greedy_swap,,1;8;27;63,347562.281,347562.281,0.00000,2530,9,0.00417,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,0,1;8;27;63,347562.281,347562.281,0.00000,4789,19,0.00896,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,1,1;8;27;63,347562.281,347562.281,0.00000,3277,13,0.00612,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,2,1;8;27;63,347562.281,347562.281,0.00000,4033,16,0.00746,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,3,1;27;43;63,347562.281,347562.281,0.00000,4033,16,0.00723,Arzew; Jamnagar; New York; Ulsan
+center_normal,4,tabu,4,1;8;27;63,347562.281,347562.281,0.00000,4537,18,0.00805,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,5,1;8;27;63,347562.281,347562.281,0.00000,4285,17,0.00760,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,6,1;8;27;63,347562.281,347562.281,0.00000,4285,17,0.00762,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,7,1;8;27;63,347562.281,347562.281,0.00000,4285,17,0.00760,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,8,1;8;27;63,347562.281,347562.281,0.00000,4285,17,0.00760,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,9,1;8;27;63,347562.281,347562.281,0.00000,2773,11,0.00492,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,10,1;8;27;63,347562.281,347562.281,0.00000,5293,21,0.00939,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,11,1;8;27;63,347562.281,347562.281,0.00000,4789,19,0.00850,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,12,1;8;27;63,347562.281,347562.281,0.00000,3277,13,0.00587,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,13,1;8;27;63,347562.281,347562.281,0.00000,4285,17,0.00760,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,14,1;27;43;63,347562.281,347562.281,0.00000,4033,16,0.00716,Arzew; Jamnagar; New York; Ulsan
+center_normal,4,tabu,15,1;8;59;63,347562.281,347562.281,0.00000,3529,14,0.00626,Arzew; Cartagena; Sohar; Ulsan
+center_normal,4,tabu,16,1;8;27;63,347562.281,347562.281,0.00000,4285,17,0.00764,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,17,1;8;27;63,347562.281,347562.281,0.00000,4285,17,0.00763,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,18,1;8;27;63,347562.281,347562.281,0.00000,4789,19,0.00852,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,tabu,19,1;8;27;63,347562.281,347562.281,0.00000,3529,14,0.00630,Arzew; Cartagena; Jamnagar; Ulsan
+center_normal,4,genetic,0,29;39;43;59,420597.217,347562.281,21.01348,590,20,0.00983,Kaohsiung; Milford Haven; New York; Sohar
+center_normal,4,genetic,1,8;19;39;44,420597.217,347562.281,21.01348,478,16,0.00788,Cartagena; Fujairah; Milford Haven; Ningbo
+center_normal,4,genetic,2,1;9;59;63,347562.281,347562.281,0.00000,786,27,0.01317,Arzew; Cayo Arcas; Sohar; Ulsan
+center_normal,4,genetic,3,4;25;51;59,386382.116,347562.281,11.16917,478,16,0.00775,Bilbao; Houston; Qingdao; Sohar
+center_normal,4,genetic,4,25;27;39;63,420597.217,347562.281,21.01348,758,26,0.01265,Houston; Jamnagar; Milford Haven; Ulsan
+center_normal,4,genetic,5,39;43;53;61,579042.895,347562.281,66.60119,450,15,0.00757,Milford Haven; New York; Ras Laffan; Tokyo
+center_normal,4,genetic,6,19;29;39;43,420597.217,347562.281,21.01348,450,15,0.00738,Fujairah; Kaohsiung; Milford Haven; New York
+center_normal,4,genetic,7,1;8;59;63,347562.281,347562.281,0.00000,590,20,0.00986,Arzew; Cartagena; Sohar; Ulsan
+center_normal,4,genetic,8,4;23;30;63,642735.684,347562.281,84.92677,310,10,0.00493,Bilbao; Hamburg; Kharg Island; Ulsan
+center_normal,4,genetic,9,4;8;19;29,386382.116,347562.281,11.16917,590,20,0.00979,Bilbao; Cartagena; Fujairah; Kaohsiung
+center_normal,4,genetic,10,15;25;27;41,655658.016,347562.281,88.64476,506,17,0.00821,Dung Quat; Houston; Jamnagar; Mongstad
+center_normal,4,genetic,11,4;8;51;59,386382.116,347562.281,11.16917,758,26,0.01259,Bilbao; Cartagena; Qingdao; Sohar
+center_normal,4,genetic,12,4;19;43;51,386382.116,347562.281,11.16917,478,16,0.00781,Bilbao; Fujairah; New York; Qingdao
+center_normal,4,genetic,13,4;9;44;59,386382.116,347562.281,11.16917,590,20,0.00971,Bilbao; Cayo Arcas; Ningbo; Sohar
+center_normal,4,genetic,14,4;43;51;59,386382.116,347562.281,11.16917,450,15,0.00726,Bilbao; New York; Qingdao; Sohar
+center_normal,4,genetic,15,4;9;29;59,386382.116,347562.281,11.16917,646,22,0.01084,Bilbao; Cayo Arcas; Kaohsiung; Sohar
+center_normal,4,genetic,16,4;9;14;63,489297.926,347562.281,40.77993,506,17,0.00818,Bilbao; Cayo Arcas; Das Island; Ulsan
+center_normal,4,genetic,17,1;9;19;51,370213.381,347562.281,6.51713,702,24,0.01134,Arzew; Cayo Arcas; Fujairah; Qingdao
+center_normal,4,genetic,18,8;44;53;55,513922.577,347562.281,47.86489,590,20,0.00983,Cartagena; Ningbo; Ras Laffan; Rotterdam
+center_normal,4,genetic,19,8;35;44;59,431610.668,347562.281,24.18225,422,14,0.00684,Cartagena; Le Havre; Ningbo; Sohar
+center_normal,5,greedy,,0;3;4;15;58,655658.016,334227.266,96.17131,325,5,0.00049,Antwerp; Basrah; Bilbao; Dung Quat; Singapore
+center_normal,5,greedy_swap,,1;2;8;27;44,334227.266,334227.266,0.00000,2805,8,0.00522,Arzew; Balboa; Cartagena; Jamnagar; Ningbo
+center_normal,5,tabu,0,1;2;8;27;44,334227.266,334227.266,0.00000,5271,17,0.01092,Arzew; Balboa; Cartagena; Jamnagar; Ningbo
+center_normal,5,tabu,1,1;2;8;27;63,334227.266,334227.266,0.00000,5891,19,0.01215,Arzew; Balboa; Cartagena; Jamnagar; Ulsan
+center_normal,5,tabu,2,1;8;27;29;52,334227.266,334227.266,0.00000,4341,14,0.00897,Arzew; Cartagena; Jamnagar; Kaohsiung; Quintero
+center_normal,5,tabu,3,1;2;27;43;51,334227.266,334227.266,0.00000,4651,15,0.00960,Arzew; Balboa; Jamnagar; New York; Qingdao
+center_normal,5,tabu,4,1;2;27;43;63,334227.266,334227.266,0.00000,4651,15,0.00984,Arzew; Balboa; Jamnagar; New York; Ulsan
+center_normal,5,tabu,5,1;2;8;27;44,334227.266,334227.266,0.00000,4031,13,0.00857,Arzew; Balboa; Cartagena; Jamnagar; Ningbo
+center_normal,5,tabu,6,1;2;27;43;63,334227.266,334227.266,0.00000,4341,14,0.00918,Arzew; Balboa; Jamnagar; New York; Ulsan
+center_normal,5,tabu,7,1;27;43;44;65,334227.266,334227.266,0.00000,3411,11,0.00703,Arzew; Jamnagar; New York; Ningbo; Vancouver
+center_normal,5,tabu,8,1;8;27;29;65,334227.266,334227.266,0.00000,4651,15,0.00960,Arzew; Cartagena; Jamnagar; Kaohsiung; Vancouver
+center_normal,5,tabu,9,1;2;27;43;63,334227.266,334227.266,0.00000,7441,24,0.01533,Arzew; Balboa; Jamnagar; New York; Ulsan
+center_normal,5,tabu,10,1;8;27;29;61,334227.266,334227.266,0.00000,4341,14,0.00912,Arzew; Cartagena; Jamnagar; Kaohsiung; Tokyo
+center_normal,5,tabu,11,1;2;8;27;63,334227.266,334227.266,0.00000,3721,12,0.00774,Arzew; Balboa; Cartagena; Jamnagar; Ulsan
+center_normal,5,tabu,12,1;2;8;27;63,334227.266,334227.266,0.00000,4651,15,0.00961,Arzew; Balboa; Cartagena; Jamnagar; Ulsan
+center_normal,5,tabu,13,1;8;27;29;65,334227.266,334227.266,0.00000,4031,13,0.00829,Arzew; Cartagena; Jamnagar; Kaohsiung; Vancouver
+center_normal,5,tabu,14,1;2;9;27;44,334227.266,334227.266,0.00000,4961,16,0.01020,Arzew; Balboa; Cayo Arcas; Jamnagar; Ningbo
+center_normal,5,tabu,15,1;2;27;43;44,334227.266,334227.266,0.00000,4341,14,0.00893,Arzew; Balboa; Jamnagar; New York; Ningbo
+center_normal,5,tabu,16,1;2;8;27;44,334227.266,334227.266,0.00000,4651,15,0.00956,Arzew; Balboa; Cartagena; Jamnagar; Ningbo
+center_normal,5,tabu,17,1;2;8;27;63,334227.266,334227.266,0.00000,5891,19,0.01241,Arzew; Balboa; Cartagena; Jamnagar; Ulsan
+center_normal,5,tabu,18,1;2;25;27;44,334227.266,334227.266,0.00000,5581,18,0.01178,Arzew; Balboa; Houston; Jamnagar; Ningbo
+center_normal,5,tabu,19,1;25;27;29;61,334227.266,334227.266,0.00000,4341,14,0.00897,Arzew; Houston; Jamnagar; Kaohsiung; Tokyo
+center_normal,5,genetic,0,1;18;27;43;63,334227.266,334227.266,0.00000,590,20,0.01046,Arzew; Esmeraldas; Jamnagar; New York; Ulsan
+center_normal,5,genetic,1,8;11;39;44;59,365448.299,334227.266,9.34126,954,33,0.01687,Cartagena; Constanta; Milford Haven; Ningbo; Sohar
+center_normal,5,genetic,2,8;11;19;39;51,370213.381,334227.266,10.76696,1066,37,0.01908,Cartagena; Constanta; Fujairah; Milford Haven; Qingdao
+center_normal,5,genetic,3,4;8;42;59;63,386382.116,334227.266,15.60461,394,13,0.00691,Bilbao; Cartagena; Murmansk; Sohar; Ulsan
+center_normal,5,genetic,4,8;27;38;50;63,347562.281,334227.266,3.98980,562,19,0.00983,Cartagena; Jamnagar; Mersin; Primorsk; Ulsan
+center_normal,5,genetic,5,9;12;14;20;63,489297.926,334227.266,46.39677,562,19,0.00986,Cayo Arcas; Damietta; Das Island; Gdansk; Ulsan
+center_normal,5,genetic,6,1;8;27;63;65,334227.266,334227.266,0.00000,534,18,0.00914,Arzew; Cartagena; Jamnagar; Ulsan; Vancouver
+center_normal,5,genetic,7,9;21;22;59;63,347562.281,334227.266,3.98980,1010,35,0.01800,Cayo Arcas; Gothenburg; Haifa; Sohar; Ulsan
+center_normal,5,genetic,8,0;25;29;54;59,458093.963,334227.266,37.06062,478,16,0.00841,Antwerp; Houston; Kaohsiung; Ras Tanura; Sohar
+center_normal,5,genetic,9,8;35;44;45;59,365448.299,334227.266,9.34126,730,25,0.01269,Cartagena; Le Havre; Ningbo; Novorossiysk; Sohar
+center_normal,5,genetic,10,1;8;27;32;63,334227.266,334227.266,0.00000,506,17,0.00864,Arzew; Cartagena; Jamnagar; Kozmino; Ulsan
+center_normal,5,genetic,11,1;27;43;44;49,334227.266,334227.266,0.00000,730,25,0.01262,Arzew; Jamnagar; New York; Ningbo; Prigorodnoye
+center_normal,5,genetic,12,1;43;59;60;63,347562.281,334227.266,3.98980,450,15,0.00777,Arzew; New York; Sohar; Soyo; Ulsan
+center_normal,5,genetic,13,9;22;59;63;64,347562.281,334227.266,3.98980,702,24,0.01218,Cayo Arcas; Haifa; Sohar; Ulsan; Ust-Luga
+center_normal,5,genetic,14,1;9;32;59;63,336932.592,334227.266,0.80943,730,25,0.01282,Arzew; Cayo Arcas; Kozmino; Sohar; Ulsan
+center_normal,5,genetic,15,29;39;43;45;59,385671.993,334227.266,15.39214,786,27,0.01388,Kaohsiung; Milford Haven; New York; Novorossiysk; Sohar
+center_normal,5,genetic,16,1;9;19;29;32,367492.977,334227.266,9.95302,422,14,0.00732,Arzew; Cayo Arcas; Fujairah; Kaohsiung; Kozmino
+center_normal,5,genetic,17,1;8;18;29;59,336932.592,334227.266,0.80943,786,27,0.01390,Arzew; Cartagena; Esmeraldas; Kaohsiung; Sohar
+center_normal,5,genetic,18,0;39;47;54;61,622459.667,334227.266,86.23845,366,12,0.00624,Antwerp; Milford Haven; Port Dickson; Ras Tanura; Tokyo
+center_normal,5,genetic,19,8;10;19;39;44,367492.977,334227.266,9.95302,590,20,0.01040,Cartagena; Ceyhan; Fujairah; Milford Haven; Ningbo

@@ -1,0 +1,35 @@
+scenario,closed_chokepoints,model,model_label,product,baseline_total_mt,scenario_total_mt,lost_mt,lost_share,world_availability,extra_tonne_km,extra_distance_pct,isolated_loading_ports
+hormuz,hormuz,M1,Frozen trade (M1),crude,1962.40426,1297.309198,665.0950613,0.3389184762,0.6610815238,0,0,Basrah;Jebel Dhanna;Kharg Island;Mina al-Ahmadi;Ras Laffan;Ras Tanura
+hormuz,hormuz,M1,Frozen trade (M1),lng,363.1940012,292.4712689,70.72273227,0.1947243953,0.8052756047,0,0,Das Island;Ras Laffan
+hormuz,hormuz,M2,Shared shortage (M2),crude,1962.40426,1297.309198,665.0950613,0.3389184762,0.6610815238,0,0,Basrah;Jebel Dhanna;Kharg Island;Mina al-Ahmadi;Ras Laffan;Ras Tanura
+hormuz,hormuz,M2,Shared shortage (M2),lng,363.1940012,292.4712689,70.72273227,0.1947243953,0.8052756047,0,0,Das Island;Ras Laffan
+malacca_open,malacca,M1,Frozen trade (M1),crude,1962.40426,1962.40426,0,0,1,3.206392317e+12,15.71822207,
+malacca_open,malacca,M1,Frozen trade (M1),lng,363.1940012,363.1940012,0,0,1,1.256904175e+11,3.916847224,
+malacca_open,malacca,M2,Shared shortage (M2),crude,1962.40426,1962.40426,0,0,1,3.206392317e+12,15.71822207,
+malacca_open,malacca,M2,Shared shortage (M2),lng,363.1940012,363.1940012,0,0,1,1.256904175e+11,3.916847224,
+malacca_all_closed,lombok;malacca;sunda,M1,Frozen trade (M1),crude,1962.40426,1962.40426,0,0,1,7.195945624e+12,35.27561825,
+malacca_all_closed,lombok;malacca;sunda,M1,Frozen trade (M1),lng,363.1940012,363.1940012,0,0,1,6.83024097e+11,21.28484488,
+malacca_all_closed,lombok;malacca;sunda,M2,Shared shortage (M2),crude,1962.40426,1962.40426,0,0,1,7.195945624e+12,35.27561825,
+malacca_all_closed,lombok;malacca;sunda,M2,Shared shortage (M2),lng,363.1940012,363.1940012,0,0,1,6.83024097e+11,21.28484488,
+suez_bab,bab_el_mandeb;suez,M1,Frozen trade (M1),crude,1962.40426,1930.343922,32.06033707,0.0163372745,0.9836627255,1.209359619e+12,6.036750548,Yanbu
+suez_bab,bab_el_mandeb;suez,M1,Frozen trade (M1),lng,363.1940012,363.1940012,0,0,1,-235581807.4,-0.007341354791,
+suez_bab,bab_el_mandeb;suez,M2,Shared shortage (M2),crude,1962.40426,1930.343922,32.06033707,0.0163372745,0.9836627255,1.208722919e+12,6.017387555,Yanbu
+suez_bab,bab_el_mandeb;suez,M2,Shared shortage (M2),lng,363.1940012,363.1940012,0,0,1,-235581807.4,-0.007341354791,
+hormuz_bab,bab_el_mandeb;hormuz,M1,Frozen trade (M1),crude,1962.40426,1295.204419,667.1998402,0.3399910273,0.6600089727,1.547025844e+12,11.87704336,Basrah;Jebel Dhanna;Kharg Island;Mina al-Ahmadi;Ras Laffan;Ras Tanura
+hormuz_bab,bab_el_mandeb;hormuz,M1,Frozen trade (M1),lng,363.1940012,292.4712689,70.72273227,0.1947243953,0.8052756047,-235581807.4,-0.009255249643,Das Island;Ras Laffan
+hormuz_bab,bab_el_mandeb;hormuz,M2,Shared shortage (M2),crude,1962.40426,1296.651368,665.7528916,0.3392536927,0.6607463073,1.661285373e+12,10.91246651,Basrah;Jebel Dhanna;Kharg Island;Mina al-Ahmadi;Ras Laffan;Ras Tanura
+hormuz_bab,bab_el_mandeb;hormuz,M2,Shared shortage (M2),lng,363.1940012,292.4712689,70.72273227,0.1947243953,0.8052756047,-251604793.9,-0.009543303909,Das Island;Ras Laffan
+turkish_straits,bosporus;dardanelles,M1,Frozen trade (M1),crude,1962.40426,1858.094904,104.3093551,0.05315385686,0.9468461431,0,0,
+turkish_straits,bosporus;dardanelles,M1,Frozen trade (M1),lng,363.1940012,363.1933013,0.0006999022721,1.927075529e-06,0.9999980729,0,0,
+turkish_straits,bosporus;dardanelles,M2,Shared shortage (M2),crude,1962.40426,1873.236384,89.16787558,0.04543807686,0.9545619231,0,0,
+turkish_straits,bosporus;dardanelles,M2,Shared shortage (M2),lng,363.1940012,363.1933013,0.0006999022721,1.927075529e-06,0.9999980729,0,0,
+danish_straits,danish_straits,M1,Frozen trade (M1),crude,1962.40426,1871.160827,91.24343264,0.04649573715,0.9535042628,0,0,
+danish_straits,danish_straits,M1,Frozen trade (M1),lng,363.1940012,358.2732498,4.920751416,0.01354854816,0.9864514518,0,0,
+danish_straits,danish_straits,M2,Shared shortage (M2),crude,1962.40426,1960.149551,2.254708885,0.001148952299,0.9988510477,0,0,
+danish_straits,danish_straits,M2,Shared shortage (M2),lng,363.1940012,358.2732498,4.920751416,0.01354854816,0.9864514518,0,0,
+panama,panama,M1,Frozen trade (M1),crude,1962.40426,1962.40426,0,0,1,0,0,
+panama,panama,M1,Frozen trade (M1),lng,363.1940012,363.1940012,0,0,1,2.253448574e+10,0.7022344242,
+panama,panama,M2,Shared shortage (M2),crude,1962.40426,1962.40426,0,0,1,0,0,
+panama,panama,M2,Shared shortage (M2),lng,363.1940012,363.1940012,0,0,1,2.253448574e+10,0.7022344242,
+hormuz_bypass47,hormuz,M1,Frozen trade (M1),crude,1962.40426,1531.988598,430.4156615,0.2193307824,0.7806692176,0,0,Basrah;Jebel Dhanna;Kharg Island;Mina al-Ahmadi;Ras Laffan;Ras Tanura
+hormuz_bypass47,hormuz,M2,Shared shortage (M2),crude,1962.40426,1531.988598,430.4156615,0.2193307824,0.7806692176,0,0,Basrah;Jebel Dhanna;Kharg Island;Mina al-Ahmadi;Ras Laffan;Ras Tanura

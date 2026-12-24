@@ -1,0 +1,715 @@
+avoidance,product,bypass_case,quarter_scope,model,model_label,left_out_chokepoint,n_scored,mae_model,mae_m0,ratio_to_m0
+calibrated,crude,2.6,2Q26,M0,Persistence (M0),bab_el_mandeb,5,1.426666667,1.426666667,1
+calibrated,crude,2.6,2Q26,M0,Persistence (M0),cape_good_hope,5,2,2,1
+calibrated,crude,2.6,2Q26,M0,Persistence (M0),danish_straits,5,2.04,2.04,1
+calibrated,crude,2.6,2Q26,M0,Persistence (M0),dardanelles,5,1.98,1.98,1
+calibrated,crude,2.6,2Q26,M0,Persistence (M0),malacca,5,0.9533333333,0.9533333333,1
+calibrated,crude,2.6,2Q26,M0,Persistence (M0),suez_sumed,5,2,2,1
+calibrated,crude,2.6,2Q26,M1,Frozen trade (M1),bab_el_mandeb,5,0.7079313635,1.426666667,0.4962135726
+calibrated,crude,2.6,2Q26,M1,Frozen trade (M1),cape_good_hope,5,0.7547291653,2,0.3773645826
+calibrated,crude,2.6,2Q26,M1,Frozen trade (M1),danish_straits,5,0.9854495445,2.04,0.4830635022
+calibrated,crude,2.6,2Q26,M1,Frozen trade (M1),dardanelles,5,0.9436599755,1.98,0.4765959472
+calibrated,crude,2.6,2Q26,M1,Frozen trade (M1),malacca,5,0.8605571227,0.9533333333,0.9026822966
+calibrated,crude,2.6,2Q26,M1,Frozen trade (M1),suez_sumed,5,0.9895318344,2,0.4947659172
+calibrated,crude,2.6,2Q26,M2,Shared shortage (M2),bab_el_mandeb,5,0.7470338249,1.426666667,0.5236218399
+calibrated,crude,2.6,2Q26,M2,Shared shortage (M2),cape_good_hope,5,0.9578205539,2,0.478910277
+calibrated,crude,2.6,2Q26,M2,Shared shortage (M2),danish_straits,5,0.9894853597,2.04,0.485041843
+calibrated,crude,2.6,2Q26,M2,Shared shortage (M2),dardanelles,5,0.9594221501,1.98,0.4845566415
+calibrated,crude,2.6,2Q26,M2,Shared shortage (M2),malacca,5,0.6631950995,0.9533333333,0.6956591953
+calibrated,crude,2.6,2Q26,M2,Shared shortage (M2),suez_sumed,5,0.991231466,2,0.495615733
+calibrated,crude,2.6,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",bab_el_mandeb,5,0.8530956353,1.426666667,0.5979642304
+calibrated,crude,2.6,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,5,1.007889069,2,0.5039445344
+calibrated,crude,2.6,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,5,1.379751588,2.04,0.6763488178
+calibrated,crude,2.6,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,5,1.319751588,1.98,0.6665412062
+calibrated,crude,2.6,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,5,1.266392301,0.9533333333,1.328383533
+calibrated,crude,2.6,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,5,1.271877759,2,0.6359388797
+calibrated,crude,2.6,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",bab_el_mandeb,5,0.8252203837,1.426666667,0.5784255026
+calibrated,crude,2.6,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,5,0.8433780423,2,0.4216890212
+calibrated,crude,2.6,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,5,1.220660875,2.04,0.598363174
+calibrated,crude,2.6,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,5,1.148505778,1.98,0.5800534234
+calibrated,crude,2.6,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,5,1.067281275,0.9533333333,1.119525813
+calibrated,crude,2.6,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,5,1.19825802,2,0.5991290099
+calibrated,crude,2.6,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",bab_el_mandeb,5,0.7129389968,1.426666667,0.4997235959
+calibrated,crude,2.6,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,5,0.7767783058,2,0.3883891529
+calibrated,crude,2.6,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,5,1.007291809,2.04,0.4937704947
+calibrated,crude,2.6,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,5,0.939188412,1.98,0.4743375818
+calibrated,crude,2.6,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,5,0.8957613605,0.9533333333,0.9396098187
+calibrated,crude,2.6,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,5,0.9045001641,2,0.4522500821
+calibrated,crude,2.6,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",bab_el_mandeb,5,0.5821220566,1.426666667,0.4080294789
+calibrated,crude,2.6,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,5,0.6812249937,2,0.3406124968
+calibrated,crude,2.6,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,5,0.8136832239,2.04,0.3988643254
+calibrated,crude,2.6,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,5,0.7536832239,1.98,0.3806480929
+calibrated,crude,2.6,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,5,0.6640193976,0.9533333333,0.6965238436
+calibrated,crude,2.6,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,5,0.7736832239,2,0.386841612
+calibrated,crude,2.6,3Q26,M0,Persistence (M0),bab_el_mandeb,5,1.146666667,1.146666667,1
+calibrated,crude,2.6,3Q26,M0,Persistence (M0),cape_good_hope,5,1.42,1.42,1
+calibrated,crude,2.6,3Q26,M0,Persistence (M0),danish_straits,5,1.46,1.46,1
+calibrated,crude,2.6,3Q26,M0,Persistence (M0),dardanelles,5,1.5,1.5,1
+calibrated,crude,2.6,3Q26,M0,Persistence (M0),malacca,5,0.7933333333,0.7933333333,1
+calibrated,crude,2.6,3Q26,M0,Persistence (M0),suez_sumed,5,1.18,1.18,1
+calibrated,crude,2.6,3Q26,M1,Frozen trade (M1),bab_el_mandeb,5,0.6394979116,1.146666667,0.5577016671
+calibrated,crude,2.6,3Q26,M1,Frozen trade (M1),cape_good_hope,5,0.6246648129,1.42,0.4399047978
+calibrated,crude,2.6,3Q26,M1,Frozen trade (M1),danish_straits,5,0.6243683212,1.46,0.427649535
+calibrated,crude,2.6,3Q26,M1,Frozen trade (M1),dardanelles,5,0.6685242494,1.5,0.445682833
+calibrated,crude,2.6,3Q26,M1,Frozen trade (M1),malacca,5,0.4173804009,0.7933333333,0.526109749
+calibrated,crude,2.6,3Q26,M1,Frozen trade (M1),suez_sumed,5,0.3810983825,1.18,0.322964731
+calibrated,crude,2.6,3Q26,M2,Shared shortage (M2),bab_el_mandeb,5,0.7275103837,1.146666667,0.63445673
+calibrated,crude,2.6,3Q26,M2,Shared shortage (M2),cape_good_hope,5,0.721427247,1.42,0.508047357
+calibrated,crude,2.6,3Q26,M2,Shared shortage (M2),danish_straits,5,0.6916496878,1.46,0.4737326629
+calibrated,crude,2.6,3Q26,M2,Shared shortage (M2),dardanelles,5,0.7463605124,1.5,0.4975736749
+calibrated,crude,2.6,3Q26,M2,Shared shortage (M2),malacca,5,0.3972668235,0.7933333333,0.5007565002
+calibrated,crude,2.6,3Q26,M2,Shared shortage (M2),suez_sumed,5,0.4513253163,1.18,0.3824790816
+calibrated,crude,2.6,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",bab_el_mandeb,5,0.5106294035,1.146666667,0.4453163402
+calibrated,crude,2.6,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,5,0.525422837,1.42,0.3700160824
+calibrated,crude,2.6,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,5,0.7372853564,1.46,0.5049899701
+calibrated,crude,2.6,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,5,0.7772853564,1.5,0.5181902376
+calibrated,crude,2.6,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,5,0.6506446435,0.7933333333,0.8201403069
+calibrated,crude,2.6,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,5,0.6851591852,1.18,0.5806433773
+calibrated,crude,2.6,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",bab_el_mandeb,5,0.6984611848,1.146666667,0.6091231263
+calibrated,crude,2.6,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,5,0.5766188434,1.42,0.406069608
+calibrated,crude,2.6,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,5,0.7939016759,1.46,0.5437682712
+calibrated,crude,2.6,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,5,0.8217465794,1.5,0.547831053
+calibrated,crude,2.6,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,5,0.7472812754,0.7933333333,0.9419511875
+calibrated,crude,2.6,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,5,0.5314988208,1.18,0.4504227295
+calibrated,crude,2.6,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",bab_el_mandeb,5,0.6698780985,1.146666667,0.5841960161
+calibrated,crude,2.6,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,5,0.5937174074,1.42,0.4181108503
+calibrated,crude,2.6,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,5,0.6642309108,1.46,0.4549526786
+calibrated,crude,2.6,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,5,0.6961275136,1.5,0.4640850091
+calibrated,crude,2.6,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,5,0.5757613605,0.7933333333,0.7257496141
+calibrated,crude,2.6,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,5,0.3214392658,1.18,0.2724061574
+calibrated,crude,2.6,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",bab_el_mandeb,5,0.7827944039,1.146666667,0.6826695383
+calibrated,crude,2.6,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,5,0.4787750063,1.42,0.3371654974
+calibrated,crude,2.6,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,5,0.7712332365,1.46,0.5282419428
+calibrated,crude,2.6,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,5,0.8112332365,1.5,0.5408221577
+calibrated,crude,2.6,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,5,0.7208970629,0.7933333333,0.9086937768
+calibrated,crude,2.6,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,5,0.4912332365,1.18,0.416299353
+calibrated,crude,2.6,all,M0,Persistence (M0),bab_el_mandeb,10,1.286666667,1.286666667,1
+calibrated,crude,2.6,all,M0,Persistence (M0),cape_good_hope,10,1.71,1.71,1
+calibrated,crude,2.6,all,M0,Persistence (M0),danish_straits,10,1.75,1.75,1
+calibrated,crude,2.6,all,M0,Persistence (M0),dardanelles,10,1.74,1.74,1
+calibrated,crude,2.6,all,M0,Persistence (M0),malacca,10,0.8733333333,0.8733333333,1
+calibrated,crude,2.6,all,M0,Persistence (M0),suez_sumed,10,1.59,1.59,1
+calibrated,crude,2.6,all,M1,Frozen trade (M1),bab_el_mandeb,10,0.6737146376,1.286666667,0.5236124126
+calibrated,crude,2.6,all,M1,Frozen trade (M1),cape_good_hope,10,0.6896969891,1.71,0.4033315726
+calibrated,crude,2.6,all,M1,Frozen trade (M1),danish_straits,10,0.8049089328,1.75,0.4599479616
+calibrated,crude,2.6,all,M1,Frozen trade (M1),dardanelles,10,0.8060921125,1.74,0.463271329
+calibrated,crude,2.6,all,M1,Frozen trade (M1),malacca,10,0.6389687618,0.8733333333,0.7316436204
+calibrated,crude,2.6,all,M1,Frozen trade (M1),suez_sumed,10,0.6853151085,1.59,0.4310157915
+calibrated,crude,2.6,all,M2,Shared shortage (M2),bab_el_mandeb,10,0.7372721043,1.286666667,0.5730094075
+calibrated,crude,2.6,all,M2,Shared shortage (M2),cape_good_hope,10,0.8396239004,1.71,0.4910081289
+calibrated,crude,2.6,all,M2,Shared shortage (M2),danish_straits,10,0.8405675238,1.75,0.4803242993
+calibrated,crude,2.6,all,M2,Shared shortage (M2),dardanelles,10,0.8528913312,1.74,0.4901674317
+calibrated,crude,2.6,all,M2,Shared shortage (M2),malacca,10,0.5302309615,0.8733333333,0.6071346887
+calibrated,crude,2.6,all,M2,Shared shortage (M2),suez_sumed,10,0.7212783911,1.59,0.4536342083
+calibrated,crude,2.6,all,M3_theta0,"Least-distance reallocation (M3), theta=0",bab_el_mandeb,10,0.6818625194,1.286666667,0.5299449633
+calibrated,crude,2.6,all,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,10,0.7666559529,1.71,0.4483368146
+calibrated,crude,2.6,all,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,10,1.058518472,1.75,0.6048676985
+calibrated,crude,2.6,all,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,10,1.048518472,1.74,0.6025968232
+calibrated,crude,2.6,all,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,10,0.9585184723,0.8733333333,1.097540235
+calibrated,crude,2.6,all,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,10,0.9785184723,1.59,0.6154204228
+calibrated,crude,2.6,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",bab_el_mandeb,10,0.7618407843,1.286666667,0.5921042365
+calibrated,crude,2.6,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,10,0.7099984428,1.71,0.4152037677
+calibrated,crude,2.6,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,10,1.007281275,1.75,0.5755893002
+calibrated,crude,2.6,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,10,0.9851261789,1.74,0.5661644706
+calibrated,crude,2.6,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,10,0.9072812754,0.8733333333,1.038871689
+calibrated,crude,2.6,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,10,0.8648784202,1.59,0.543948692
+calibrated,crude,2.6,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",bab_el_mandeb,10,0.6914085476,1.286666667,0.5373641562
+calibrated,crude,2.6,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,10,0.6852478566,1.71,0.4007297407
+calibrated,crude,2.6,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,10,0.8357613599,1.75,0.47757792
+calibrated,crude,2.6,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,10,0.8176579628,1.74,0.4699183694
+calibrated,crude,2.6,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,10,0.7357613605,0.8733333333,0.8424748403
+calibrated,crude,2.6,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,10,0.612969715,1.59,0.385515544
+calibrated,crude,2.6,all,M3_theta100,"Least-distance reallocation (M3), theta=1",bab_el_mandeb,10,0.6824582302,1.286666667,0.530407951
+calibrated,crude,2.6,all,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,10,0.58,1.71,0.3391812865
+calibrated,crude,2.6,all,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,10,0.7924582302,1.75,0.4528332744
+calibrated,crude,2.6,all,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,10,0.7824582302,1.74,0.4496886381
+calibrated,crude,2.6,all,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,10,0.6924582302,0.8733333333,0.7928911033
+calibrated,crude,2.6,all,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,10,0.6324582302,1.59,0.3977724718
+calibrated,crude,4.7,2Q26,M0,Persistence (M0),bab_el_mandeb,5,1.426666667,1.426666667,1
+calibrated,crude,4.7,2Q26,M0,Persistence (M0),cape_good_hope,5,2,2,1
+calibrated,crude,4.7,2Q26,M0,Persistence (M0),danish_straits,5,2.04,2.04,1
+calibrated,crude,4.7,2Q26,M0,Persistence (M0),dardanelles,5,1.98,1.98,1
+calibrated,crude,4.7,2Q26,M0,Persistence (M0),malacca,5,0.9533333333,0.9533333333,1
+calibrated,crude,4.7,2Q26,M0,Persistence (M0),suez_sumed,5,2,2,1
+calibrated,crude,4.7,2Q26,M1,Frozen trade (M1),bab_el_mandeb,5,0.9027891775,1.426666667,0.6327961524
+calibrated,crude,4.7,2Q26,M1,Frozen trade (M1),cape_good_hope,5,0.6575821291,2,0.3287910646
+calibrated,crude,4.7,2Q26,M1,Frozen trade (M1),danish_straits,5,0.8882203252,2.04,0.4354021202
+calibrated,crude,4.7,2Q26,M1,Frozen trade (M1),dardanelles,5,0.824681675,1.98,0.4165058965
+calibrated,crude,4.7,2Q26,M1,Frozen trade (M1),malacca,5,0.4495354488,0.9533333333,0.4715406805
+calibrated,crude,4.7,2Q26,M1,Frozen trade (M1),suez_sumed,5,0.9182928703,2,0.4591464352
+calibrated,crude,4.7,2Q26,M2,Shared shortage (M2),bab_el_mandeb,5,0.9573196866,1.426666667,0.6710184719
+calibrated,crude,4.7,2Q26,M2,Shared shortage (M2),cape_good_hope,5,0.8712311449,2,0.4356155725
+calibrated,crude,4.7,2Q26,M2,Shared shortage (M2),danish_straits,5,0.9561608011,2.04,0.468706275
+calibrated,crude,4.7,2Q26,M2,Shared shortage (M2),dardanelles,5,0.9174283686,1.98,0.4633476609
+calibrated,crude,4.7,2Q26,M2,Shared shortage (M2),malacca,5,0.3934268115,0.9533333333,0.4126854666
+calibrated,crude,4.7,2Q26,M2,Shared shortage (M2),suez_sumed,5,0.9899858647,2,0.4949929324
+calibrated,crude,4.7,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",bab_el_mandeb,5,0.9611611585,1.426666667,0.6737110924
+calibrated,crude,4.7,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,5,0.7011704947,2,0.3505852473
+calibrated,crude,4.7,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,5,1.073033014,2.04,0.5259965755
+calibrated,crude,4.7,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,5,1.013033014,1.98,0.5116328354
+calibrated,crude,4.7,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,5,0.8516082039,0.9533333333,0.8932953187
+calibrated,crude,4.7,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,5,0.9651591852,2,0.4825795926
+calibrated,crude,4.7,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",bab_el_mandeb,5,0.8532452821,1.426666667,0.598069123
+calibrated,crude,4.7,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,5,0.4566188434,2,0.2283094217
+calibrated,crude,4.7,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,5,0.8339016759,2.04,0.4087753313
+calibrated,crude,4.7,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,5,0.7617465794,1.98,0.3847204947
+calibrated,crude,4.7,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,5,0.6524971781,0.9533333333,0.6844375994
+calibrated,crude,4.7,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,5,0.8114988208,2,0.4057494104
+calibrated,crude,4.7,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",bab_el_mandeb,5,0.8246621958,1.426666667,0.5780342494
+calibrated,crude,4.7,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,5,0.6345799763,2,0.3172899882
+calibrated,crude,4.7,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,5,0.8650934797,2.04,0.4240654312
+calibrated,crude,4.7,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,5,0.7969900826,1.98,0.4025202437
+calibrated,crude,4.7,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,5,0.6418398321,0.9533333333,0.6732585651
+calibrated,crude,4.7,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,5,0.7623018347,2,0.3811509174
+calibrated,crude,4.7,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",bab_el_mandeb,5,0.6175785012,1.426666667,0.432882127
+calibrated,crude,4.7,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,5,0.5883432009,2,0.2941716005
+calibrated,crude,4.7,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,5,0.7208014312,2.04,0.3533340349
+calibrated,crude,4.7,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,5,0.6608014312,1.98,0.3337380965
+calibrated,crude,4.7,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,5,0.5356811602,0.9533333333,0.5619033149
+calibrated,crude,4.7,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,5,0.6808014312,2,0.3404007156
+calibrated,crude,4.7,3Q26,M0,Persistence (M0),bab_el_mandeb,5,1.146666667,1.146666667,1
+calibrated,crude,4.7,3Q26,M0,Persistence (M0),cape_good_hope,5,1.42,1.42,1
+calibrated,crude,4.7,3Q26,M0,Persistence (M0),danish_straits,5,1.46,1.46,1
+calibrated,crude,4.7,3Q26,M0,Persistence (M0),dardanelles,5,1.5,1.5,1
+calibrated,crude,4.7,3Q26,M0,Persistence (M0),malacca,5,0.7933333333,0.7933333333,1
+calibrated,crude,4.7,3Q26,M0,Persistence (M0),suez_sumed,5,1.18,1.18,1
+calibrated,crude,4.7,3Q26,M1,Frozen trade (M1),bab_el_mandeb,5,0.6967805926,1.146666667,0.6076574936
+calibrated,crude,4.7,3Q26,M1,Frozen trade (M1),cape_good_hope,5,0.7330482283,1.42,0.5162311467
+calibrated,crude,4.7,3Q26,M1,Frozen trade (M1),danish_straits,5,0.732727577,1.46,0.5018682034
+calibrated,crude,4.7,3Q26,M1,Frozen trade (M1),dardanelles,5,0.7704898912,1.5,0.5136599274
+calibrated,crude,4.7,3Q26,M1,Frozen trade (M1),malacca,5,0.4334935584,0.7933333333,0.5464204517
+calibrated,crude,4.7,3Q26,M1,Frozen trade (M1),suez_sumed,5,0.4970980377,1.18,0.4212695235
+calibrated,crude,4.7,3Q26,M2,Shared shortage (M2),bab_el_mandeb,5,0.7679787587,1.146666667,0.6697489175
+calibrated,crude,4.7,3Q26,M2,Shared shortage (M2),cape_good_hope,5,0.8389146508,1.42,0.5907849654
+calibrated,crude,4.7,3Q26,M2,Shared shortage (M2),danish_straits,5,0.8052234089,1.46,0.5515228828
+calibrated,crude,4.7,3Q26,M2,Shared shortage (M2),dardanelles,5,0.8573817685,1.5,0.5715878456
+calibrated,crude,4.7,3Q26,M2,Shared shortage (M2),malacca,5,0.4417588102,0.7933333333,0.5568388364
+calibrated,crude,4.7,3Q26,M2,Shared shortage (M2),suez_sumed,5,0.5758186415,1.18,0.4879818996
+calibrated,crude,4.7,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",bab_el_mandeb,5,0.6325641858,1.146666667,0.5516548132
+calibrated,crude,4.7,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,5,0.525422837,1.42,0.3700160824
+calibrated,crude,4.7,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,5,0.7372853564,1.46,0.5049899701
+calibrated,crude,4.7,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,5,0.7772853564,1.5,0.5181902376
+calibrated,crude,4.7,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,5,0.5287098611,0.7933333333,0.6664410014
+calibrated,crude,4.7,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,5,0.6851591852,1.18,0.5806433773
+calibrated,crude,4.7,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",bab_el_mandeb,5,0.8203959671,1.146666667,0.7154615992
+calibrated,crude,4.7,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,5,0.5766188434,1.42,0.406069608
+calibrated,crude,4.7,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,5,0.7939016759,1.46,0.5437682712
+calibrated,crude,4.7,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,5,0.8217465794,1.5,0.547831053
+calibrated,crude,4.7,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,5,0.6253464931,0.7933333333,0.7882518821
+calibrated,crude,4.7,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,5,0.5314988208,1.18,0.4504227295
+calibrated,crude,4.7,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",bab_el_mandeb,5,0.7918128808,1.146666667,0.690534489
+calibrated,crude,4.7,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,5,0.7688813463,1.42,0.5414657369
+calibrated,crude,4.7,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,5,0.8393948497,1.46,0.5749279792
+calibrated,crude,4.7,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,5,0.8712914526,1.5,0.5808609684
+calibrated,crude,4.7,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,5,0.6289905171,0.7933333333,0.7928451896
+calibrated,crude,4.7,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,5,0.4966032047,1.18,0.4208501735
+calibrated,crude,4.7,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",bab_el_mandeb,5,0.8715045127,1.146666667,0.7600330052
+calibrated,crude,4.7,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,5,0.722644571,1.42,0.5089046274
+calibrated,crude,4.7,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,5,0.9818781277,1.46,0.6725192655
+calibrated,crude,4.7,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,5,1.021878128,1.5,0.6812520851
+calibrated,crude,4.7,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,5,0.8096071717,0.7933333333,1.020513242
+calibrated,crude,4.7,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,5,0.7018781277,1.18,0.5948119726
+calibrated,crude,4.7,all,M0,Persistence (M0),bab_el_mandeb,10,1.286666667,1.286666667,1
+calibrated,crude,4.7,all,M0,Persistence (M0),cape_good_hope,10,1.71,1.71,1
+calibrated,crude,4.7,all,M0,Persistence (M0),danish_straits,10,1.75,1.75,1
+calibrated,crude,4.7,all,M0,Persistence (M0),dardanelles,10,1.74,1.74,1
+calibrated,crude,4.7,all,M0,Persistence (M0),malacca,10,0.8733333333,0.8733333333,1
+calibrated,crude,4.7,all,M0,Persistence (M0),suez_sumed,10,1.59,1.59,1
+calibrated,crude,4.7,all,M1,Frozen trade (M1),bab_el_mandeb,10,0.7997848851,1.286666667,0.6215944703
+calibrated,crude,4.7,all,M1,Frozen trade (M1),cape_good_hope,10,0.6953151787,1.71,0.4066170636
+calibrated,crude,4.7,all,M1,Frozen trade (M1),danish_straits,10,0.8104739511,1.75,0.4631279721
+calibrated,crude,4.7,all,M1,Frozen trade (M1),dardanelles,10,0.7975857831,1.74,0.4583826339
+calibrated,crude,4.7,all,M1,Frozen trade (M1),malacca,10,0.4415145036,0.8733333333,0.5055509583
+calibrated,crude,4.7,all,M1,Frozen trade (M1),suez_sumed,10,0.707695454,1.59,0.4450914805
+calibrated,crude,4.7,all,M2,Shared shortage (M2),bab_el_mandeb,10,0.8626492226,1.286666667,0.6704527637
+calibrated,crude,4.7,all,M2,Shared shortage (M2),cape_good_hope,10,0.8550728979,1.71,0.5000426303
+calibrated,crude,4.7,all,M2,Shared shortage (M2),danish_straits,10,0.880692105,1.75,0.5032526314
+calibrated,crude,4.7,all,M2,Shared shortage (M2),dardanelles,10,0.8874050685,1.74,0.5100029129
+calibrated,crude,4.7,all,M2,Shared shortage (M2),malacca,10,0.4175928108,0.8733333333,0.4781597071
+calibrated,crude,4.7,all,M2,Shared shortage (M2),suez_sumed,10,0.7829022531,1.59,0.4923913542
+calibrated,crude,4.7,all,M3_theta0,"Least-distance reallocation (M3), theta=0",bab_el_mandeb,10,0.7968626721,1.286666667,0.6193233203
+calibrated,crude,4.7,all,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,10,0.6132966658,1.71,0.3586530209
+calibrated,crude,4.7,all,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,10,0.9051591852,1.75,0.5172338201
+calibrated,crude,4.7,all,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,10,0.8951591852,1.74,0.5144593019
+calibrated,crude,4.7,all,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,10,0.6901590325,0.8733333333,0.7902584342
+calibrated,crude,4.7,all,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,10,0.8251591852,1.59,0.518968041
+calibrated,crude,4.7,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",bab_el_mandeb,10,0.8368206246,1.286666667,0.6503787238
+calibrated,crude,4.7,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,10,0.5166188434,1.71,0.3021162827
+calibrated,crude,4.7,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,10,0.8139016759,1.75,0.465086672
+calibrated,crude,4.7,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,10,0.7917465794,1.74,0.4550267698
+calibrated,crude,4.7,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,10,0.6389218356,0.8733333333,0.7315898881
+calibrated,crude,4.7,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,10,0.6714988208,1.59,0.4223263024
+calibrated,crude,4.7,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",bab_el_mandeb,10,0.8082375383,1.286666667,0.6281638898
+calibrated,crude,4.7,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,10,0.7017306613,1.71,0.4103688078
+calibrated,crude,4.7,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,10,0.8522441647,1.75,0.4869966655
+calibrated,crude,4.7,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,10,0.8341407676,1.74,0.4793912457
+calibrated,crude,4.7,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,10,0.6354151746,0.8733333333,0.7275746274
+calibrated,crude,4.7,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,10,0.6294525197,1.59,0.3958820879
+calibrated,crude,4.7,all,M3_theta100,"Least-distance reallocation (M3), theta=1",bab_el_mandeb,10,0.7445415069,1.286666667,0.5786592023
+calibrated,crude,4.7,all,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,10,0.6554938859,1.71,0.3833297579
+calibrated,crude,4.7,all,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,10,0.8513397794,1.75,0.4864798739
+calibrated,crude,4.7,all,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,10,0.8413397794,1.74,0.4835286089
+calibrated,crude,4.7,all,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,10,0.6726441659,0.8733333333,0.7702032435
+calibrated,crude,4.7,all,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,10,0.6913397794,1.59,0.4348048927
+calibrated,lng,no_bypass,2Q26,M0,Persistence (M0),cape_good_hope,4,1.116666667,1.116666667,1
+calibrated,lng,no_bypass,2Q26,M0,Persistence (M0),danish_straits,4,1.866666667,1.866666667,1
+calibrated,lng,no_bypass,2Q26,M0,Persistence (M0),dardanelles,4,1.9,1.9,1
+calibrated,lng,no_bypass,2Q26,M0,Persistence (M0),malacca,4,0.9166666667,0.9166666667,1
+calibrated,lng,no_bypass,2Q26,M0,Persistence (M0),suez_sumed,4,1.933333333,1.933333333,1
+calibrated,lng,no_bypass,2Q26,M1,Frozen trade (M1),cape_good_hope,4,0.3267089574,1.116666667,0.2925751857
+calibrated,lng,no_bypass,2Q26,M1,Frozen trade (M1),danish_straits,4,1.319238211,1.866666667,0.7067347561
+calibrated,lng,no_bypass,2Q26,M1,Frozen trade (M1),dardanelles,4,1.352571545,1.9,0.7118797604
+calibrated,lng,no_bypass,2Q26,M1,Frozen trade (M1),malacca,4,1.159195921,0.9166666667,1.264577368
+calibrated,lng,no_bypass,2Q26,M1,Frozen trade (M1),suez_sumed,4,1.385904878,1.933333333,0.7168473507
+calibrated,lng,no_bypass,2Q26,M2,Shared shortage (M2),cape_good_hope,4,0.4080341254,1.116666667,0.3654036944
+calibrated,lng,no_bypass,2Q26,M2,Shared shortage (M2),danish_straits,4,1.163026971,1.866666667,0.6230501631
+calibrated,lng,no_bypass,2Q26,M2,Shared shortage (M2),dardanelles,4,1.16765802,1.9,0.6145568527
+calibrated,lng,no_bypass,2Q26,M2,Shared shortage (M2),malacca,4,0.8642427089,0.9166666667,0.9428102279
+calibrated,lng,no_bypass,2Q26,M2,Shared shortage (M2),suez_sumed,4,1.200987256,1.933333333,0.621200305
+calibrated,lng,no_bypass,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,4,0.4440761909,1.116666667,0.3976801709
+calibrated,lng,no_bypass,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,4,1.459498758,1.866666667,0.7818743347
+calibrated,lng,no_bypass,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,4,1.492832091,1.9,0.7857011007
+calibrated,lng,no_bypass,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,4,1.182089234,0.9166666667,1.289551891
+calibrated,lng,no_bypass,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,4,1.526165425,1.933333333,0.7893959093
+calibrated,lng,no_bypass,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,4,0.7709325374,1.116666667,0.6903873469
+calibrated,lng,no_bypass,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,4,1.900977431,1.866666667,1.018380766
+calibrated,lng,no_bypass,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,4,1.934310764,1.9,1.018058297
+calibrated,lng,no_bypass,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,4,1.29671156,0.9166666667,1.414594429
+calibrated,lng,no_bypass,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,4,1.967644097,1.933333333,1.017746947
+calibrated,lng,no_bypass,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,4,1.1851528,1.116666667,1.061330866
+calibrated,lng,no_bypass,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,4,2.267344862,1.866666667,1.214649033
+calibrated,lng,no_bypass,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,4,2.300678195,1.9,1.210883261
+calibrated,lng,no_bypass,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,4,1.336222645,0.9166666667,1.457697431
+calibrated,lng,no_bypass,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,4,2.246647612,1.933333333,1.16205911
+calibrated,lng,no_bypass,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,4,1.598008453,1.116666667,1.431052346
+calibrated,lng,no_bypass,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,4,2.747192665,1.866666667,1.471710356
+calibrated,lng,no_bypass,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,4,2.780525998,1.9,1.463434736
+calibrated,lng,no_bypass,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,4,1.75599582,0.9166666667,1.915631804
+calibrated,lng,no_bypass,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,4,2.373714389,1.933333333,1.227783305
+calibrated,lng,no_bypass,3Q26,M0,Persistence (M0),cape_good_hope,4,1.416666667,1.416666667,1
+calibrated,lng,no_bypass,3Q26,M0,Persistence (M0),danish_straits,4,1.591666667,1.591666667,1
+calibrated,lng,no_bypass,3Q26,M0,Persistence (M0),dardanelles,4,1.675,1.675,1
+calibrated,lng,no_bypass,3Q26,M0,Persistence (M0),malacca,4,0.7166666667,0.7166666667,1
+calibrated,lng,no_bypass,3Q26,M0,Persistence (M0),suez_sumed,4,1.533333333,1.533333333,1
+calibrated,lng,no_bypass,3Q26,M1,Frozen trade (M1),cape_good_hope,4,0.5386835323,1.416666667,0.3802471993
+calibrated,lng,no_bypass,3Q26,M1,Frozen trade (M1),danish_straits,4,0.9390428013,1.591666667,0.5899745349
+calibrated,lng,no_bypass,3Q26,M1,Frozen trade (M1),dardanelles,4,1.022376135,1.675,0.6103738117
+calibrated,lng,no_bypass,3Q26,M1,Frozen trade (M1),malacca,4,0.9420259357,0.7166666667,1.314454794
+calibrated,lng,no_bypass,3Q26,M1,Frozen trade (M1),suez_sumed,4,0.880709468,1.533333333,0.57437574
+calibrated,lng,no_bypass,3Q26,M2,Shared shortage (M2),cape_good_hope,4,0.6234596814,1.416666667,0.4400891869
+calibrated,lng,no_bypass,3Q26,M2,Shared shortage (M2),danish_straits,4,0.8118894577,1.591666667,0.5100876174
+calibrated,lng,no_bypass,3Q26,M2,Shared shortage (M2),dardanelles,4,0.8685525,1.675,0.518538806
+calibrated,lng,no_bypass,3Q26,M2,Shared shortage (M2),malacca,4,0.6767444692,0.7166666667,0.9442946082
+calibrated,lng,no_bypass,3Q26,M2,Shared shortage (M2),suez_sumed,4,0.7268820491,1.533333333,0.4740535103
+calibrated,lng,no_bypass,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,4,0.7440761909,1.416666667,0.5252302524
+calibrated,lng,no_bypass,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,4,1.184498758,1.591666667,0.7441877014
+calibrated,lng,no_bypass,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,4,1.267832091,1.675,0.7569146814
+calibrated,lng,no_bypass,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,4,0.9820892338,0.7166666667,1.37035707
+calibrated,lng,no_bypass,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,4,1.126165425,1.533333333,0.7344557117
+calibrated,lng,no_bypass,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,4,1.070932537,1.416666667,0.7559523793
+calibrated,lng,no_bypass,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,4,1.625977431,1.591666667,1.021556501
+calibrated,lng,no_bypass,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,4,1.709310764,1.675,1.020484038
+calibrated,lng,no_bypass,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,4,1.09671156,0.7166666667,1.5302952
+calibrated,lng,no_bypass,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,4,1.567644097,1.533333333,1.022376585
+calibrated,lng,no_bypass,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,4,1.24262356,1.416666667,0.8771460421
+calibrated,lng,no_bypass,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,4,1.749929678,1.591666667,1.099432258
+calibrated,lng,no_bypass,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,4,1.833263011,1.675,1.09448538
+calibrated,lng,no_bypass,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,4,0.9616088684,0.7166666667,1.341779816
+calibrated,lng,no_bypass,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,4,1.778960261,1.533333333,1.160191474
+calibrated,lng,no_bypass,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,4,1.351295652,1.416666667,0.9538557542
+calibrated,lng,no_bypass,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,4,1.925479863,1.591666667,1.209725568
+calibrated,lng,no_bypass,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,4,2.008813196,1.675,1.199291461
+calibrated,lng,no_bypass,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,4,1.15599582,0.7166666667,1.613017423
+calibrated,lng,no_bypass,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,4,1.827001588,1.533333333,1.191522775
+calibrated,lng,no_bypass,all,M0,Persistence (M0),cape_good_hope,8,1.266666667,1.266666667,1
+calibrated,lng,no_bypass,all,M0,Persistence (M0),danish_straits,8,1.729166667,1.729166667,1
+calibrated,lng,no_bypass,all,M0,Persistence (M0),dardanelles,8,1.7875,1.7875,1
+calibrated,lng,no_bypass,all,M0,Persistence (M0),malacca,8,0.8166666667,0.8166666667,1
+calibrated,lng,no_bypass,all,M0,Persistence (M0),suez_sumed,8,1.733333333,1.733333333,1
+calibrated,lng,no_bypass,all,M1,Frozen trade (M1),cape_good_hope,8,0.4326962448,1.266666667,0.3416022986
+calibrated,lng,no_bypass,all,M1,Frozen trade (M1),danish_straits,8,1.129140506,1.729166667,0.6529969193
+calibrated,lng,no_bypass,all,M1,Frozen trade (M1),dardanelles,8,1.18747384,1.7875,0.6643210292
+calibrated,lng,no_bypass,all,M1,Frozen trade (M1),malacca,8,1.050610928,0.8166666667,1.286462361
+calibrated,lng,no_bypass,all,M1,Frozen trade (M1),suez_sumed,8,1.133307173,1.733333333,0.6538310613
+calibrated,lng,no_bypass,all,M2,Shared shortage (M2),cape_good_hope,8,0.5157469034,1.266666667,0.407168608
+calibrated,lng,no_bypass,all,M2,Shared shortage (M2),danish_straits,8,0.9874582144,1.729166667,0.5710601722
+calibrated,lng,no_bypass,all,M2,Shared shortage (M2),dardanelles,8,1.01810526,1.7875,0.5695693763
+calibrated,lng,no_bypass,all,M2,Shared shortage (M2),malacca,8,0.770493589,0.8166666667,0.9434615376
+calibrated,lng,no_bypass,all,M2,Shared shortage (M2),suez_sumed,8,0.9639346528,1.733333333,0.5561161458
+calibrated,lng,no_bypass,all,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,8,0.5940761909,1.266666667,0.4690075191
+calibrated,lng,no_bypass,all,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,8,1.321998758,1.729166667,0.7645294022
+calibrated,lng,no_bypass,all,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,8,1.380332091,1.7875,0.7722137574
+calibrated,lng,no_bypass,all,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,8,1.082089234,0.8166666667,1.325007225
+calibrated,lng,no_bypass,all,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,8,1.326165425,1.733333333,0.7650954373
+calibrated,lng,no_bypass,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,8,0.9209325374,1.266666667,0.7270520032
+calibrated,lng,no_bypass,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,8,1.763477431,1.729166667,1.01984237
+calibrated,lng,no_bypass,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,8,1.821810764,1.7875,1.019194833
+calibrated,lng,no_bypass,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,8,1.19671156,0.8166666667,1.465361094
+calibrated,lng,no_bypass,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,8,1.767644097,1.733333333,1.019794672
+calibrated,lng,no_bypass,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,8,1.21388818,1.266666667,0.9583327736
+calibrated,lng,no_bypass,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,8,2.00863727,1.729166667,1.161621554
+calibrated,lng,no_bypass,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,8,2.066970603,1.7875,1.156347191
+calibrated,lng,no_bypass,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,8,1.148915757,0.8166666667,1.40683562
+calibrated,lng,no_bypass,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,8,2.012803936,1.733333333,1.16123304
+calibrated,lng,no_bypass,all,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,8,1.474652053,1.266666667,1.164198989
+calibrated,lng,no_bypass,all,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,8,2.336336264,1.729166667,1.351134225
+calibrated,lng,no_bypass,all,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,8,2.394669597,1.7875,1.339675299
+calibrated,lng,no_bypass,all,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,8,1.45599582,0.8166666667,1.782852025
+calibrated,lng,no_bypass,all,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,8,2.100357988,1.733333333,1.211744993
+zero_avoidance,crude,2.6,2Q26,M0,Persistence (M0),bab_el_mandeb,5,1.426666667,1.426666667,1
+zero_avoidance,crude,2.6,2Q26,M0,Persistence (M0),cape_good_hope,5,2,2,1
+zero_avoidance,crude,2.6,2Q26,M0,Persistence (M0),danish_straits,5,2.04,2.04,1
+zero_avoidance,crude,2.6,2Q26,M0,Persistence (M0),dardanelles,5,1.98,1.98,1
+zero_avoidance,crude,2.6,2Q26,M0,Persistence (M0),malacca,5,0.9533333333,0.9533333333,1
+zero_avoidance,crude,2.6,2Q26,M0,Persistence (M0),suez_sumed,5,2,2,1
+zero_avoidance,crude,2.6,2Q26,M1,Frozen trade (M1),bab_el_mandeb,5,0.7079313635,1.426666667,0.4962135726
+zero_avoidance,crude,2.6,2Q26,M1,Frozen trade (M1),cape_good_hope,5,1.078258092,2,0.5391290461
+zero_avoidance,crude,2.6,2Q26,M1,Frozen trade (M1),danish_straits,5,1.147214008,2.04,0.5623598078
+zero_avoidance,crude,2.6,2Q26,M1,Frozen trade (M1),dardanelles,5,1.105424439,1.98,0.5582951712
+zero_avoidance,crude,2.6,2Q26,M1,Frozen trade (M1),malacca,5,1.022321586,0.9533333333,1.0723653
+zero_avoidance,crude,2.6,2Q26,M1,Frozen trade (M1),suez_sumed,5,0.9895318344,2,0.4947659172
+zero_avoidance,crude,2.6,2Q26,M2,Shared shortage (M2),bab_el_mandeb,5,0.8347488781,1.426666667,0.5851043538
+zero_avoidance,crude,2.6,2Q26,M2,Shared shortage (M2),cape_good_hope,5,1.253682254,2,0.6268411272
+zero_avoidance,crude,2.6,2Q26,M2,Shared shortage (M2),danish_straits,5,1.225315553,2.04,0.6006448788
+zero_avoidance,crude,2.6,2Q26,M2,Shared shortage (M2),dardanelles,5,1.195252343,1.98,0.6036627996
+zero_avoidance,crude,2.6,2Q26,M2,Shared shortage (M2),malacca,5,0.8993938717,0.9533333333,0.9434201451
+zero_avoidance,crude,2.6,2Q26,M2,Shared shortage (M2),suez_sumed,5,1.078946519,2,0.5394732596
+zero_avoidance,crude,2.6,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",bab_el_mandeb,5,0.5573479776,1.426666667,0.3906644703
+zero_avoidance,crude,2.6,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,5,1.167888931,2,0.5839444657
+zero_avoidance,crude,2.6,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,5,1.311877691,2.04,0.6430772994
+zero_avoidance,crude,2.6,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,5,1.251877691,1.98,0.6322614599
+zero_avoidance,crude,2.6,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,5,1.198518404,0.9533333333,1.257187137
+zero_avoidance,crude,2.6,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,5,1.271877759,2,0.6359388797
+zero_avoidance,crude,2.6,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",bab_el_mandeb,5,0.8252203837,1.426666667,0.5784255026
+zero_avoidance,crude,2.6,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,5,1.185955527,2,0.5929777637
+zero_avoidance,crude,2.6,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,5,1.391949617,2.04,0.6823282438
+zero_avoidance,crude,2.6,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,5,1.319794521,1.98,0.6665628893
+zero_avoidance,crude,2.6,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,5,1.238570018,0.9533333333,1.299199319
+zero_avoidance,crude,2.6,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,5,1.19825802,2,0.5991290099
+zero_avoidance,crude,2.6,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",bab_el_mandeb,5,0.7129389968,1.426666667,0.4997235959
+zero_avoidance,crude,2.6,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,5,1.006185755,2,0.5030928777
+zero_avoidance,crude,2.6,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,5,1.121995534,2.04,0.5499978108
+zero_avoidance,crude,2.6,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,5,1.053892137,1.98,0.532268756
+zero_avoidance,crude,2.6,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,5,1.010465085,0.9533333333,1.059928411
+zero_avoidance,crude,2.6,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,5,0.9045001641,2,0.4522500821
+zero_avoidance,crude,2.6,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",bab_el_mandeb,5,0.5821220566,1.426666667,0.4080294789
+zero_avoidance,crude,2.6,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,5,0.6812249937,2,0.3406124968
+zero_avoidance,crude,2.6,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,5,0.8136832239,2.04,0.3988643254
+zero_avoidance,crude,2.6,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,5,0.7536832239,1.98,0.3806480929
+zero_avoidance,crude,2.6,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,5,0.6640193976,0.9533333333,0.6965238436
+zero_avoidance,crude,2.6,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,5,0.7736832239,2,0.386841612
+zero_avoidance,crude,2.6,3Q26,M0,Persistence (M0),bab_el_mandeb,5,1.146666667,1.146666667,1
+zero_avoidance,crude,2.6,3Q26,M0,Persistence (M0),cape_good_hope,5,1.42,1.42,1
+zero_avoidance,crude,2.6,3Q26,M0,Persistence (M0),danish_straits,5,1.46,1.46,1
+zero_avoidance,crude,2.6,3Q26,M0,Persistence (M0),dardanelles,5,1.5,1.5,1
+zero_avoidance,crude,2.6,3Q26,M0,Persistence (M0),malacca,5,0.7933333333,0.7933333333,1
+zero_avoidance,crude,2.6,3Q26,M0,Persistence (M0),suez_sumed,5,1.18,1.18,1
+zero_avoidance,crude,2.6,3Q26,M1,Frozen trade (M1),bab_el_mandeb,5,0.7503900137,1.146666667,0.6544098957
+zero_avoidance,crude,2.6,3Q26,M1,Frozen trade (M1),cape_good_hope,5,0.8284409206,1.42,0.583409099
+zero_avoidance,crude,2.6,3Q26,M1,Frozen trade (M1),danish_straits,5,0.8371484771,1.46,0.5733893679
+zero_avoidance,crude,2.6,3Q26,M1,Frozen trade (M1),dardanelles,5,0.8813044054,1.5,0.5875362702
+zero_avoidance,crude,2.6,3Q26,M1,Frozen trade (M1),malacca,5,0.6301605568,0.7933333333,0.7943200295
+zero_avoidance,crude,2.6,3Q26,M1,Frozen trade (M1),suez_sumed,5,0.4919904846,1.18,0.4169410886
+zero_avoidance,crude,2.6,3Q26,M2,Shared shortage (M2),bab_el_mandeb,5,0.9384452159,1.146666667,0.8184115255
+zero_avoidance,crude,2.6,3Q26,M2,Shared shortage (M2),cape_good_hope,5,0.9325738515,1.42,0.6567421489
+zero_avoidance,crude,2.6,3Q26,M2,Shared shortage (M2),danish_straits,5,1.008254831,1.46,0.690585501
+zero_avoidance,crude,2.6,3Q26,M2,Shared shortage (M2),dardanelles,5,1.062965656,1.5,0.7086437707
+zero_avoidance,crude,2.6,3Q26,M2,Shared shortage (M2),malacca,5,0.7140659855,0.7933333333,0.900083175
+zero_avoidance,crude,2.6,3Q26,M2,Shared shortage (M2),suez_sumed,5,0.6622601484,1.18,0.5612374139
+zero_avoidance,crude,2.6,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",bab_el_mandeb,5,0.5106294035,1.146666667,0.4453163402
+zero_avoidance,crude,2.6,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,5,0.9811703573,1.42,0.6909650403
+zero_avoidance,crude,2.6,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,5,0.9651591165,1.46,0.661067888
+zero_avoidance,crude,2.6,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,5,1.005159117,1.5,0.6701060777
+zero_avoidance,crude,2.6,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,5,0.8785184036,0.7933333333,1.107376139
+zero_avoidance,crude,2.6,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,5,0.6851591852,1.18,0.5806433773
+zero_avoidance,crude,2.6,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",bab_el_mandeb,5,0.6984611848,1.146666667,0.6091231263
+zero_avoidance,crude,2.6,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,5,0.9191963284,1.42,0.647321358
+zero_avoidance,crude,2.6,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,5,0.9651904184,1.46,0.6610893277
+zero_avoidance,crude,2.6,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,5,0.9930353219,1.5,0.662023548
+zero_avoidance,crude,2.6,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,5,0.9185700179,0.7933333333,1.157861367
+zero_avoidance,crude,2.6,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,5,0.5314988208,1.18,0.4504227295
+zero_avoidance,crude,2.6,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",bab_el_mandeb,5,0.6782585404,1.146666667,0.591504541
+zero_avoidance,crude,2.6,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,5,0.8231248571,1.42,0.5796653923
+zero_avoidance,crude,2.6,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,5,0.7873150775,1.46,0.5392569024
+zero_avoidance,crude,2.6,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,5,0.8192116804,1.5,0.5461411203
+zero_avoidance,crude,2.6,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,5,0.6988455272,0.7933333333,0.8808977234
+zero_avoidance,crude,2.6,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,5,0.3298197077,1.18,0.2795082268
+zero_avoidance,crude,2.6,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",bab_el_mandeb,5,0.7827944039,1.146666667,0.6826695383
+zero_avoidance,crude,2.6,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,5,0.4787750063,1.42,0.3371654974
+zero_avoidance,crude,2.6,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,5,0.7712332365,1.46,0.5282419428
+zero_avoidance,crude,2.6,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,5,0.8112332365,1.5,0.5408221577
+zero_avoidance,crude,2.6,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,5,0.7208970629,0.7933333333,0.9086937768
+zero_avoidance,crude,2.6,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,5,0.4912332365,1.18,0.416299353
+zero_avoidance,crude,2.6,all,M0,Persistence (M0),bab_el_mandeb,10,1.286666667,1.286666667,1
+zero_avoidance,crude,2.6,all,M0,Persistence (M0),cape_good_hope,10,1.71,1.71,1
+zero_avoidance,crude,2.6,all,M0,Persistence (M0),danish_straits,10,1.75,1.75,1
+zero_avoidance,crude,2.6,all,M0,Persistence (M0),dardanelles,10,1.74,1.74,1
+zero_avoidance,crude,2.6,all,M0,Persistence (M0),malacca,10,0.8733333333,0.8733333333,1
+zero_avoidance,crude,2.6,all,M0,Persistence (M0),suez_sumed,10,1.59,1.59,1
+zero_avoidance,crude,2.6,all,M1,Frozen trade (M1),bab_el_mandeb,10,0.7291606886,1.286666667,0.5667051984
+zero_avoidance,crude,2.6,all,M1,Frozen trade (M1),cape_good_hope,10,0.9533495064,1.71,0.5575143312
+zero_avoidance,crude,2.6,all,M1,Frozen trade (M1),danish_straits,10,0.9921812425,1.75,0.56696071
+zero_avoidance,crude,2.6,all,M1,Frozen trade (M1),dardanelles,10,0.9933644221,1.74,0.5708990932
+zero_avoidance,crude,2.6,all,M1,Frozen trade (M1),malacca,10,0.8262410715,0.8733333333,0.9460775628
+zero_avoidance,crude,2.6,all,M1,Frozen trade (M1),suez_sumed,10,0.7407611595,1.59,0.4658875217
+zero_avoidance,crude,2.6,all,M2,Shared shortage (M2),bab_el_mandeb,10,0.886597047,1.286666667,0.6890650624
+zero_avoidance,crude,2.6,all,M2,Shared shortage (M2),cape_good_hope,10,1.093128053,1.71,0.6392561713
+zero_avoidance,crude,2.6,all,M2,Shared shortage (M2),danish_straits,10,1.116785192,1.75,0.6381629669
+zero_avoidance,crude,2.6,all,M2,Shared shortage (M2),dardanelles,10,1.129109,1.74,0.6489132181
+zero_avoidance,crude,2.6,all,M2,Shared shortage (M2),malacca,10,0.8067299286,0.8733333333,0.9237365595
+zero_avoidance,crude,2.6,all,M2,Shared shortage (M2),suez_sumed,10,0.8706033338,1.59,0.5475492666
+zero_avoidance,crude,2.6,all,M3_theta0,"Least-distance reallocation (M3), theta=0",bab_el_mandeb,10,0.5339886906,1.286666667,0.415017117
+zero_avoidance,crude,2.6,all,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,10,1.074529644,1.71,0.628379909
+zero_avoidance,crude,2.6,all,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,10,1.138518404,1.75,0.6505819449
+zero_avoidance,crude,2.6,all,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,10,1.128518404,1.74,0.6485737952
+zero_avoidance,crude,2.6,all,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,10,1.038518404,0.8733333333,1.18914321
+zero_avoidance,crude,2.6,all,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,10,0.9785184723,1.59,0.6154204228
+zero_avoidance,crude,2.6,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",bab_el_mandeb,10,0.7618407843,1.286666667,0.5921042365
+zero_avoidance,crude,2.6,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,10,1.052575928,1.71,0.6155414783
+zero_avoidance,crude,2.6,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,10,1.178570018,1.75,0.6734685817
+zero_avoidance,crude,2.6,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,10,1.156414921,1.74,0.6646062767
+zero_avoidance,crude,2.6,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,10,1.078570018,0.8733333333,1.235003837
+zero_avoidance,crude,2.6,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,10,0.8648784202,1.59,0.543948692
+zero_avoidance,crude,2.6,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",bab_el_mandeb,10,0.6955987686,1.286666667,0.5406208046
+zero_avoidance,crude,2.6,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,10,0.9146553063,1.71,0.534886144
+zero_avoidance,crude,2.6,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,10,0.9546553057,1.75,0.5455173176
+zero_avoidance,crude,2.6,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,10,0.9365519086,1.74,0.5382482233
+zero_avoidance,crude,2.6,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,10,0.8546553063,0.8733333333,0.9786129461
+zero_avoidance,crude,2.6,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,10,0.6171599359,1.59,0.3881509031
+zero_avoidance,crude,2.6,all,M3_theta100,"Least-distance reallocation (M3), theta=1",bab_el_mandeb,10,0.6824582302,1.286666667,0.530407951
+zero_avoidance,crude,2.6,all,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,10,0.58,1.71,0.3391812865
+zero_avoidance,crude,2.6,all,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,10,0.7924582302,1.75,0.4528332744
+zero_avoidance,crude,2.6,all,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,10,0.7824582302,1.74,0.4496886381
+zero_avoidance,crude,2.6,all,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,10,0.6924582302,0.8733333333,0.7928911033
+zero_avoidance,crude,2.6,all,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,10,0.6324582302,1.59,0.3977724718
+zero_avoidance,crude,4.7,2Q26,M0,Persistence (M0),bab_el_mandeb,5,1.426666667,1.426666667,1
+zero_avoidance,crude,4.7,2Q26,M0,Persistence (M0),cape_good_hope,5,2,2,1
+zero_avoidance,crude,4.7,2Q26,M0,Persistence (M0),danish_straits,5,2.04,2.04,1
+zero_avoidance,crude,4.7,2Q26,M0,Persistence (M0),dardanelles,5,1.98,1.98,1
+zero_avoidance,crude,4.7,2Q26,M0,Persistence (M0),malacca,5,0.9533333333,0.9533333333,1
+zero_avoidance,crude,4.7,2Q26,M0,Persistence (M0),suez_sumed,5,2,2,1
+zero_avoidance,crude,4.7,2Q26,M1,Frozen trade (M1),bab_el_mandeb,5,0.9027891775,1.426666667,0.6327961524
+zero_avoidance,crude,4.7,2Q26,M1,Frozen trade (M1),cape_good_hope,5,0.9302487607,2,0.4651243803
+zero_avoidance,crude,4.7,2Q26,M1,Frozen trade (M1),danish_straits,5,0.9991224933,2.04,0.4897659281
+zero_avoidance,crude,4.7,2Q26,M1,Frozen trade (M1),dardanelles,5,0.9355838431,1.98,0.4725170925
+zero_avoidance,crude,4.7,2Q26,M1,Frozen trade (M1),malacca,5,0.5604376169,0.9533333333,0.5878716261
+zero_avoidance,crude,4.7,2Q26,M1,Frozen trade (M1),suez_sumed,5,0.867430575,2,0.4337152875
+zero_avoidance,crude,4.7,2Q26,M2,Shared shortage (M2),bab_el_mandeb,5,0.972702337,1.426666667,0.6818007035
+zero_avoidance,crude,4.7,2Q26,M2,Shared shortage (M2),cape_good_hope,5,1.059168452,2,0.5295842259
+zero_avoidance,crude,4.7,2Q26,M2,Shared shortage (M2),danish_straits,5,1.005935391,2.04,0.4931055837
+zero_avoidance,crude,4.7,2Q26,M2,Shared shortage (M2),dardanelles,5,0.9672029582,1.98,0.4884863425
+zero_avoidance,crude,4.7,2Q26,M2,Shared shortage (M2),malacca,5,0.4436296704,0.9533333333,0.4653458081
+zero_avoidance,crude,4.7,2Q26,M2,Shared shortage (M2),suez_sumed,5,0.8857868173,2,0.4428934086
+zero_avoidance,crude,4.7,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",bab_el_mandeb,5,0.6654135008,1.426666667,0.4664113323
+zero_avoidance,crude,4.7,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,5,0.8611703573,2,0.4305851786
+zero_avoidance,crude,4.7,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,5,1.005159117,2.04,0.4927250571
+zero_avoidance,crude,4.7,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,5,0.9451591165,1.98,0.4773530892
+zero_avoidance,crude,4.7,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,5,0.7837343063,0.9533333333,0.8220989227
+zero_avoidance,crude,4.7,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,5,0.9651591852,2,0.4825795926
+zero_avoidance,crude,4.7,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",bab_el_mandeb,5,0.8532452821,1.426666667,0.598069123
+zero_avoidance,crude,4.7,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,5,0.7991963284,2,0.3995981642
+zero_avoidance,crude,4.7,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,5,1.005190418,2.04,0.4927404012
+zero_avoidance,crude,4.7,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,5,0.9330353219,1.98,0.4712299606
+zero_avoidance,crude,4.7,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,5,0.8237859206,0.9533333333,0.8641111055
+zero_avoidance,crude,4.7,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,5,0.8114988208,2,0.4057494104
+zero_avoidance,crude,4.7,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",bab_el_mandeb,5,0.8246621958,1.426666667,0.5780342494
+zero_avoidance,crude,4.7,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,5,0.7031248571,2,0.3515624286
+zero_avoidance,crude,4.7,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,5,0.8189346356,2.04,0.4014385469
+zero_avoidance,crude,4.7,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,5,0.7508312385,1.98,0.3792076962
+zero_avoidance,crude,4.7,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,5,0.595680988,0.9533333333,0.6248401972
+zero_avoidance,crude,4.7,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,5,0.6014392658,2,0.3007196329
+zero_avoidance,crude,4.7,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",bab_el_mandeb,5,0.6175785012,1.426666667,0.432882127
+zero_avoidance,crude,4.7,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,5,0.5883432009,2,0.2941716005
+zero_avoidance,crude,4.7,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,5,0.7208014312,2.04,0.3533340349
+zero_avoidance,crude,4.7,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,5,0.6608014312,1.98,0.3337380965
+zero_avoidance,crude,4.7,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,5,0.5356811602,0.9533333333,0.5619033149
+zero_avoidance,crude,4.7,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,5,0.6808014312,2,0.3404007156
+zero_avoidance,crude,4.7,3Q26,M0,Persistence (M0),bab_el_mandeb,5,1.146666667,1.146666667,1
+zero_avoidance,crude,4.7,3Q26,M0,Persistence (M0),cape_good_hope,5,1.42,1.42,1
+zero_avoidance,crude,4.7,3Q26,M0,Persistence (M0),danish_straits,5,1.46,1.46,1
+zero_avoidance,crude,4.7,3Q26,M0,Persistence (M0),dardanelles,5,1.5,1.5,1
+zero_avoidance,crude,4.7,3Q26,M0,Persistence (M0),malacca,5,0.7933333333,0.7933333333,1
+zero_avoidance,crude,4.7,3Q26,M0,Persistence (M0),suez_sumed,5,1.18,1.18,1
+zero_avoidance,crude,4.7,3Q26,M1,Frozen trade (M1),bab_el_mandeb,5,0.8211980028,1.146666667,0.716161049
+zero_avoidance,crude,4.7,3Q26,M1,Frozen trade (M1),cape_good_hope,5,0.7849303672,1.42,0.5527678642
+zero_avoidance,crude,4.7,3Q26,M1,Frozen trade (M1),danish_straits,5,0.8071390723,1.46,0.552834981
+zero_avoidance,crude,4.7,3Q26,M1,Frozen trade (M1),dardanelles,5,0.8449013864,1.5,0.5632675909
+zero_avoidance,crude,4.7,3Q26,M1,Frozen trade (M1),malacca,5,0.5079050536,0.7933333333,0.6402164541
+zero_avoidance,crude,4.7,3Q26,M1,Frozen trade (M1),suez_sumed,5,0.4696214791,1.18,0.3979843043
+zero_avoidance,crude,4.7,3Q26,M2,Shared shortage (M2),bab_el_mandeb,5,0.9784378966,1.146666667,0.8532888633
+zero_avoidance,crude,4.7,3Q26,M2,Shared shortage (M2),cape_good_hope,5,0.87068456,1.42,0.6131581408
+zero_avoidance,crude,4.7,3Q26,M2,Shared shortage (M2),danish_straits,5,0.9422439456,1.46,0.6453725655
+zero_avoidance,crude,4.7,3Q26,M2,Shared shortage (M2),dardanelles,5,0.9944023052,1.5,0.6629348701
+zero_avoidance,crude,4.7,3Q26,M2,Shared shortage (M2),malacca,5,0.5790051335,0.7933333333,0.7298384036
+zero_avoidance,crude,4.7,3Q26,M2,Shared shortage (M2),suez_sumed,5,0.6074048814,1.18,0.5147498995
+zero_avoidance,crude,4.7,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",bab_el_mandeb,5,0.6325641858,1.146666667,0.5516548132
+zero_avoidance,crude,4.7,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,5,0.9811703573,1.42,0.6909650403
+zero_avoidance,crude,4.7,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,5,0.9651591165,1.46,0.661067888
+zero_avoidance,crude,4.7,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,5,1.005159117,1.5,0.6701060777
+zero_avoidance,crude,4.7,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,5,0.7565836213,0.7933333333,0.9536768336
+zero_avoidance,crude,4.7,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,5,0.6851591852,1.18,0.5806433773
+zero_avoidance,crude,4.7,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",bab_el_mandeb,5,0.8203959671,1.146666667,0.7154615992
+zero_avoidance,crude,4.7,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,5,0.9191963284,1.42,0.647321358
+zero_avoidance,crude,4.7,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,5,0.9651904184,1.46,0.6610893277
+zero_avoidance,crude,4.7,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,5,0.9930353219,1.5,0.662023548
+zero_avoidance,crude,4.7,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,5,0.7966352356,0.7933333333,1.004162062
+zero_avoidance,crude,4.7,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,5,0.5314988208,1.18,0.4504227295
+zero_avoidance,crude,4.7,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",bab_el_mandeb,5,0.8001933227,1.146666667,0.697843014
+zero_avoidance,crude,4.7,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,5,0.8231248571,1.42,0.5796653923
+zero_avoidance,crude,4.7,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,5,0.7873150775,1.46,0.5392569024
+zero_avoidance,crude,4.7,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,5,0.8192116804,1.5,0.5461411203
+zero_avoidance,crude,4.7,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,5,0.5769107449,0.7933333333,0.727198418
+zero_avoidance,crude,4.7,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,5,0.3298197077,1.18,0.2795082268
+zero_avoidance,crude,4.7,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",bab_el_mandeb,5,0.8715045127,1.146666667,0.7600330052
+zero_avoidance,crude,4.7,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,5,0.722644571,1.42,0.5089046274
+zero_avoidance,crude,4.7,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,5,0.9818781277,1.46,0.6725192655
+zero_avoidance,crude,4.7,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,5,1.021878128,1.5,0.6812520851
+zero_avoidance,crude,4.7,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,5,0.8096071717,0.7933333333,1.020513242
+zero_avoidance,crude,4.7,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,5,0.7018781277,1.18,0.5948119726
+zero_avoidance,crude,4.7,all,M0,Persistence (M0),bab_el_mandeb,10,1.286666667,1.286666667,1
+zero_avoidance,crude,4.7,all,M0,Persistence (M0),cape_good_hope,10,1.71,1.71,1
+zero_avoidance,crude,4.7,all,M0,Persistence (M0),danish_straits,10,1.75,1.75,1
+zero_avoidance,crude,4.7,all,M0,Persistence (M0),dardanelles,10,1.74,1.74,1
+zero_avoidance,crude,4.7,all,M0,Persistence (M0),malacca,10,0.8733333333,0.8733333333,1
+zero_avoidance,crude,4.7,all,M0,Persistence (M0),suez_sumed,10,1.59,1.59,1
+zero_avoidance,crude,4.7,all,M1,Frozen trade (M1),bab_el_mandeb,10,0.8619935902,1.286666667,0.6699432048
+zero_avoidance,crude,4.7,all,M1,Frozen trade (M1),cape_good_hope,10,0.8575895639,1.71,0.5015143649
+zero_avoidance,crude,4.7,all,M1,Frozen trade (M1),danish_straits,10,0.9031307828,1.75,0.516074733
+zero_avoidance,crude,4.7,all,M1,Frozen trade (M1),dardanelles,10,0.8902426147,1.74,0.5116336866
+zero_avoidance,crude,4.7,all,M1,Frozen trade (M1),malacca,10,0.5341713352,0.8733333333,0.6116465671
+zero_avoidance,crude,4.7,all,M1,Frozen trade (M1),suez_sumed,10,0.668526027,1.59,0.4204566208
+zero_avoidance,crude,4.7,all,M2,Shared shortage (M2),bab_el_mandeb,10,0.9755701168,1.286666667,0.7582151167
+zero_avoidance,crude,4.7,all,M2,Shared shortage (M2),cape_good_hope,10,0.9649265059,1.71,0.5642845064
+zero_avoidance,crude,4.7,all,M2,Shared shortage (M2),danish_straits,10,0.9740896681,1.75,0.5566226675
+zero_avoidance,crude,4.7,all,M2,Shared shortage (M2),dardanelles,10,0.9808026317,1.74,0.5636796734
+zero_avoidance,crude,4.7,all,M2,Shared shortage (M2),malacca,10,0.5113174019,0.8733333333,0.5854779412
+zero_avoidance,crude,4.7,all,M2,Shared shortage (M2),suez_sumed,10,0.7465958493,1.59,0.4695571379
+zero_avoidance,crude,4.7,all,M3_theta0,"Least-distance reallocation (M3), theta=0",bab_el_mandeb,10,0.6489888433,1.286666667,0.5043954741
+zero_avoidance,crude,4.7,all,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,10,0.9211703573,1.71,0.5386961154
+zero_avoidance,crude,4.7,all,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,10,0.9851591165,1.75,0.5629480666
+zero_avoidance,crude,4.7,all,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,10,0.9751591165,1.74,0.5604362739
+zero_avoidance,crude,4.7,all,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,10,0.7701589638,0.8733333333,0.8818614089
+zero_avoidance,crude,4.7,all,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,10,0.8251591852,1.59,0.518968041
+zero_avoidance,crude,4.7,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",bab_el_mandeb,10,0.8368206246,1.286666667,0.6503787238
+zero_avoidance,crude,4.7,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,10,0.8591963284,1.71,0.5024539932
+zero_avoidance,crude,4.7,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,10,0.9851904184,1.75,0.5629659534
+zero_avoidance,crude,4.7,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,10,0.9630353219,1.74,0.5534685758
+zero_avoidance,crude,4.7,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,10,0.8102105781,0.8733333333,0.927722036
+zero_avoidance,crude,4.7,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,10,0.6714988208,1.59,0.4223263024
+zero_avoidance,crude,4.7,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",bab_el_mandeb,10,0.8124277592,1.286666667,0.6314205383
+zero_avoidance,crude,4.7,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,10,0.7631248571,1.71,0.4462718463
+zero_avoidance,crude,4.7,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,10,0.8031248566,1.75,0.4589284895
+zero_avoidance,crude,4.7,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,10,0.7850214594,1.74,0.4511617583
+zero_avoidance,crude,4.7,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,10,0.5862958665,0.8733333333,0.6713311448
+zero_avoidance,crude,4.7,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,10,0.4656294867,1.59,0.2928487338
+zero_avoidance,crude,4.7,all,M3_theta100,"Least-distance reallocation (M3), theta=1",bab_el_mandeb,10,0.7445415069,1.286666667,0.5786592023
+zero_avoidance,crude,4.7,all,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,10,0.6554938859,1.71,0.3833297579
+zero_avoidance,crude,4.7,all,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,10,0.8513397794,1.75,0.4864798739
+zero_avoidance,crude,4.7,all,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,10,0.8413397794,1.74,0.4835286089
+zero_avoidance,crude,4.7,all,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,10,0.6726441659,0.8733333333,0.7702032435
+zero_avoidance,crude,4.7,all,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,10,0.6913397794,1.59,0.4348048927
+zero_avoidance,lng,no_bypass,2Q26,M0,Persistence (M0),cape_good_hope,4,1.116666667,1.116666667,1
+zero_avoidance,lng,no_bypass,2Q26,M0,Persistence (M0),danish_straits,4,1.866666667,1.866666667,1
+zero_avoidance,lng,no_bypass,2Q26,M0,Persistence (M0),dardanelles,4,1.9,1.9,1
+zero_avoidance,lng,no_bypass,2Q26,M0,Persistence (M0),malacca,4,0.9166666667,0.9166666667,1
+zero_avoidance,lng,no_bypass,2Q26,M0,Persistence (M0),suez_sumed,4,1.933333333,1.933333333,1
+zero_avoidance,lng,no_bypass,2Q26,M1,Frozen trade (M1),cape_good_hope,4,0.5593134861,1.116666667,0.5008777488
+zero_avoidance,lng,no_bypass,2Q26,M1,Frozen trade (M1),danish_straits,4,1.319238211,1.866666667,0.7067347561
+zero_avoidance,lng,no_bypass,2Q26,M1,Frozen trade (M1),dardanelles,4,1.352571545,1.9,0.7118797604
+zero_avoidance,lng,no_bypass,2Q26,M1,Frozen trade (M1),malacca,4,1.159195921,0.9166666667,1.264577368
+zero_avoidance,lng,no_bypass,2Q26,M1,Frozen trade (M1),suez_sumed,4,1.153300349,1.933333333,0.5965346634
+zero_avoidance,lng,no_bypass,2Q26,M2,Shared shortage (M2),cape_good_hope,4,0.462032528,1.116666667,0.4137604728
+zero_avoidance,lng,no_bypass,2Q26,M2,Shared shortage (M2),danish_straits,4,1.163057811,1.866666667,0.6230666843
+zero_avoidance,lng,no_bypass,2Q26,M2,Shared shortage (M2),dardanelles,4,1.16768886,1.9,0.6145730842
+zero_avoidance,lng,no_bypass,2Q26,M2,Shared shortage (M2),malacca,4,0.8642426807,0.9166666667,0.9428101971
+zero_avoidance,lng,no_bypass,2Q26,M2,Shared shortage (M2),suez_sumed,4,1.147050561,1.933333333,0.5933020145
+zero_avoidance,lng,no_bypass,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,4,0.698637198,1.116666667,0.6256452519
+zero_avoidance,lng,no_bypass,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,4,1.459498758,1.866666667,0.7818743347
+zero_avoidance,lng,no_bypass,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,4,1.492832091,1.9,0.7857011007
+zero_avoidance,lng,no_bypass,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,4,1.182089234,0.9166666667,1.289551891
+zero_avoidance,lng,no_bypass,2Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,4,1.271604418,1.933333333,0.6577264229
+zero_avoidance,lng,no_bypass,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,4,1.082129711,1.116666667,0.9690713829
+zero_avoidance,lng,no_bypass,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,4,1.921457796,1.866666667,1.029352391
+zero_avoidance,lng,no_bypass,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,4,1.954791129,1.9,1.028837437
+zero_avoidance,lng,no_bypass,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,4,1.306951743,0.9166666667,1.425765538
+zero_avoidance,lng,no_bypass,2Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,4,1.687167472,1.933333333,0.8726728303
+zero_avoidance,lng,no_bypass,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,4,1.362560763,1.116666667,1.220203668
+zero_avoidance,lng,no_bypass,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,4,2.117994271,1.866666667,1.134639788
+zero_avoidance,lng,no_bypass,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,4,2.151327605,1.9,1.132277687
+zero_avoidance,lng,no_bypass,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,4,1.166391689,0.9166666667,1.272427297
+zero_avoidance,lng,no_bypass,2Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,4,1.940369425,1.933333333,1.003639358
+zero_avoidance,lng,no_bypass,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,4,1.198824242,1.116666667,1.073573948
+zero_avoidance,lng,no_bypass,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,4,1.948824242,1.866666667,1.044012987
+zero_avoidance,lng,no_bypass,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,4,1.982157575,1.9,1.043240829
+zero_avoidance,lng,no_bypass,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,4,0.9166666667,0.9166666667,1
+zero_avoidance,lng,no_bypass,2Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,4,2.015490909,1.933333333,1.042495298
+zero_avoidance,lng,no_bypass,3Q26,M0,Persistence (M0),cape_good_hope,4,1.416666667,1.416666667,1
+zero_avoidance,lng,no_bypass,3Q26,M0,Persistence (M0),danish_straits,4,1.591666667,1.591666667,1
+zero_avoidance,lng,no_bypass,3Q26,M0,Persistence (M0),dardanelles,4,1.675,1.675,1
+zero_avoidance,lng,no_bypass,3Q26,M0,Persistence (M0),malacca,4,0.7166666667,0.7166666667,1
+zero_avoidance,lng,no_bypass,3Q26,M0,Persistence (M0),suez_sumed,4,1.533333333,1.533333333,1
+zero_avoidance,lng,no_bypass,3Q26,M1,Frozen trade (M1),cape_good_hope,4,0.7548207022,1.416666667,0.5328146133
+zero_avoidance,lng,no_bypass,3Q26,M1,Frozen trade (M1),danish_straits,4,0.9390428013,1.591666667,0.5899745349
+zero_avoidance,lng,no_bypass,3Q26,M1,Frozen trade (M1),dardanelles,4,1.022376135,1.675,0.6103738117
+zero_avoidance,lng,no_bypass,3Q26,M1,Frozen trade (M1),malacca,4,0.9420259357,0.7166666667,1.314454794
+zero_avoidance,lng,no_bypass,3Q26,M1,Frozen trade (M1),suez_sumed,4,0.6645722981,1.533333333,0.4334167161
+zero_avoidance,lng,no_bypass,3Q26,M2,Shared shortage (M2),cape_good_hope,4,0.6862138482,1.416666667,0.4843862458
+zero_avoidance,lng,no_bypass,3Q26,M2,Shared shortage (M2),danish_straits,4,0.8119190111,1.591666667,0.510106185
+zero_avoidance,lng,no_bypass,3Q26,M2,Shared shortage (M2),dardanelles,4,0.8685820535,1.675,0.5185564498
+zero_avoidance,lng,no_bypass,3Q26,M2,Shared shortage (M2),malacca,4,0.6767444692,0.7166666667,0.9442946082
+zero_avoidance,lng,no_bypass,3Q26,M2,Shared shortage (M2),suez_sumed,4,0.6641869892,1.533333333,0.4331654277
+zero_avoidance,lng,no_bypass,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,4,0.998637198,1.416666667,0.7049203751
+zero_avoidance,lng,no_bypass,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,4,1.184498758,1.591666667,0.7441877014
+zero_avoidance,lng,no_bypass,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,4,1.267832091,1.675,0.7569146814
+zero_avoidance,lng,no_bypass,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,4,0.9820892338,0.7166666667,1.37035707
+zero_avoidance,lng,no_bypass,3Q26,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,4,0.8716044176,1.533333333,0.5684376636
+zero_avoidance,lng,no_bypass,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,4,1.382129711,1.416666667,0.9756209724
+zero_avoidance,lng,no_bypass,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,4,1.646457796,1.591666667,1.034423746
+zero_avoidance,lng,no_bypass,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,4,1.729791129,1.675,1.032711122
+zero_avoidance,lng,no_bypass,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,4,1.106951743,0.7166666667,1.544583827
+zero_avoidance,lng,no_bypass,3Q26,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,4,1.287167472,1.533333333,0.8394570469
+zero_avoidance,lng,no_bypass,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,4,1.6104569,1.416666667,1.136793106
+zero_avoidance,lng,no_bypass,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,4,1.790890408,1.591666667,1.125166749
+zero_avoidance,lng,no_bypass,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,4,1.874223742,1.675,1.118939547
+zero_avoidance,lng,no_bypass,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,4,0.9820892338,0.7166666667,1.37035707
+zero_avoidance,lng,no_bypass,3Q26,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,4,1.472568017,1.533333333,0.9603704457
+zero_avoidance,lng,no_bypass,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,4,1.352111441,1.416666667,0.9544316051
+zero_avoidance,lng,no_bypass,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,4,1.527111441,1.591666667,0.9594417427
+zero_avoidance,lng,no_bypass,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,4,1.610444774,1.675,0.9614595665
+zero_avoidance,lng,no_bypass,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,4,0.7166666667,0.7166666667,1
+zero_avoidance,lng,no_bypass,3Q26,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,4,1.468778107,1.533333333,0.9578987656
+zero_avoidance,lng,no_bypass,all,M0,Persistence (M0),cape_good_hope,8,1.266666667,1.266666667,1
+zero_avoidance,lng,no_bypass,all,M0,Persistence (M0),danish_straits,8,1.729166667,1.729166667,1
+zero_avoidance,lng,no_bypass,all,M0,Persistence (M0),dardanelles,8,1.7875,1.7875,1
+zero_avoidance,lng,no_bypass,all,M0,Persistence (M0),malacca,8,0.8166666667,0.8166666667,1
+zero_avoidance,lng,no_bypass,all,M0,Persistence (M0),suez_sumed,8,1.733333333,1.733333333,1
+zero_avoidance,lng,no_bypass,all,M1,Frozen trade (M1),cape_good_hope,8,0.6570670942,1.266666667,0.5187371796
+zero_avoidance,lng,no_bypass,all,M1,Frozen trade (M1),danish_straits,8,1.129140506,1.729166667,0.6529969193
+zero_avoidance,lng,no_bypass,all,M1,Frozen trade (M1),dardanelles,8,1.18747384,1.7875,0.6643210292
+zero_avoidance,lng,no_bypass,all,M1,Frozen trade (M1),malacca,8,1.050610928,0.8166666667,1.286462361
+zero_avoidance,lng,no_bypass,all,M1,Frozen trade (M1),suez_sumed,8,0.9089363237,1.733333333,0.5243863406
+zero_avoidance,lng,no_bypass,all,M2,Shared shortage (M2),cape_good_hope,8,0.5741231881,1.266666667,0.4532551485
+zero_avoidance,lng,no_bypass,all,M2,Shared shortage (M2),danish_straits,8,0.9874884109,1.729166667,0.5710776352
+zero_avoidance,lng,no_bypass,all,M2,Shared shortage (M2),dardanelles,8,1.018135457,1.7875,0.5695862695
+zero_avoidance,lng,no_bypass,all,M2,Shared shortage (M2),malacca,8,0.7704935749,0.8166666667,0.9434615203
+zero_avoidance,lng,no_bypass,all,M2,Shared shortage (M2),suez_sumed,8,0.9056187753,1.733333333,0.5224723704
+zero_avoidance,lng,no_bypass,all,M3_theta0,"Least-distance reallocation (M3), theta=0",cape_good_hope,8,0.848637198,1.266666667,0.6699767353
+zero_avoidance,lng,no_bypass,all,M3_theta0,"Least-distance reallocation (M3), theta=0",danish_straits,8,1.321998758,1.729166667,0.7645294022
+zero_avoidance,lng,no_bypass,all,M3_theta0,"Least-distance reallocation (M3), theta=0",dardanelles,8,1.380332091,1.7875,0.7722137574
+zero_avoidance,lng,no_bypass,all,M3_theta0,"Least-distance reallocation (M3), theta=0",malacca,8,1.082089234,0.8166666667,1.325007225
+zero_avoidance,lng,no_bypass,all,M3_theta0,"Least-distance reallocation (M3), theta=0",suez_sumed,8,1.071604418,1.733333333,0.6182333178
+zero_avoidance,lng,no_bypass,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",cape_good_hope,8,1.232129711,1.266666667,0.9727339823
+zero_avoidance,lng,no_bypass,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",danish_straits,8,1.783957796,1.729166667,1.031686436
+zero_avoidance,lng,no_bypass,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",dardanelles,8,1.842291129,1.7875,1.03065238
+zero_avoidance,lng,no_bypass,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",malacca,8,1.206951743,0.8166666667,1.477900093
+zero_avoidance,lng,no_bypass,all,M3_theta025,"Least-distance reallocation (M3), theta=0.25",suez_sumed,8,1.487167472,1.733333333,0.8579812338
+zero_avoidance,lng,no_bypass,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",cape_good_hope,8,1.486508831,1.266666667,1.173559604
+zero_avoidance,lng,no_bypass,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",danish_straits,8,1.95444234,1.729166667,1.130279907
+zero_avoidance,lng,no_bypass,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",dardanelles,8,2.012775673,1.7875,1.126028349
+zero_avoidance,lng,no_bypass,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",malacca,8,1.074240461,0.8166666667,1.315396483
+zero_avoidance,lng,no_bypass,all,M3_theta050,"Least-distance reallocation (M3), theta=0.5",suez_sumed,8,1.706468721,1.733333333,0.984501185
+zero_avoidance,lng,no_bypass,all,M3_theta100,"Least-distance reallocation (M3), theta=1",cape_good_hope,8,1.275467841,1.266666667,1.006948296
+zero_avoidance,lng,no_bypass,all,M3_theta100,"Least-distance reallocation (M3), theta=1",danish_straits,8,1.737967841,1.729166667,1.005089836
+zero_avoidance,lng,no_bypass,all,M3_theta100,"Least-distance reallocation (M3), theta=1",dardanelles,8,1.796301175,1.7875,1.004923734
+zero_avoidance,lng,no_bypass,all,M3_theta100,"Least-distance reallocation (M3), theta=1",malacca,8,0.8166666667,0.8166666667,1
+zero_avoidance,lng,no_bypass,all,M3_theta100,"Least-distance reallocation (M3), theta=1",suez_sumed,8,1.742134508,1.733333333,1.005077601

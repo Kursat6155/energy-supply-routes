@@ -1,0 +1,67 @@
+{
+  "avoidance_regimes": [
+    "calibrated",
+    "zero_avoidance"
+  ],
+  "bypass_case_basis": {
+    "2.6": "EIA, June 2025 (pre-crisis input)",
+    "4.7": "EIA page updated 3 March 2026 (after-the-fact information)"
+  },
+  "bypass_cases_mbd_crude": {
+    "2.6": 2.6,
+    "4.7": 4.7
+  },
+  "bypass_note": "No LNG bypass exists. UAE spare = max(0, 1.8 - 2024 Fujairah crude loading); rest Saudi.",
+  "calibrated_shares": {
+    "crude": {
+      "avoidance_share": 0.871462698674726,
+      "default_bab_mt": 212.09342249467548,
+      "default_panama_mt": 0.0,
+      "eligible_bab_mt": 88.67573705337543,
+      "eligible_panama_mt": 0.0,
+      "panama_share": 0.0
+    },
+    "lng": {
+      "avoidance_share": 1.0,
+      "default_bab_mt": 15.09781123458707,
+      "default_panama_mt": 24.58040993600263,
+      "eligible_bab_mt": 15.09781123458707,
+      "eligible_panama_mt": 24.58040993600263,
+      "panama_share": 0.9069380858189217
+    }
+  },
+  "days_basis": 2024,
+  "dead_bands_native": {
+    "crude": 0.2,
+    "lng": 0.3
+  },
+  "fuel_mix": "Hormuz excluded from MAE/ratios/sign hits because the residual is an input.",
+  "hormuz_residual_native": {
+    "2Q26": {
+      "crude": 3.8,
+      "lng": 0.8
+    },
+    "3Q26": {
+      "crude": 7.3,
+      "lng": 1.4
+    }
+  },
+  "ipf_floor_mt": 1e-08,
+  "native_conversion": {
+    "crude_bbl_per_tonne": 7.33,
+    "lng_bcf_per_mt": 48.0
+  },
+  "retrospective_warning": "Conditional retrospective test: the 2026 EIA numbers were known when the models were written. Residual Hormuz flows are observed 2026 inputs; the 2.6 mb/d bypass is from EIA June 2025 (pre-crisis), while the 4.7 mb/d bypass is from the EIA page updated 3 March 2026, after the disruption began. This is not a blind forecast.",
+  "scored_chokepoints": [
+    "malacca",
+    "suez_sumed",
+    "bab_el_mandeb",
+    "danish_straits",
+    "dardanelles",
+    "cape_good_hope"
+  ],
+  "shortage_penalty": 1000000000.0,
+  "test_question": "Given how much crude and LNG still passes Hormuz and two bypass cases, where do the remaining flows go?",
+  "uae_fujairah_pipeline_capacity_mbd": 1.8,
+  "year_basis": 2024
+}

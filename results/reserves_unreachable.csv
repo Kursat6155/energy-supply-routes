@@ -1,0 +1,181 @@
+objective,p,hubs,scenario,unreachable_mt_per_yr,share_of_imports
+median_normal,1,Singapore,none,0.0000,0.0000
+median_normal,1,Singapore,hormuz,0.0000,0.0000
+median_normal,1,Singapore,malacca,0.0000,0.0000
+median_normal,1,Singapore,malacca_sunda_lombok,0.0000,0.0000
+median_normal,1,Singapore,suez_bab,0.0000,0.0000
+median_normal,1,Singapore,hormuz_suez_bab,0.0000,0.0000
+median_normal,1,Singapore,bosporus_dardanelles,14.2333,0.0073
+median_normal,1,Singapore,danish,46.7499,0.0238
+median_normal,1,Singapore,panama,0.0000,0.0000
+median_normal,2,Le Havre; Ningbo,none,0.0000,0.0000
+median_normal,2,Le Havre; Ningbo,hormuz,0.0000,0.0000
+median_normal,2,Le Havre; Ningbo,malacca,0.0000,0.0000
+median_normal,2,Le Havre; Ningbo,malacca_sunda_lombok,0.0000,0.0000
+median_normal,2,Le Havre; Ningbo,suez_bab,0.0000,0.0000
+median_normal,2,Le Havre; Ningbo,hormuz_suez_bab,0.0000,0.0000
+median_normal,2,Le Havre; Ningbo,bosporus_dardanelles,14.2333,0.0073
+median_normal,2,Le Havre; Ningbo,danish,46.7499,0.0238
+median_normal,2,Le Havre; Ningbo,panama,0.0000,0.0000
+median_normal,3,Jamnagar; Le Havre; Ningbo,none,0.0000,0.0000
+median_normal,3,Jamnagar; Le Havre; Ningbo,hormuz,0.0000,0.0000
+median_normal,3,Jamnagar; Le Havre; Ningbo,malacca,0.0000,0.0000
+median_normal,3,Jamnagar; Le Havre; Ningbo,malacca_sunda_lombok,0.0000,0.0000
+median_normal,3,Jamnagar; Le Havre; Ningbo,suez_bab,0.0000,0.0000
+median_normal,3,Jamnagar; Le Havre; Ningbo,hormuz_suez_bab,0.0000,0.0000
+median_normal,3,Jamnagar; Le Havre; Ningbo,bosporus_dardanelles,14.2333,0.0073
+median_normal,3,Jamnagar; Le Havre; Ningbo,danish,46.7499,0.0238
+median_normal,3,Jamnagar; Le Havre; Ningbo,panama,0.0000,0.0000
+median_normal,4,Houston; Jamnagar; Le Havre; Ningbo,none,0.0000,0.0000
+median_normal,4,Houston; Jamnagar; Le Havre; Ningbo,hormuz,0.0000,0.0000
+median_normal,4,Houston; Jamnagar; Le Havre; Ningbo,malacca,0.0000,0.0000
+median_normal,4,Houston; Jamnagar; Le Havre; Ningbo,malacca_sunda_lombok,0.0000,0.0000
+median_normal,4,Houston; Jamnagar; Le Havre; Ningbo,suez_bab,0.0000,0.0000
+median_normal,4,Houston; Jamnagar; Le Havre; Ningbo,hormuz_suez_bab,0.0000,0.0000
+median_normal,4,Houston; Jamnagar; Le Havre; Ningbo,bosporus_dardanelles,14.2333,0.0073
+median_normal,4,Houston; Jamnagar; Le Havre; Ningbo,danish,46.7499,0.0238
+median_normal,4,Houston; Jamnagar; Le Havre; Ningbo,panama,0.0000,0.0000
+median_normal,5,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam,none,0.0000,0.0000
+median_normal,5,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam,hormuz,0.0000,0.0000
+median_normal,5,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam,malacca,0.0000,0.0000
+median_normal,5,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam,malacca_sunda_lombok,0.0000,0.0000
+median_normal,5,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam,suez_bab,0.0000,0.0000
+median_normal,5,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam,hormuz_suez_bab,0.0000,0.0000
+median_normal,5,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam,bosporus_dardanelles,14.2333,0.0073
+median_normal,5,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam,danish,46.7499,0.0238
+median_normal,5,Houston; Jamnagar; Los Angeles; Ningbo; Rotterdam,panama,0.0000,0.0000
+median_average,1,Singapore,none,0.0000,0.0000
+median_average,1,Singapore,hormuz,0.0000,0.0000
+median_average,1,Singapore,malacca,0.0000,0.0000
+median_average,1,Singapore,malacca_sunda_lombok,0.0000,0.0000
+median_average,1,Singapore,suez_bab,0.0000,0.0000
+median_average,1,Singapore,hormuz_suez_bab,0.0000,0.0000
+median_average,1,Singapore,bosporus_dardanelles,14.2333,0.0073
+median_average,1,Singapore,danish,46.7499,0.0238
+median_average,1,Singapore,panama,0.0000,0.0000
+median_average,2,Le Havre; Ningbo,none,0.0000,0.0000
+median_average,2,Le Havre; Ningbo,hormuz,0.0000,0.0000
+median_average,2,Le Havre; Ningbo,malacca,0.0000,0.0000
+median_average,2,Le Havre; Ningbo,malacca_sunda_lombok,0.0000,0.0000
+median_average,2,Le Havre; Ningbo,suez_bab,0.0000,0.0000
+median_average,2,Le Havre; Ningbo,hormuz_suez_bab,0.0000,0.0000
+median_average,2,Le Havre; Ningbo,bosporus_dardanelles,14.2333,0.0073
+median_average,2,Le Havre; Ningbo,danish,46.7499,0.0238
+median_average,2,Le Havre; Ningbo,panama,0.0000,0.0000
+median_average,3,Jamnagar; Le Havre; Ningbo,none,0.0000,0.0000
+median_average,3,Jamnagar; Le Havre; Ningbo,hormuz,0.0000,0.0000
+median_average,3,Jamnagar; Le Havre; Ningbo,malacca,0.0000,0.0000
+median_average,3,Jamnagar; Le Havre; Ningbo,malacca_sunda_lombok,0.0000,0.0000
+median_average,3,Jamnagar; Le Havre; Ningbo,suez_bab,0.0000,0.0000
+median_average,3,Jamnagar; Le Havre; Ningbo,hormuz_suez_bab,0.0000,0.0000
+median_average,3,Jamnagar; Le Havre; Ningbo,bosporus_dardanelles,14.2333,0.0073
+median_average,3,Jamnagar; Le Havre; Ningbo,danish,46.7499,0.0238
+median_average,3,Jamnagar; Le Havre; Ningbo,panama,0.0000,0.0000
+median_average,4,Houston; Jamnagar; Le Havre; Ningbo,none,0.0000,0.0000
+median_average,4,Houston; Jamnagar; Le Havre; Ningbo,hormuz,0.0000,0.0000
+median_average,4,Houston; Jamnagar; Le Havre; Ningbo,malacca,0.0000,0.0000
+median_average,4,Houston; Jamnagar; Le Havre; Ningbo,malacca_sunda_lombok,0.0000,0.0000
+median_average,4,Houston; Jamnagar; Le Havre; Ningbo,suez_bab,0.0000,0.0000
+median_average,4,Houston; Jamnagar; Le Havre; Ningbo,hormuz_suez_bab,0.0000,0.0000
+median_average,4,Houston; Jamnagar; Le Havre; Ningbo,bosporus_dardanelles,14.2333,0.0073
+median_average,4,Houston; Jamnagar; Le Havre; Ningbo,danish,46.7499,0.0238
+median_average,4,Houston; Jamnagar; Le Havre; Ningbo,panama,0.0000,0.0000
+median_average,5,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo,none,0.0000,0.0000
+median_average,5,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo,hormuz,0.0000,0.0000
+median_average,5,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo,malacca,0.0000,0.0000
+median_average,5,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo,malacca_sunda_lombok,0.0000,0.0000
+median_average,5,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo,suez_bab,0.0000,0.0000
+median_average,5,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo,hormuz_suez_bab,0.0000,0.0000
+median_average,5,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo,bosporus_dardanelles,14.2333,0.0073
+median_average,5,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo,danish,46.7499,0.0238
+median_average,5,Houston; Jamnagar; Le Havre; Los Angeles; Ningbo,panama,0.0000,0.0000
+median_worst,1,Kwinana,none,0.0000,0.0000
+median_worst,1,Kwinana,hormuz,0.0000,0.0000
+median_worst,1,Kwinana,malacca,0.0000,0.0000
+median_worst,1,Kwinana,malacca_sunda_lombok,0.0000,0.0000
+median_worst,1,Kwinana,suez_bab,0.0000,0.0000
+median_worst,1,Kwinana,hormuz_suez_bab,0.0000,0.0000
+median_worst,1,Kwinana,bosporus_dardanelles,14.2333,0.0073
+median_worst,1,Kwinana,danish,46.7499,0.0238
+median_worst,1,Kwinana,panama,0.0000,0.0000
+median_worst,2,Le Havre; Ningbo,none,0.0000,0.0000
+median_worst,2,Le Havre; Ningbo,hormuz,0.0000,0.0000
+median_worst,2,Le Havre; Ningbo,malacca,0.0000,0.0000
+median_worst,2,Le Havre; Ningbo,malacca_sunda_lombok,0.0000,0.0000
+median_worst,2,Le Havre; Ningbo,suez_bab,0.0000,0.0000
+median_worst,2,Le Havre; Ningbo,hormuz_suez_bab,0.0000,0.0000
+median_worst,2,Le Havre; Ningbo,bosporus_dardanelles,14.2333,0.0073
+median_worst,2,Le Havre; Ningbo,danish,46.7499,0.0238
+median_worst,2,Le Havre; Ningbo,panama,0.0000,0.0000
+median_worst,3,Jamnagar; Le Havre; Ningbo,none,0.0000,0.0000
+median_worst,3,Jamnagar; Le Havre; Ningbo,hormuz,0.0000,0.0000
+median_worst,3,Jamnagar; Le Havre; Ningbo,malacca,0.0000,0.0000
+median_worst,3,Jamnagar; Le Havre; Ningbo,malacca_sunda_lombok,0.0000,0.0000
+median_worst,3,Jamnagar; Le Havre; Ningbo,suez_bab,0.0000,0.0000
+median_worst,3,Jamnagar; Le Havre; Ningbo,hormuz_suez_bab,0.0000,0.0000
+median_worst,3,Jamnagar; Le Havre; Ningbo,bosporus_dardanelles,14.2333,0.0073
+median_worst,3,Jamnagar; Le Havre; Ningbo,danish,46.7499,0.0238
+median_worst,3,Jamnagar; Le Havre; Ningbo,panama,0.0000,0.0000
+median_worst,4,Gdansk; Jamnagar; Le Havre; Ningbo,none,0.0000,0.0000
+median_worst,4,Gdansk; Jamnagar; Le Havre; Ningbo,hormuz,0.0000,0.0000
+median_worst,4,Gdansk; Jamnagar; Le Havre; Ningbo,malacca,0.0000,0.0000
+median_worst,4,Gdansk; Jamnagar; Le Havre; Ningbo,malacca_sunda_lombok,0.0000,0.0000
+median_worst,4,Gdansk; Jamnagar; Le Havre; Ningbo,suez_bab,0.0000,0.0000
+median_worst,4,Gdansk; Jamnagar; Le Havre; Ningbo,hormuz_suez_bab,0.0000,0.0000
+median_worst,4,Gdansk; Jamnagar; Le Havre; Ningbo,bosporus_dardanelles,14.2333,0.0073
+median_worst,4,Gdansk; Jamnagar; Le Havre; Ningbo,danish,0.0000,0.0000
+median_worst,4,Gdansk; Jamnagar; Le Havre; Ningbo,panama,0.0000,0.0000
+median_worst,5,Gdansk; Houston; Jamnagar; Le Havre; Ningbo,none,0.0000,0.0000
+median_worst,5,Gdansk; Houston; Jamnagar; Le Havre; Ningbo,hormuz,0.0000,0.0000
+median_worst,5,Gdansk; Houston; Jamnagar; Le Havre; Ningbo,malacca,0.0000,0.0000
+median_worst,5,Gdansk; Houston; Jamnagar; Le Havre; Ningbo,malacca_sunda_lombok,0.0000,0.0000
+median_worst,5,Gdansk; Houston; Jamnagar; Le Havre; Ningbo,suez_bab,0.0000,0.0000
+median_worst,5,Gdansk; Houston; Jamnagar; Le Havre; Ningbo,hormuz_suez_bab,0.0000,0.0000
+median_worst,5,Gdansk; Houston; Jamnagar; Le Havre; Ningbo,bosporus_dardanelles,14.2333,0.0073
+median_worst,5,Gdansk; Houston; Jamnagar; Le Havre; Ningbo,danish,0.0000,0.0000
+median_worst,5,Gdansk; Houston; Jamnagar; Le Havre; Ningbo,panama,0.0000,0.0000
+center_normal,1,Singapore,none,0.0000,0.0000
+center_normal,1,Singapore,hormuz,0.0000,0.0000
+center_normal,1,Singapore,malacca,0.0000,0.0000
+center_normal,1,Singapore,malacca_sunda_lombok,0.0000,0.0000
+center_normal,1,Singapore,suez_bab,0.0000,0.0000
+center_normal,1,Singapore,hormuz_suez_bab,0.0000,0.0000
+center_normal,1,Singapore,bosporus_dardanelles,14.2333,0.0073
+center_normal,1,Singapore,danish,46.7499,0.0238
+center_normal,1,Singapore,panama,0.0000,0.0000
+center_normal,2,Singapore; Ust-Luga,none,0.0000,0.0000
+center_normal,2,Singapore; Ust-Luga,hormuz,0.0000,0.0000
+center_normal,2,Singapore; Ust-Luga,malacca,0.0000,0.0000
+center_normal,2,Singapore; Ust-Luga,malacca_sunda_lombok,0.0000,0.0000
+center_normal,2,Singapore; Ust-Luga,suez_bab,0.0000,0.0000
+center_normal,2,Singapore; Ust-Luga,hormuz_suez_bab,0.0000,0.0000
+center_normal,2,Singapore; Ust-Luga,bosporus_dardanelles,14.2333,0.0073
+center_normal,2,Singapore; Ust-Luga,danish,0.0000,0.0000
+center_normal,2,Singapore; Ust-Luga,panama,0.0000,0.0000
+center_normal,3,Kaohsiung; New York; Sohar,none,0.0000,0.0000
+center_normal,3,Kaohsiung; New York; Sohar,hormuz,0.0000,0.0000
+center_normal,3,Kaohsiung; New York; Sohar,malacca,0.0000,0.0000
+center_normal,3,Kaohsiung; New York; Sohar,malacca_sunda_lombok,0.0000,0.0000
+center_normal,3,Kaohsiung; New York; Sohar,suez_bab,0.0000,0.0000
+center_normal,3,Kaohsiung; New York; Sohar,hormuz_suez_bab,0.0000,0.0000
+center_normal,3,Kaohsiung; New York; Sohar,bosporus_dardanelles,14.2333,0.0073
+center_normal,3,Kaohsiung; New York; Sohar,danish,46.7499,0.0238
+center_normal,3,Kaohsiung; New York; Sohar,panama,0.0000,0.0000
+center_normal,4,Arzew; New York; Sohar; Ulsan,none,0.0000,0.0000
+center_normal,4,Arzew; New York; Sohar; Ulsan,hormuz,0.0000,0.0000
+center_normal,4,Arzew; New York; Sohar; Ulsan,malacca,0.0000,0.0000
+center_normal,4,Arzew; New York; Sohar; Ulsan,malacca_sunda_lombok,0.0000,0.0000
+center_normal,4,Arzew; New York; Sohar; Ulsan,suez_bab,0.0000,0.0000
+center_normal,4,Arzew; New York; Sohar; Ulsan,hormuz_suez_bab,0.0000,0.0000
+center_normal,4,Arzew; New York; Sohar; Ulsan,bosporus_dardanelles,14.2333,0.0073
+center_normal,4,Arzew; New York; Sohar; Ulsan,danish,46.7499,0.0238
+center_normal,4,Arzew; New York; Sohar; Ulsan,panama,0.0000,0.0000
+center_normal,5,Arzew; Jamnagar; New York; Santos; Ulsan,none,0.0000,0.0000
+center_normal,5,Arzew; Jamnagar; New York; Santos; Ulsan,hormuz,0.0000,0.0000
+center_normal,5,Arzew; Jamnagar; New York; Santos; Ulsan,malacca,0.0000,0.0000
+center_normal,5,Arzew; Jamnagar; New York; Santos; Ulsan,malacca_sunda_lombok,0.0000,0.0000
+center_normal,5,Arzew; Jamnagar; New York; Santos; Ulsan,suez_bab,0.0000,0.0000
+center_normal,5,Arzew; Jamnagar; New York; Santos; Ulsan,hormuz_suez_bab,0.0000,0.0000
+center_normal,5,Arzew; Jamnagar; New York; Santos; Ulsan,bosporus_dardanelles,14.2333,0.0073
+center_normal,5,Arzew; Jamnagar; New York; Santos; Ulsan,danish,46.7499,0.0238
+center_normal,5,Arzew; Jamnagar; New York; Santos; Ulsan,panama,0.0000,0.0000

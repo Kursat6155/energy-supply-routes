@@ -1,0 +1,6 @@
+method,cost,dual_bound,gap_to_bound_pct,evaluations,time_s,solver_status,solver_mip_gap,time_limit_s
+milp_time_limited,9629514.522,9543999.776,0.8960,,4.132,1,0.00888048,4.0
+greedy,9991297.097,9543999.776,4.6867,297,0.0005,,,
+greedy_swap,9617929.196,9543999.776,0.7746,1461,0.0028,,,
+tabu,9617929.196,9543999.776,0.7746,2911,0.0060,,,
+genetic,9970293.271,9543999.776,4.4666,898,0.0160,,,
