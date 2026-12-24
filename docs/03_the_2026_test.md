@@ -45,8 +45,7 @@ $$
 = L_{M,p,c,q}^{\mathrm{disrupted}} - L_{M,p,c,q}^{\mathrm{2024\ baseline}},
 \qquad
 \Delta^{\mathrm{EIA}}_{p,c,q}
-= \mathrm{EIA}_{p,c,q}
-- \frac{1}{n}\sum_{r\in\{2Q25,3Q25,4Q25\}}\mathrm{EIA}_{p,c,r}.
+= \mathrm{EIA}_{p,c,q} - \frac{1}{n}\sum_{r\in\lbrace 2Q25,3Q25,4Q25\rbrace }\mathrm{EIA}_{p,c,r}.
 $$
 
 EIA blanks are missing, never zero; for example Bab el-Mandeb LNG is blank in 2Q25, 3Q25, 2Q26 and 3Q26, so it contributes no scored observations. The scored chokepoints are Malacca, Suez (EIA "suez_sumed"), Bab el-Mandeb, Danish Straits, Dardanelles and Cape of Good Hope. Hormuz is reported for diagnosis only and is excluded from MAE, ratios and sign hits.

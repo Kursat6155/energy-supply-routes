@@ -39,7 +39,7 @@ and the observed EIA change is
 
 $$
 \Delta^{\mathrm{EIA}}_{p,c,q}
-= \mathrm{EIA}_{p,c,q} - \frac{1}{n}\sum_{r\in\{2Q25,3Q25,4Q25\}}
+= \mathrm{EIA}_{p,c,q} - \frac{1}{n}\sum_{r\in\lbrace 2Q25,3Q25,4Q25\rbrace }
 \mathrm{EIA}_{p,c,r},
 $$
 
@@ -179,7 +179,7 @@ flow at $p$. With residual Hormuz flow $R$ in mass units and bypass
 $b_{e,p}$ (zero except Yanbu/Fujairah for crude):
 
 $$
-r_e = R\,\frac{H_e}{\sum_{e'} H_{e'}},
+r_e = R\thinspace \frac{H_e}{\sum_{e'} H_{e'}},
 \qquad
 S'_{e,p} = N_{e,p} + H_{e,p}\frac{r_e}{H_e} + b_{e,p}.
 $$
@@ -190,9 +190,9 @@ Each Gulf exporter's remaining total $V'_e=\sum_p S'_{e,p}$ is spread over
 its 2024 customers pro rata:
 
 $$
-q'_{e,i}=q_{e,i}\,\frac{V'_e}{V_e},
+q'_{e,i}=q_{e,i}\thinspace \frac{V'_e}{V_e},
 \qquad
-q'_{e,p,i}=S'_{e,p}\,\frac{q_{e,i}}{V_e}.
+q'_{e,p,i}=S'_{e,p}\thinspace \frac{q_{e,i}}{V_e}.
 $$
 
 Non-Gulf exporters keep their 2024 flows exactly. Each resulting flow is
@@ -268,7 +268,7 @@ x_{ij}\ge (1-\theta)b_{ij}
 $$
 
 for baseline cells whose loading row does not use Hormuz. The reported band is
-$\theta\in\{0,0.25,0.5,1\}$; $\theta$ is not fitted. M3's own 2024 baseline is
+$\theta\in\lbrace 0,0.25,0.5,1\rbrace$; $\theta$ is not fitted. M3's own 2024 baseline is
 the same LP with 2024 supplies and demands and all baseline cells bounded by
 $(1-\theta)b_{ij}$; at $\theta=0$ it reproduces the 2024 baseline exactly.
 The worked LP above shows the same cost minimisation and lower-bound logic.

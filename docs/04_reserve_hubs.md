@@ -15,13 +15,13 @@ example below, then read the formal definitions and the real 2024 results.
 Put five ports A, B, C, D and E on a line at positions 0, 2, 5, 9 and 10 km,
 with crude import weights 4, 3, 2, 1 and 2 Mt/yr. The distance table is
 $d(i,j)=|x_i-x_j|$. Choose $p=2$ hubs under the normal-route p-median
-objective. For a pair $\{u,v\}$ the cost is
+objective. For a pair $\lbrace u,v\rbrace$ the cost is
 
 $$
-F(\{u,v\}) = \sum_{j} w_j \min(d(u,j), d(v,j)).
+F(\lbrace u,v\rbrace ) = \sum_{j} w_j \min(d(u,j), d(v,j)).
 $$
 
-For the best pair $\{B,E\}$: A pays $4\min(2,10)=8$, B pays 0, C pays
+For the best pair $\lbrace B,E\rbrace$: A pays $4\min(2,10)=8$, B pays 0, C pays
 $2\min(3,5)=6$, D pays $1\min(7,1)=1$, and E pays 0; total $15$ Mt km/yr.
 Checking all ten pairs by hand gives the table below.
 
@@ -88,7 +88,7 @@ the penalty is reported below.
 
 ## Method for the real instance
 
-Let $S$ be a set of $p$ hubs, $s\in\{1,\dots,9\}$ a scenario, $i$ a hub, $j$ a
+Let $S$ be a set of $p$ hubs, $s\in\lbrace 1,\dots,9\rbrace$ a scenario, $i$ a hub, $j$ a
 customer, $w_j$ its import weight (Mt/yr), and $\tilde d_s(i,j)$ the crude-rule
 sea distance with unreachable pairs set to 40,000 km. The scenario cost is
 
@@ -116,7 +116,7 @@ $$
 \min \sum_s \sum_{i,j} c_{s,i,j} y_{s,i,j} \quad\text{or}\quad \min t,
 $$
 subject to
-$\sum_i y_{s,i,j}=1$, $\;y_{s,i,j}\le x_i$, $\;\sum_i x_i=p$, and for the
+$\sum_i y_{s,i,j}=1$, $\thickspace y_{s,i,j}\le x_i$, $\thickspace \sum_i x_i=p$, and for the
 worst scenario $\sum_{i,j} c_{s,i,j} y_{s,i,j}\le t$ for every $s$, where
 $c_{s,i,j}=w_j\tilde d_s(i,j)$ and the average case divides the objective by
 9. For the import-weighted p-center on normal routes, the optimum is one of the

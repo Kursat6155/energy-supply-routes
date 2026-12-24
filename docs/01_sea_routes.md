@@ -47,8 +47,7 @@ For two points $(\phi_1,\lambda_1)$ and $(\phi_2,\lambda_2)$ in radians, with
 longitude difference $\Delta\lambda$ wrapped to $[-\pi,\pi]$,
 
 $$
-a = \sin^2\frac{\Delta\phi}{2}
-    + \cos\phi_1\cos\phi_2\sin^2\frac{\Delta\lambda}{2},
+a = \sin^2\frac{\Delta\phi}{2} + \cos\phi_1\cos\phi_2\sin^2\frac{\Delta\lambda}{2},
 \qquad
 d = 2R\arcsin(\min(1,\sqrt{a})),
 $$
@@ -304,15 +303,15 @@ $q_f$ (Mt/yr) and a routing assignment. Overland flows have no sea route. For
 a seaborne flow,
 
 $$
-R(f) = \{\text{chokepoints on the shortest sea path}\},
+R(f) = \lbrace \text{chokepoints on the shortest sea path}\rbrace ,
 $$
 
 and the default chokepoint load is
 
 $$
-L_c^{(0)} = \sum_{f:\, c\in R(f)} q_f,
+L_c^{(0)} = \sum_{f:\thinspace  c\in R(f)} q_f,
 \qquad
-L_c^{\mathrm{native}} = \mathrm{to\_native}(L_c).
+L_c^{\mathrm{native}} = \mathrm{toNative}(L_c).
 $$
 
 The primary table uses the `malaysia` origin case for the unattributed

@@ -61,7 +61,7 @@ $$
 For each product-year, define the unit value of row $r$ as
 
 $$
-u_r = \frac{1000\,v_r}{q_r},
+u_r = \frac{1000\thinspace v_r}{q_r},
 $$
 
 where $v_r$ is the BACI value in thousand USD and $q_r$ is the quantity in
