@@ -96,18 +96,18 @@ Start with the basics and data, then the routing and disruption methods, then
 the results and the reserve-hub problem. Every page teaches from a plain
 worked example to the advanced method on real data.
 
-1. `docs/00_basics.md` - chokepoint flows, units and a worked conversion.
-2. `docs/data.md` - sources, quantity cleaning, LNG exclusions and overland
+1. [docs/00_basics.md](docs/00_basics.md) - chokepoint flows, units and a worked conversion.
+2. [docs/data.md](docs/data.md) - sources, quantity cleaning, LNG exclusions and overland
    assumptions.
-3. `docs/01_sea_routes.md` - grid, Dijkstra from scratch, distance validation
+3. [docs/01_sea_routes.md](docs/01_sea_routes.md) - grid, Dijkstra from scratch, distance validation
    and the 2022-2024 baseline.
-4. `docs/02_disruption_models.md` - worked M1/M2/M3 examples, models, inputs
+4. [docs/02_disruption_models.md](docs/02_disruption_models.md) - worked M1/M2/M3 examples, models, inputs
    and scenario closures.
-5. `docs/03_the_2026_test.md` - one-page summary, conditional 2026 results,
+5. [docs/03_the_2026_test.md](docs/03_the_2026_test.md) - one-page summary, conditional 2026 results,
    exposure and limitations.
-6. `docs/04_reserve_hubs.md` - five-node example, MILP, heuristics and hub
+6. [docs/04_reserve_hubs.md](docs/04_reserve_hubs.md) - five-node example, MILP, heuristics and hub
    results.
-7. `docs/api.md` - stable public API reference.
+7. [docs/api.md](docs/api.md) - stable public API reference.
 
 Prerequisites: basic Python and secondary-school algebra for the beginner
 pages; familiarity with matrices and linear programming for `02` and `04`.

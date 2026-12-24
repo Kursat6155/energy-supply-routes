@@ -77,10 +77,10 @@ Take a $2\times2$ matrix starting from all ones, row targets $(3,1)$ and
 column targets $(2,2)$.
 
 1. Row scale: multiply row 1 by $3/2$ and row 2 by $1/2$:
-   $\begin{pmatrix}1.5&1.5\\0.5&0.5\end{pmatrix}$.
+   row 1 $(1.5, 1.5)$ and row 2 $(0.5, 0.5)$.
 2. Column scale: both columns already sum to 2, so the matrix is unchanged.
 3. Row and column sums equal the targets, so the result is
-   $\begin{pmatrix}1.5&1.5\\0.5&0.5\end{pmatrix}$.
+   row 1 $(1.5, 1.5)$ and row 2 $(0.5, 0.5)$.
 
 The test `test_ipf_small_hand_example_and_mass_balance` checks this matrix.
 
@@ -356,7 +356,7 @@ the heat map uses separate crude and LNG panels instead.
    and 9 to Y, so X receives 28 and Y receives 12 (total 40).
 2. Row scaling multiplies the all-ones row by $4/2=2$ and $2/2=1$, giving
    row 1 $(2,2)$ and row 2 $(1,1)$; both columns already sum to 3, so the
-   result is $\begin{pmatrix}2&2\\1&1\end{pmatrix}$.
+   result is unchanged.
 3. With B-to-Y cost 10, the original assignment costs $10\times1+10\times10=110$,
    while the crossed assignment A-to-Y and B-to-X costs $10\times5+10\times4=90$,
    so the crossed assignment is optimal at 90.
