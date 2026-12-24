@@ -181,24 +181,24 @@ $b_{e,p}$ (zero except Yanbu/Fujairah for crude):
 $$
 r_e = R\thinspace \frac{H_e}{\sum_{e'} H_{e'}},
 \qquad
-S'_{e,p} = N_{e,p} + H_{e,p}\frac{r_e}{H_e} + b_{e,p}.
+S_{e,p}' = N_{e,p} + H_{e,p}\frac{r_e}{H_e} + b_{e,p}.
 $$
 
 Bypass use is capped by the exporter's lost Hormuz export
 $\max(0,H_e-r_e)$, so the model cannot create supply beyond 2024 exports.
-Each Gulf exporter's remaining total $V'_e=\sum_p S'_{e,p}$ is spread over
+Each Gulf exporter's remaining total $V_e'=\sum_p S_{e,p}'$ is spread over
 its 2024 customers pro rata:
 
 $$
-q'_{e,i}=q_{e,i}\thinspace \frac{V'_e}{V_e},
+q_{e,i}'=q_{e,i}\thinspace \frac{V_e'}{V_e},
 \qquad
-q'_{e,p,i}=S'_{e,p}\thinspace \frac{q_{e,i}}{V_e}.
+q_{e,p,i}'=S_{e,p}'\thinspace \frac{q_{e,i}}{V_e}.
 $$
 
 Non-Gulf exporters keep their 2024 flows exactly. Each resulting flow is
 routed on the shortest available sea path, including the calibrated avoidance
-and Panama splits. Lost supply is $\sum_e (V_e - V'_e)$ and total shipped mass
-equals $V_{\mathrm{base}}-\mathrm{lost}$; nobody finds a replacement supplier.
+and Panama splits. Lost supply is $\sum_e (V_e - V_e')$ and total shipped mass
+equals the 2024 total minus the lost supply; nobody finds a replacement supplier.
 The worked example above shows the same pro-rata rule on four small flows.
 
 ## Shared shortage (M2): iterative proportional fitting

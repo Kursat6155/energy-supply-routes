@@ -115,8 +115,9 @@ assigns customer $j$ in scenario $s$ to open hub $i$:
 $$
 \min \sum_s \sum_{i,j} c_{s,i,j} y_{s,i,j} \quad\text{or}\quad \min t,
 $$
+
 subject to
-$\sum_i y_{s,i,j}=1$, $\thickspace y_{s,i,j}\le x_i$, $\thickspace \sum_i x_i=p$, and for the
+$\sum_i y_{s,i,j}=1$, $y_{s,i,j}\le x_i$, $\sum_i x_i=p$, and for the
 worst scenario $\sum_{i,j} c_{s,i,j} y_{s,i,j}\le t$ for every $s$, where
 $c_{s,i,j}=w_j\tilde d_s(i,j)$ and the average case divides the objective by
 9. For the import-weighted p-center on normal routes, the optimum is one of the
