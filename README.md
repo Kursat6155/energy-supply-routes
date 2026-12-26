@@ -250,6 +250,14 @@ energy-supply-routes/
 └── setup.py                   # packages raw data and runtime caches
 ```
 
+## Related projects
+
+- [strategic-program-planner](https://github.com/Kursat6155/strategic-program-planner): critical path, limited teams and Monte Carlo risk for programme schedules.
+- [robust-energy-design](https://github.com/Kursat6155/robust-energy-design): sizing a green hydrogen plant when costs and weather are uncertain.
+- [mcda-university-admissions](https://github.com/Kursat6155/mcda-university-admissions): weighted sum, AHP and TOPSIS with sensitivity analysis.
+
+All projects by topic: [topic explorer](https://kursat6155.github.io/strategos-portfolio/).
+
 ## Contributing
 
 Contributions are welcome; please read `CONTRIBUTING.md` and open an issue
