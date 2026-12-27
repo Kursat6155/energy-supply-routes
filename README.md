@@ -257,6 +257,7 @@ energy-supply-routes/
 - [mcda-university-admissions](https://github.com/Kursat6155/mcda-university-admissions): weighted sum, AHP and TOPSIS with sensitivity analysis.
 - [outguess-the-machine](https://github.com/Kursat6155/outguess-the-machine): guard three gates against an attacker that learns your habits
 - [guard-the-grid](https://github.com/Kursat6155/guard-the-grid): stop false meter readings that no alarm can see, at the lowest possible price
+- [fewer-lines-more-power](https://github.com/Kursat6155/fewer-lines-more-power): switch off power lines and deliver more, with a proven maximum
 
 All projects by topic: [topic explorer](https://kursat6155.github.io/strategos-portfolio/).
 
