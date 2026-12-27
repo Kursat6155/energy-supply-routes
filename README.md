@@ -255,6 +255,8 @@ energy-supply-routes/
 - [strategic-program-planner](https://github.com/Kursat6155/strategic-program-planner): critical path, limited teams and Monte Carlo risk for programme schedules.
 - [robust-energy-design](https://github.com/Kursat6155/robust-energy-design): sizing a green hydrogen plant when costs and weather are uncertain.
 - [mcda-university-admissions](https://github.com/Kursat6155/mcda-university-admissions): weighted sum, AHP and TOPSIS with sensitivity analysis.
+- [outguess-the-machine](https://github.com/Kursat6155/outguess-the-machine): guard three gates against an attacker that learns your habits
+- [guard-the-grid](https://github.com/Kursat6155/guard-the-grid): stop false meter readings that no alarm can see, at the lowest possible price
 
 All projects by topic: [topic explorer](https://kursat6155.github.io/strategos-portfolio/).
 
