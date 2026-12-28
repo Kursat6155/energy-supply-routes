@@ -259,6 +259,8 @@ energy-supply-routes/
 - [guard-the-grid](https://github.com/Kursat6155/guard-the-grid): stop false meter readings that no alarm can see, at the lowest possible price
 - [fewer-lines-more-power](https://github.com/Kursat6155/fewer-lines-more-power): switch off power lines and deliver more, with a proven maximum
 
+Try the idea in the browser: [pathfinding](https://eigenarium.com/en/sim/pathfinding/) shows Dijkstra and A* rerouting around walls you draw. It is part of Eigenarium, my free simulation site.
+
 All projects by topic: [topic explorer](https://kursat6155.github.io/strategos-portfolio/).
 
 ## Contributing
