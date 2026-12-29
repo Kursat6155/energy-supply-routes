@@ -1,11 +1,10 @@
-# energy-supply-routes
+# Energy Supply Routes: Oil and LNG Flows When a Chokepoint Closes
+
+An open-data Python package for maritime routing, chokepoint flow scenarios and shared reserve-hub location for crude oil and LNG.
 
 [![CI](https://github.com/Kursat6155/energy-supply-routes/actions/workflows/ci.yml/badge.svg)](https://github.com/Kursat6155/energy-supply-routes/actions/workflows/ci.yml)
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
-
-Open-data maritime routing, chokepoint flow scenarios and shared reserve-hub
-location for crude oil and LNG.
 
 ## Question and main result
 
@@ -259,9 +258,13 @@ energy-supply-routes/
 - [guard-the-grid](https://github.com/Kursat6155/guard-the-grid): stop false meter readings that no alarm can see, at the lowest possible price
 - [fewer-lines-more-power](https://github.com/Kursat6155/fewer-lines-more-power): switch off power lines and deliver more, with a proven maximum
 
-Try the idea in the browser: [pathfinding](https://eigenarium.com/en/sim/pathfinding/) shows Dijkstra and A* rerouting around walls you draw. It is part of Eigenarium, my free simulation site.
-
 All projects by topic: [topic explorer](https://kursat6155.github.io/strategos-portfolio/).
+
+## Related simulations
+
+- [Pathfinding](https://eigenarium.com/en/sim/pathfinding/): shortest routes around obstacles, the core of the sea-route model.
+
+[Eigenarium](https://eigenarium.com/en/) is my free, open collection of interactive science simulations.
 
 ## Contributing
 
